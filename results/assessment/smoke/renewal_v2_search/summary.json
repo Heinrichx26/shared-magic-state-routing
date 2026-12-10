@@ -1,0 +1,498 @@
+{
+  "circuits": 1,
+  "deployments_per_circuit_per_scenario": 18,
+  "inventory_checks": 106,
+  "physical_checks": 20,
+  "scenarios": {
+    "independent": {
+      "total_steps": {
+        "product": 6167,
+        "bank": 6167,
+        "coverage": 6351,
+        "default": 6243,
+        "oracle": 6243
+      },
+      "model_steps": {
+        "product": 6292.272718512149,
+        "bank": 6292.272718512149,
+        "coverage": 6292.272718512149,
+        "default": 6292.272718512149,
+        "oracle": 6292.272718512149
+      },
+      "improvement_pct": {
+        "product": 0.0,
+        "bank": 0.0,
+        "coverage": -2.9836225068915256,
+        "default": -1.2323658180638963,
+        "oracle": -1.2323658180638963
+      },
+      "model_improvement_pct": {
+        "product": 0.0,
+        "bank": 0.0,
+        "coverage": 0.0,
+        "default": 0.0,
+        "oracle": 0.0
+      },
+      "interval_pct": [
+        0.0,
+        0.0
+      ],
+      "speedup": 1.0,
+      "equal_circuit_pct": 0.0,
+      "suite_saving": 0.0,
+      "calibration_steps": 4224,
+      "suite_saving_vs_default": 4.222222222222222,
+      "suites_to_recover_cost_vs_uncalibrated_default": 1001,
+      "expected_ceiling_fraction": null,
+      "decision_agreement": 1.0,
+      "circuit_wins_ties_losses": [
+        0,
+        1,
+        0
+      ],
+      "wait_saving": 0,
+      "batch_time_saving": 0,
+      "steps_per_correct_suite": {
+        "0": {
+          "product": 362.4315886134068,
+          "bank": 362.4315886134068,
+          "saving_pct": 0.0,
+          "interval_pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "1": {
+          "product": 363.48943985307625,
+          "bank": 363.48943985307625,
+          "saving_pct": 0.0,
+          "interval_pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "11": {
+          "product": 374.0679522497704,
+          "bank": 374.0679522497704,
+          "saving_pct": 0.0,
+          "interval_pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "110": {
+          "product": 478.7952249770432,
+          "bank": 478.7952249770432,
+          "saving_pct": 0.0,
+          "interval_pct": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "partial": {
+      "total_steps": {
+        "product": 6513,
+        "bank": 6513,
+        "coverage": 6104,
+        "default": 6245,
+        "oracle": 6321
+      },
+      "model_steps": {
+        "product": 6299.798394787943,
+        "bank": 6299.798394787943,
+        "coverage": 6292.272718512149,
+        "default": 6299.798394787944,
+        "oracle": 6292.272718512149
+      },
+      "improvement_pct": {
+        "product": 0.0,
+        "bank": 0.0,
+        "coverage": 6.279748195915857,
+        "default": 4.1148472286196895,
+        "oracle": 2.947950253339471
+      },
+      "model_improvement_pct": {
+        "product": 0.0,
+        "bank": 0.0,
+        "coverage": 0.11945900176774105,
+        "default": -2.220446049250313e-14,
+        "oracle": 0.11945900176774105
+      },
+      "interval_pct": [
+        0.0,
+        0.0
+      ],
+      "speedup": 1.0,
+      "equal_circuit_pct": 0.0,
+      "suite_saving": 0.0,
+      "calibration_steps": 4224,
+      "suite_saving_vs_default": -14.88888888888889,
+      "suites_to_recover_cost_vs_uncalibrated_default": null,
+      "expected_ceiling_fraction": 0.0,
+      "decision_agreement": 1.0,
+      "circuit_wins_ties_losses": [
+        0,
+        1,
+        0
+      ],
+      "wait_saving": 0,
+      "batch_time_saving": 0,
+      "steps_per_correct_suite": {
+        "0": {
+          "product": 382.7658402203857,
+          "bank": 382.7658402203857,
+          "saving_pct": 0.0,
+          "interval_pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "1": {
+          "product": 383.8236914600551,
+          "bank": 383.8236914600551,
+          "saving_pct": 0.0,
+          "interval_pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "11": {
+          "product": 394.40220385674934,
+          "bank": 394.40220385674934,
+          "saving_pct": 0.0,
+          "interval_pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "110": {
+          "product": 499.1294765840221,
+          "bank": 499.1294765840221,
+          "saving_pct": 0.0,
+          "interval_pct": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "synchronous": {
+      "total_steps": {
+        "product": 6411,
+        "bank": 6411,
+        "coverage": 6185,
+        "default": 6320,
+        "oracle": 6262
+      },
+      "model_steps": {
+        "product": 6298.40744872307,
+        "bank": 6298.40744872307,
+        "coverage": 6292.272718512149,
+        "default": 6298.40744872307,
+        "oracle": 6292.272718512149
+      },
+      "improvement_pct": {
+        "product": 0.0,
+        "bank": 0.0,
+        "coverage": 3.525191077834966,
+        "default": 1.4194353454999198,
+        "oracle": 2.324130400873503
+      },
+      "model_improvement_pct": {
+        "product": 0.0,
+        "bank": 0.0,
+        "coverage": 0.09740129168944733,
+        "default": 0.0,
+        "oracle": 0.09740129168944733
+      },
+      "interval_pct": [
+        0.0,
+        0.0
+      ],
+      "speedup": 1.0,
+      "equal_circuit_pct": 0.0,
+      "suite_saving": 0.0,
+      "calibration_steps": 4224,
+      "suite_saving_vs_default": -5.055555555555555,
+      "suites_to_recover_cost_vs_uncalibrated_default": null,
+      "expected_ceiling_fraction": 0.0,
+      "decision_agreement": 1.0,
+      "circuit_wins_ties_losses": [
+        0,
+        1,
+        0
+      ],
+      "wait_saving": 0,
+      "batch_time_saving": 0,
+      "steps_per_correct_suite": {
+        "0": {
+          "product": 376.771349862259,
+          "bank": 376.771349862259,
+          "saving_pct": 0.0,
+          "interval_pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "1": {
+          "product": 377.82920110192845,
+          "bank": 377.82920110192845,
+          "saving_pct": 0.0,
+          "interval_pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "11": {
+          "product": 388.4077134986226,
+          "bank": 388.4077134986226,
+          "saving_pct": 0.0,
+          "interval_pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "110": {
+          "product": 493.1349862258954,
+          "bank": 493.1349862258954,
+          "saving_pct": 0.0,
+          "interval_pct": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "protocol": {
+      "total_steps": {
+        "product": 6421,
+        "bank": 6421,
+        "coverage": 6645,
+        "default": 6165,
+        "oracle": 6247
+      },
+      "model_steps": {
+        "product": 6303.182071140267,
+        "bank": 6303.182071140267,
+        "coverage": 6294.9068912418215,
+        "default": 6303.182071140266,
+        "oracle": 6294.9068912418215
+      },
+      "improvement_pct": {
+        "product": 0.0,
+        "bank": 0.0,
+        "coverage": -3.4885531848621643,
+        "default": 3.9869179255567655,
+        "oracle": 2.7098582775268665
+      },
+      "model_improvement_pct": {
+        "product": 0.0,
+        "bank": 0.0,
+        "coverage": 0.13128575067400394,
+        "default": 1.1102230246251565e-14,
+        "oracle": 0.13128575067400394
+      },
+      "interval_pct": [
+        0.0,
+        0.0
+      ],
+      "speedup": 1.0,
+      "equal_circuit_pct": 0.0,
+      "suite_saving": 0.0,
+      "calibration_steps": 4224,
+      "suite_saving_vs_default": -14.222222222222221,
+      "suites_to_recover_cost_vs_uncalibrated_default": null,
+      "expected_ceiling_fraction": 0.0,
+      "decision_agreement": 1.0,
+      "circuit_wins_ties_losses": [
+        0,
+        1,
+        0
+      ],
+      "wait_saving": 0,
+      "batch_time_saving": 0,
+      "steps_per_correct_suite": {
+        "0": {
+          "product": 377.3590449954087,
+          "bank": 377.3590449954087,
+          "saving_pct": 0.0,
+          "interval_pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "1": {
+          "product": 378.4168962350781,
+          "bank": 378.4168962350781,
+          "saving_pct": 0.0,
+          "interval_pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "11": {
+          "product": 388.9954086317723,
+          "bank": 388.9954086317723,
+          "saving_pct": 0.0,
+          "interval_pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "110": {
+          "product": 493.72268135904505,
+          "bank": 493.72268135904505,
+          "saving_pct": 0.0,
+          "interval_pct": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "high_yield": {
+      "total_steps": {
+        "product": 4107,
+        "bank": 4097,
+        "coverage": 4071,
+        "default": 4119,
+        "oracle": 4085
+      },
+      "model_steps": {
+        "product": 4123.425459474946,
+        "bank": 4122.4533705831045,
+        "coverage": 4121.481281691263,
+        "default": 4123.425459474946,
+        "oracle": 4121.481281691263
+      },
+      "improvement_pct": {
+        "product": 0.0,
+        "bank": 0.24348672997321907,
+        "coverage": 0.876552227903582,
+        "default": -0.29218407596784957,
+        "oracle": 0.5356708059410797
+      },
+      "model_improvement_pct": {
+        "product": 0.0,
+        "bank": 0.023574789974878385,
+        "coverage": 0.04714957994975677,
+        "default": 0.0,
+        "oracle": 0.04714957994975677
+      },
+      "interval_pct": [
+        0.0,
+        0.48567265662943226
+      ],
+      "speedup": 1.0024408103490359,
+      "equal_circuit_pct": 0.24348672997321907,
+      "suite_saving": 0.5555555555555556,
+      "calibration_steps": 4224,
+      "suite_saving_vs_default": 1.2222222222222223,
+      "suites_to_recover_cost_vs_uncalibrated_default": 3456,
+      "expected_ceiling_fraction": 0.5,
+      "decision_agreement": 0.8333333333333334,
+      "circuit_wins_ties_losses": [
+        1,
+        0,
+        0
+      ],
+      "wait_saving": 10,
+      "batch_time_saving": 0,
+      "steps_per_correct_suite": {
+        "0": {
+          "product": 241.36639118457302,
+          "bank": 240.77869605142337,
+          "saving_pct": 0.24348672997320797,
+          "interval_pct": [
+            0.0,
+            0.48567265662944337
+          ]
+        },
+        "1": {
+          "product": 242.42424242424244,
+          "bank": 241.83654729109278,
+          "saving_pct": 0.24242424242423288,
+          "interval_pct": [
+            0.0,
+            0.4835589941972973
+          ]
+        },
+        "11": {
+          "product": 253.00275482093667,
+          "bank": 252.415059687787,
+          "saving_pct": 0.23228803716608404,
+          "interval_pct": [
+            0.0,
+            0.4633920296570948
+          ]
+        },
+        "110": {
+          "product": 357.73002754820936,
+          "bank": 357.1423324150597,
+          "saving_pct": 0.16428454082471067,
+          "interval_pct": [
+            0.0,
+            0.3279763857002349
+          ]
+        }
+      }
+    }
+  },
+  "circuits_detail": [
+    {
+      "name": "search/grover3",
+      "t_count": 28,
+      "area": 392,
+      "scenarios": {
+        "independent": {
+          "product": 342.6111111111111,
+          "bank": 342.6111111111111,
+          "pct": 0.0,
+          "interval_pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "partial": {
+          "product": 361.8333333333333,
+          "bank": 361.8333333333333,
+          "pct": 0.0,
+          "interval_pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "synchronous": {
+          "product": 356.1666666666667,
+          "bank": 356.1666666666667,
+          "pct": 0.0,
+          "interval_pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "protocol": {
+          "product": 356.72222222222223,
+          "bank": 356.72222222222223,
+          "pct": 0.0,
+          "interval_pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "high_yield": {
+          "product": 228.16666666666666,
+          "bank": 227.61111111111111,
+          "pct": 0.24348672997320797,
+          "interval_pct": [
+            0.0,
+            0.48567265662943226
+          ]
+        }
+      }
+    }
+  ],
+  "mean_signed_replay_minus_model_steps_all_pairs": -2.2250306589449407
+}

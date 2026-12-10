@@ -1,0 +1,331 @@
+{
+ "scale": "full",
+ "epochs": 65536,
+ "replications": 4,
+ "cases": [
+  {
+   "seed": 5000187,
+   "families": [
+    "alternating",
+    "common rate"
+   ],
+   "profile": "hotspot",
+   "weak": 100,
+   "strong": 0,
+   "weak_guarantee": 0.1875,
+   "strong_guarantee": 0.21042702414772727,
+   "load_factor": 0.19896351207386365,
+   "predicted_growth": 7512.727272727279,
+   "product_ties": 209,
+   "weak_backlog": [
+    8029,
+    6985,
+    7563,
+    6779
+   ],
+   "strong_backlog": [
+    34,
+    7,
+    14,
+    32
+   ]
+  },
+  {
+   "seed": 5000127,
+   "families": [
+    "common rate",
+    "alternating"
+   ],
+   "profile": "hotspot",
+   "weak": 100,
+   "strong": 0,
+   "weak_guarantee": 0.1667236328125,
+   "strong_guarantee": 0.18503639914772727,
+   "load_factor": 0.17588001598011363,
+   "predicted_growth": 6000.727272727272,
+   "product_ties": 468,
+   "weak_backlog": [
+    6305,
+    5850,
+    5539,
+    5905
+   ],
+   "strong_backlog": [
+    10,
+    33,
+    12,
+    47
+   ]
+  },
+  {
+   "seed": 5000182,
+   "families": [
+    "alternating",
+    "common rate"
+   ],
+   "profile": "uniform",
+   "weak": 103,
+   "strong": 0,
+   "weak_guarantee": 0.261474609375,
+   "strong_guarantee": 0.2886439732142857,
+   "load_factor": 0.27505929129464285,
+   "predicted_growth": 4451.428571428569,
+   "product_ties": 226,
+   "weak_backlog": [
+    4333,
+    4021,
+    4907,
+    3993
+   ],
+   "strong_backlog": [
+    52,
+    1,
+    16,
+    6
+   ]
+  },
+  {
+   "seed": 5000325,
+   "families": [
+    "alternating",
+    "common rate"
+   ],
+   "profile": "hotspot",
+   "weak": 100,
+   "strong": 0,
+   "weak_guarantee": 0.1923095703125,
+   "strong_guarantee": 0.21171875,
+   "load_factor": 0.20201416015625,
+   "predicted_growth": 6360.0,
+   "product_ties": 226,
+   "weak_backlog": [
+    6214,
+    5838,
+    6651,
+    5790
+   ],
+   "strong_backlog": [
+    32,
+    48,
+    0,
+    52
+   ]
+  },
+  {
+   "seed": 5000043,
+   "families": [
+    "alternating",
+    "generic"
+   ],
+   "profile": "hotspot",
+   "weak": 103,
+   "strong": 0,
+   "weak_guarantee": 0.237158203125,
+   "strong_guarantee": 0.2594327059659091,
+   "load_factor": 0.24829545454545454,
+   "predicted_growth": 7298.909090909092,
+   "product_ties": 226,
+   "weak_backlog": [
+    7611,
+    8025,
+    6557,
+    7086
+   ],
+   "strong_backlog": [
+    3,
+    12,
+    7,
+    32
+   ]
+  },
+  {
+   "seed": 5000329,
+   "families": [
+    "alternating",
+    "independent"
+   ],
+   "profile": "hotspot",
+   "weak": 115,
+   "strong": 0,
+   "weak_guarantee": 0.1797417534722222,
+   "strong_guarantee": 0.1962646484375,
+   "load_factor": 0.18800320095486112,
+   "predicted_growth": 4872.80000000001,
+   "product_ties": 243,
+   "weak_backlog": [
+    5159,
+    4957,
+    4451,
+    5697
+   ],
+   "strong_backlog": [
+    27,
+    15,
+    8,
+    36
+   ]
+  },
+  {
+   "seed": 5000299,
+   "families": [
+    "alternating",
+    "generic"
+   ],
+   "profile": "hotspot",
+   "weak": 103,
+   "strong": 0,
+   "weak_guarantee": 0.181396484375,
+   "strong_guarantee": 0.197802734375,
+   "load_factor": 0.189599609375,
+   "predicted_growth": 4838.400000000003,
+   "product_ties": 243,
+   "weak_backlog": [
+    4950,
+    4549,
+    4360,
+    4456
+   ],
+   "strong_backlog": [
+    54,
+    3,
+    29,
+    33
+   ]
+  },
+  {
+   "seed": 5000079,
+   "families": [
+    "independent",
+    "alternating"
+   ],
+   "profile": "hotspot",
+   "weak": 100,
+   "strong": 0,
+   "weak_guarantee": 0.1863037109375,
+   "strong_guarantee": 0.2030362215909091,
+   "load_factor": 0.19466996626420455,
+   "predicted_growth": 5482.909090909088,
+   "product_ties": 468,
+   "weak_backlog": [
+    4552,
+    5074,
+    6320,
+    5146
+   ],
+   "strong_backlog": [
+    35,
+    8,
+    51,
+    45
+   ]
+  },
+  {
+   "seed": 5000252,
+   "families": [
+    "common rate",
+    "alternating"
+   ],
+   "profile": "uniform",
+   "weak": 104,
+   "strong": 0,
+   "weak_guarantee": 0.34326171875,
+   "strong_guarantee": 0.3736049107142857,
+   "load_factor": 0.35843331473214285,
+   "predicted_growth": 5965.714285714283,
+   "product_ties": 538,
+   "weak_backlog": [
+    6151,
+    6534,
+    6771,
+    5156
+   ],
+   "strong_backlog": [
+    73,
+    81,
+    12,
+    47
+   ]
+  },
+  {
+   "seed": 5000239,
+   "families": [
+    "common rate",
+    "alternating"
+   ],
+   "profile": "hotspot",
+   "weak": 100,
+   "strong": 0,
+   "weak_guarantee": 0.1586181640625,
+   "strong_guarantee": 0.17236328125,
+   "load_factor": 0.16549072265625,
+   "predicted_growth": 4503.999999999996,
+   "product_ties": 468,
+   "weak_backlog": [
+    3937,
+    3708,
+    5059,
+    4530
+   ],
+   "strong_backlog": [
+    16,
+    10,
+    4,
+    5
+   ]
+  },
+  {
+   "seed": 5000327,
+   "families": [
+    "alternating",
+    "generic"
+   ],
+   "profile": "hotspot",
+   "weak": 103,
+   "strong": 0,
+   "weak_guarantee": 0.2046169704861111,
+   "strong_guarantee": 0.2218505859375,
+   "load_factor": 0.21323377821180556,
+   "predicted_growth": 5082.400000000005,
+   "product_ties": 243,
+   "weak_backlog": [
+    5445,
+    5406,
+    5597,
+    5865
+   ],
+   "strong_backlog": [
+    9,
+    15,
+    24,
+    1
+   ]
+  },
+  {
+   "seed": 5000367,
+   "families": [
+    "independent",
+    "alternating"
+   ],
+   "profile": "hotspot",
+   "weak": 100,
+   "strong": 0,
+   "weak_guarantee": 0.206982421875,
+   "strong_guarantee": 0.2242764559659091,
+   "load_factor": 0.21562943892045455,
+   "predicted_growth": 5666.909090909103,
+   "product_ties": 468,
+   "weak_backlog": [
+    5749,
+    5601,
+    5623,
+    5131
+   ],
+   "strong_backlog": [
+    41,
+    9,
+    27,
+    0
+   ]
+  }
+ ]
+}

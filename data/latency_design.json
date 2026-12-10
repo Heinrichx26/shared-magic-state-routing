@@ -1,0 +1,16 @@
+{
+  "compiler": "8b049079af54453c53bc96b43358a3945a4866e2",
+  "workloads": "all circuits in physical_benchmark.json, including its normalized ten-qubit adder and Clifford control",
+  "primary": "ratio of pooled complete-circuit steps, partial synchrony, pair fit vs product of the same pooled marginal yields",
+  "scenarios": ["independent", "partial", "synchronous", "protocol", "high_yield"],
+  "assignments": 3, "campaigns": 12, "test_runs": 8, "calibration_per_pair": 64,
+  "smoke_circuits": ["t-factory/t-factory-chain2", "t-factory/t-factory-layer8", "arithmetic/ftcb-adder-4q", "algorithms/ghz8"],
+  "smoke_campaigns": 2, "smoke_test_runs": 3,
+  "calibration_seed": 632486011, "deployment_seed": 687486011,
+  "bootstrap_seed": 4776031, "bootstrap_resamples": 20000,
+  "choice": "minimize expected circuit duration using a fixed ordered dispatcher, ties within 1e-9 step by site order",
+  "units": "one factory attempt occupies 11 compiler time steps; two active sites, unit buffers, four reserved sites for circuits with injections",
+  "clock": "renewal-1: empty sites launch at step zero. Failure or consumption launches the next 11-step attempt immediately. Equal-start attempts see the same start-time law; other start times are independent in the main model. A success occupies the buffer indefinitely until consumed.",
+  "contrast": "all candidates see the same site-by-absolute-start-step potential outcomes. The choices are frozen before the independent execution streams. All six candidate outcomes are retained to audit the chosen contrasts.",
+  "spin_application": "open kicked Ising chain; all-plus initial state, nearest-neighbour ZZ rotations of angle pi/4 followed by on-site X rotations of angle pi/4 per period, final centre-site X measurement. Width 4 and 8, depth 2 and 8, all four combinations; 1024 independent cold-start shots per setting. Cost includes one shared calibration and an illustrative 11-step readout per shot."
+}

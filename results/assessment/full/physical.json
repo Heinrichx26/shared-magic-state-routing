@@ -1,0 +1,4088 @@
+{
+  "commit": "8b049079af54453c53bc96b43358a3945a4866e2",
+  "scope": "upstream default template synthesis, oriented physical back end",
+  "config_sha256": "ffba8b0dc27d68065832235359af97cdc9372efd0eaeea672d5a1789840ddcd1",
+  "rows": [
+    {
+      "family": "parallel",
+      "circuit": "parallel-t/par-t-4",
+      "factories": 4,
+      "mode": "backside_horizontal",
+      "smoke_input": true,
+      "qasm_sha256": "e7cc053c5709a3b5f66a3d0d65c8b29c1b2c4383264ed883ab8cf6e80de9b70e",
+      "native_compile_seconds": 0.0016850000247359276,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 17,
+        "patch_cell_slices": 7752,
+        "allocated_area_patches": 456,
+        "t_count": 4,
+        "wait_levels": 11,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 2
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 13,
+          "patch_cell_slices": 5928,
+          "allocated_area_patches": 456,
+          "t_count": 4,
+          "wait_levels": 11,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "2569a946085215bb17debf2279887a956ff76277209ea0ebec9d2143bb01d344",
+          "schedule_seconds": 0.37055850005708635
+        },
+        "rank_queue": {
+          "runtime_steps": 13,
+          "patch_cell_slices": 5928,
+          "allocated_area_patches": 456,
+          "t_count": 4,
+          "wait_levels": 11,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "2569a946085215bb17debf2279887a956ff76277209ea0ebec9d2143bb01d344",
+          "schedule_seconds": 0.001651099999435246
+        }
+      },
+      "native_plan_sha256": "b947dd15420be11af0109f4e6fede54e396bca13c50b6e1692c3ec8fac869d58",
+      "native_replay_seconds": 0.0007398000452667475
+    },
+    {
+      "family": "parallel",
+      "circuit": "parallel-t/par-t-4",
+      "factories": 4,
+      "mode": "backside_vertical",
+      "smoke_input": true,
+      "qasm_sha256": "e7cc053c5709a3b5f66a3d0d65c8b29c1b2c4383264ed883ab8cf6e80de9b70e",
+      "native_compile_seconds": 0.0008224999764934182,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 13,
+        "patch_cell_slices": 7176,
+        "allocated_area_patches": 552,
+        "t_count": 4,
+        "wait_levels": 11,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 4
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 13,
+          "patch_cell_slices": 7176,
+          "allocated_area_patches": 552,
+          "t_count": 4,
+          "wait_levels": 11,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "636d19ad669ab2b69bbbf893adaa4a59d0e1f98436bdec9acc80b87c70efbe22",
+          "schedule_seconds": 0.0019269000040367246
+        },
+        "rank_queue": {
+          "runtime_steps": 13,
+          "patch_cell_slices": 7176,
+          "allocated_area_patches": 552,
+          "t_count": 4,
+          "wait_levels": 11,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "636d19ad669ab2b69bbbf893adaa4a59d0e1f98436bdec9acc80b87c70efbe22",
+          "schedule_seconds": 0.0018557999283075333
+        }
+      },
+      "native_plan_sha256": "a56ce4fd43f2176f18d6195d15beb904eeca31a42e1a89b9e34e88695d0f4d9f",
+      "native_replay_seconds": 0.00046689994633197784
+    },
+    {
+      "family": "parallel",
+      "circuit": "parallel-t/par-t-4",
+      "factories": 2,
+      "mode": "in_place",
+      "smoke_input": true,
+      "qasm_sha256": "e7cc053c5709a3b5f66a3d0d65c8b29c1b2c4383264ed883ab8cf6e80de9b70e",
+      "native_compile_seconds": 0.0006679999642074108,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 24,
+        "patch_cell_slices": 5376,
+        "allocated_area_patches": 224,
+        "t_count": 4,
+        "wait_levels": 20,
+        "used_factory_count": 2,
+        "peak_concurrent_injections": 2
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 24,
+          "patch_cell_slices": 5376,
+          "allocated_area_patches": 224,
+          "t_count": 4,
+          "wait_levels": 20,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "4e0001d09214e96fc2d73351d8d6dad03453d7c1b6aa90875bfe799904028a40",
+          "schedule_seconds": 0.0008870000019669533
+        },
+        "rank_queue": {
+          "runtime_steps": 24,
+          "patch_cell_slices": 5376,
+          "allocated_area_patches": 224,
+          "t_count": 4,
+          "wait_levels": 20,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "4e0001d09214e96fc2d73351d8d6dad03453d7c1b6aa90875bfe799904028a40",
+          "schedule_seconds": 0.0009124999633058906
+        }
+      },
+      "native_plan_sha256": "04135ebe32b1a7cda346feb1c213c2b110343eeba29e70da9f05d8f0844c3abd",
+      "native_replay_seconds": 0.00037839997094124556
+    },
+    {
+      "family": "parallel",
+      "circuit": "parallel-t/par-t-8",
+      "factories": 4,
+      "mode": "backside_horizontal",
+      "smoke_input": false,
+      "qasm_sha256": "0edcc97d27e4b164bde1736114e92beb4158acd0d93288a3f4dd818cd81ce649",
+      "native_compile_seconds": 0.001527199987322092,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 26,
+        "patch_cell_slices": 11856,
+        "allocated_area_patches": 456,
+        "t_count": 8,
+        "wait_levels": 18,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 3
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 24,
+          "patch_cell_slices": 10944,
+          "allocated_area_patches": 456,
+          "t_count": 8,
+          "wait_levels": 20,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "40f5062c1cb4f824b420aecbf32e1fa2cfbd610dbab99e14beaf992e80fcf480",
+          "schedule_seconds": 0.002043000073172152
+        },
+        "rank_queue": {
+          "runtime_steps": 24,
+          "patch_cell_slices": 10944,
+          "allocated_area_patches": 456,
+          "t_count": 8,
+          "wait_levels": 20,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "40f5062c1cb4f824b420aecbf32e1fa2cfbd610dbab99e14beaf992e80fcf480",
+          "schedule_seconds": 0.0017496999353170395
+        }
+      },
+      "native_plan_sha256": "3dbe5531425254f8fb5339ad77c8eb97047e63ebc33a88a5583092f8536255e4",
+      "native_replay_seconds": 0.0012750000460073352
+    },
+    {
+      "family": "parallel",
+      "circuit": "parallel-t/par-t-8",
+      "factories": 4,
+      "mode": "backside_vertical",
+      "smoke_input": false,
+      "qasm_sha256": "0edcc97d27e4b164bde1736114e92beb4158acd0d93288a3f4dd818cd81ce649",
+      "native_compile_seconds": 0.0009934999980032444,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 24,
+        "patch_cell_slices": 15552,
+        "allocated_area_patches": 648,
+        "t_count": 8,
+        "wait_levels": 20,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 4
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 24,
+          "patch_cell_slices": 15552,
+          "allocated_area_patches": 648,
+          "t_count": 8,
+          "wait_levels": 20,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "b2c9ff7f9ef6d82add4909fb83d4284d2f273aeea22dd6709fa5a5cd7bc43148",
+          "schedule_seconds": 0.002470299950800836
+        },
+        "rank_queue": {
+          "runtime_steps": 24,
+          "patch_cell_slices": 15552,
+          "allocated_area_patches": 648,
+          "t_count": 8,
+          "wait_levels": 20,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "b2c9ff7f9ef6d82add4909fb83d4284d2f273aeea22dd6709fa5a5cd7bc43148",
+          "schedule_seconds": 0.002279800013639033
+        }
+      },
+      "native_plan_sha256": "e412bdc4fa5fc5ad98cd9cea670a4c9f447e654d9c3cb636614df534b9d390e4",
+      "native_replay_seconds": 0.0008036000654101372
+    },
+    {
+      "family": "parallel",
+      "circuit": "parallel-t/par-t-8",
+      "factories": 2,
+      "mode": "in_place",
+      "smoke_input": false,
+      "qasm_sha256": "0edcc97d27e4b164bde1736114e92beb4158acd0d93288a3f4dd818cd81ce649",
+      "native_compile_seconds": 0.0008897000225260854,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 46,
+        "patch_cell_slices": 11592,
+        "allocated_area_patches": 252,
+        "t_count": 8,
+        "wait_levels": 38,
+        "used_factory_count": 2,
+        "peak_concurrent_injections": 2
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 46,
+          "patch_cell_slices": 11592,
+          "allocated_area_patches": 252,
+          "t_count": 8,
+          "wait_levels": 38,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "3f7072c654c4e11d5ac333e06992f3bfd9cd24bdb9cc7a239f0aa1f49ce498a0",
+          "schedule_seconds": 0.0011806999100372195
+        },
+        "rank_queue": {
+          "runtime_steps": 46,
+          "patch_cell_slices": 11592,
+          "allocated_area_patches": 252,
+          "t_count": 8,
+          "wait_levels": 38,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "3f7072c654c4e11d5ac333e06992f3bfd9cd24bdb9cc7a239f0aa1f49ce498a0",
+          "schedule_seconds": 0.0011133999796584249
+        }
+      },
+      "native_plan_sha256": "1e0072203f4d032d5e29d4f1b6724d2b2cb2a541fbec883ed6cfc821af6b5eaa",
+      "native_replay_seconds": 0.0006064999615773559
+    },
+    {
+      "family": "parallel",
+      "circuit": "parallel-t/par-t-20",
+      "factories": 4,
+      "mode": "backside_horizontal",
+      "smoke_input": false,
+      "qasm_sha256": "17eca40229521e3996fea73b98445b4f00dc071c336deffc7ea8ae3e1217cd3f",
+      "native_compile_seconds": 0.001580399926751852,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 57,
+        "patch_cell_slices": 25992,
+        "allocated_area_patches": 456,
+        "t_count": 20,
+        "wait_levels": 47,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 4
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 57,
+          "patch_cell_slices": 25992,
+          "allocated_area_patches": 456,
+          "t_count": 20,
+          "wait_levels": 47,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "db85174e953b45c74a5251ec10b9eca278c226cfedef870d9428fe26f00e1031",
+          "schedule_seconds": 0.002311500022187829
+        },
+        "rank_queue": {
+          "runtime_steps": 57,
+          "patch_cell_slices": 25992,
+          "allocated_area_patches": 456,
+          "t_count": 20,
+          "wait_levels": 47,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "db85174e953b45c74a5251ec10b9eca278c226cfedef870d9428fe26f00e1031",
+          "schedule_seconds": 0.002233400009572506
+        }
+      },
+      "native_plan_sha256": "f2ce1d1354adb42d43fcd18ac03b222015d30e65150e6c5f9d77360b9fef394c",
+      "native_replay_seconds": 0.001574499998241663
+    },
+    {
+      "family": "parallel",
+      "circuit": "parallel-t/par-t-20",
+      "factories": 4,
+      "mode": "backside_vertical",
+      "smoke_input": false,
+      "qasm_sha256": "17eca40229521e3996fea73b98445b4f00dc071c336deffc7ea8ae3e1217cd3f",
+      "native_compile_seconds": 0.0021452000364661217,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 57,
+        "patch_cell_slices": 53352,
+        "allocated_area_patches": 936,
+        "t_count": 20,
+        "wait_levels": 47,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 4
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 57,
+          "patch_cell_slices": 53352,
+          "allocated_area_patches": 936,
+          "t_count": 20,
+          "wait_levels": 47,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "bb367b8df7c9a97baa76e15506003be20287a08ede6affe8e0ff68093d07b41c",
+          "schedule_seconds": 0.004234899999573827
+        },
+        "rank_queue": {
+          "runtime_steps": 57,
+          "patch_cell_slices": 53352,
+          "allocated_area_patches": 936,
+          "t_count": 20,
+          "wait_levels": 47,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "bb367b8df7c9a97baa76e15506003be20287a08ede6affe8e0ff68093d07b41c",
+          "schedule_seconds": 0.005102999974042177
+        }
+      },
+      "native_plan_sha256": "61a8f16235559d4f677cccb74b46948e822e2948f0bfb3f5bce9b573fc07b185",
+      "native_replay_seconds": 0.0018159999744966626
+    },
+    {
+      "family": "parallel",
+      "circuit": "parallel-t/par-t-20",
+      "factories": 2,
+      "mode": "in_place",
+      "smoke_input": false,
+      "qasm_sha256": "17eca40229521e3996fea73b98445b4f00dc071c336deffc7ea8ae3e1217cd3f",
+      "native_compile_seconds": 0.0018506000051274896,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 112,
+        "patch_cell_slices": 37632,
+        "allocated_area_patches": 336,
+        "t_count": 20,
+        "wait_levels": 92,
+        "used_factory_count": 2,
+        "peak_concurrent_injections": 2
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 112,
+          "patch_cell_slices": 37632,
+          "allocated_area_patches": 336,
+          "t_count": 20,
+          "wait_levels": 92,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "2a4dec06b2ea08043fc87566891c31ae5cb443c95d896a525aa6d9a77c28e0ac",
+          "schedule_seconds": 0.0022760999854654074
+        },
+        "rank_queue": {
+          "runtime_steps": 112,
+          "patch_cell_slices": 37632,
+          "allocated_area_patches": 336,
+          "t_count": 20,
+          "wait_levels": 92,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "2a4dec06b2ea08043fc87566891c31ae5cb443c95d896a525aa6d9a77c28e0ac",
+          "schedule_seconds": 0.0022984000388532877
+        }
+      },
+      "native_plan_sha256": "0a95a1bb0e00d097efdacb9c2fa4124af18fca55877d3d3091b63f2e7ea2683e",
+      "native_replay_seconds": 0.0022329000057652593
+    },
+    {
+      "family": "parallel",
+      "circuit": "parallel-t/par-t-die-8",
+      "factories": 4,
+      "mode": "backside_horizontal",
+      "smoke_input": false,
+      "qasm_sha256": "7995c4afa088336e0f1b8c927213ef7b345090ac6d142d12634224e34991b8dc",
+      "native_compile_seconds": 0.005967000033706427,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 26,
+        "patch_cell_slices": 12844,
+        "allocated_area_patches": 494,
+        "t_count": 8,
+        "wait_levels": 16,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 3
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 24,
+          "patch_cell_slices": 11856,
+          "allocated_area_patches": 494,
+          "t_count": 8,
+          "wait_levels": 18,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "0e8d058a77b7fe0d897d68a8e37cf4f7b7f630b576d7897d81f93354f45b8de6",
+          "schedule_seconds": 0.003891299944370985
+        },
+        "rank_queue": {
+          "runtime_steps": 24,
+          "patch_cell_slices": 11856,
+          "allocated_area_patches": 494,
+          "t_count": 8,
+          "wait_levels": 18,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "0e8d058a77b7fe0d897d68a8e37cf4f7b7f630b576d7897d81f93354f45b8de6",
+          "schedule_seconds": 0.0038069000001996756
+        }
+      },
+      "native_plan_sha256": "fdd7faf21bb749c48534bebcce46004f12279550ec51145d92e50fca16758f25",
+      "native_replay_seconds": 0.0012564000207930803
+    },
+    {
+      "family": "parallel",
+      "circuit": "parallel-t/par-t-die-8",
+      "factories": 4,
+      "mode": "backside_vertical",
+      "smoke_input": false,
+      "qasm_sha256": "7995c4afa088336e0f1b8c927213ef7b345090ac6d142d12634224e34991b8dc",
+      "native_compile_seconds": 0.004158099996857345,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 24,
+        "patch_cell_slices": 18432,
+        "allocated_area_patches": 768,
+        "t_count": 8,
+        "wait_levels": 18,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 4
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 24,
+          "patch_cell_slices": 18432,
+          "allocated_area_patches": 768,
+          "t_count": 8,
+          "wait_levels": 18,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "630b237c16ff50d0c6691e96503ae081efa2c483c3ec1e0efbf0923e19b3b0f8",
+          "schedule_seconds": 0.006474100053310394
+        },
+        "rank_queue": {
+          "runtime_steps": 24,
+          "patch_cell_slices": 18432,
+          "allocated_area_patches": 768,
+          "t_count": 8,
+          "wait_levels": 18,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "630b237c16ff50d0c6691e96503ae081efa2c483c3ec1e0efbf0923e19b3b0f8",
+          "schedule_seconds": 0.0059142999816685915
+        }
+      },
+      "native_plan_sha256": "2949fe1a84c5a82fb37ebbfec6970535020469cdc0e6036cc885c5c350b555a7",
+      "native_replay_seconds": 0.0016741999424993992
+    },
+    {
+      "family": "parallel",
+      "circuit": "parallel-t/par-t-die-8",
+      "factories": 2,
+      "mode": "in_place",
+      "smoke_input": false,
+      "qasm_sha256": "7995c4afa088336e0f1b8c927213ef7b345090ac6d142d12634224e34991b8dc",
+      "native_compile_seconds": 0.0026768000097945333,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 46,
+        "patch_cell_slices": 13202,
+        "allocated_area_patches": 287,
+        "t_count": 8,
+        "wait_levels": 36,
+        "used_factory_count": 2,
+        "peak_concurrent_injections": 2
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 46,
+          "patch_cell_slices": 13202,
+          "allocated_area_patches": 287,
+          "t_count": 8,
+          "wait_levels": 36,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "511faa02db44a499efee4e7e72523a69e4989bc461114f0b421faa90736873ba",
+          "schedule_seconds": 0.002427399973385036
+        },
+        "rank_queue": {
+          "runtime_steps": 46,
+          "patch_cell_slices": 13202,
+          "allocated_area_patches": 287,
+          "t_count": 8,
+          "wait_levels": 36,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "511faa02db44a499efee4e7e72523a69e4989bc461114f0b421faa90736873ba",
+          "schedule_seconds": 0.0025552998995408416
+        }
+      },
+      "native_plan_sha256": "0ab034fbceb77e64ca342ac00c3e82e907045c120b358039364cff28be225855",
+      "native_replay_seconds": 0.0010165999410673976
+    },
+    {
+      "family": "parallel",
+      "circuit": "parallel-t/par-t-cx-commute-a",
+      "factories": 4,
+      "mode": "backside_horizontal",
+      "smoke_input": false,
+      "qasm_sha256": "38fb9322cf2bee7c8bee4a725bfc1fd6ac9d7370eb73bf4406d38b08bf2a16a8",
+      "native_compile_seconds": 0.0022791000083088875,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 17,
+        "patch_cell_slices": 8398,
+        "allocated_area_patches": 494,
+        "t_count": 4,
+        "wait_levels": 11,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 3
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 15,
+          "patch_cell_slices": 7410,
+          "allocated_area_patches": 494,
+          "t_count": 4,
+          "wait_levels": 11,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "4c098714a8a856b1a6b6f950e90e0324818480857cb0411262c7b57062747fa2",
+          "schedule_seconds": 0.0023401000071316957
+        },
+        "rank_queue": {
+          "runtime_steps": 15,
+          "patch_cell_slices": 7410,
+          "allocated_area_patches": 494,
+          "t_count": 4,
+          "wait_levels": 11,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "4c098714a8a856b1a6b6f950e90e0324818480857cb0411262c7b57062747fa2",
+          "schedule_seconds": 0.002085600048303604
+        }
+      },
+      "native_plan_sha256": "424ac2d4b19c911c5183e95dafc1c9a57c96781b88c46681d8da5cd46d1fb7d0",
+      "native_replay_seconds": 0.0008390999864786863
+    },
+    {
+      "family": "parallel",
+      "circuit": "parallel-t/par-t-cx-commute-a",
+      "factories": 4,
+      "mode": "backside_vertical",
+      "smoke_input": false,
+      "qasm_sha256": "38fb9322cf2bee7c8bee4a725bfc1fd6ac9d7370eb73bf4406d38b08bf2a16a8",
+      "native_compile_seconds": 0.0023310999386012554,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 15,
+        "patch_cell_slices": 11520,
+        "allocated_area_patches": 768,
+        "t_count": 4,
+        "wait_levels": 11,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 4
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 15,
+          "patch_cell_slices": 11520,
+          "allocated_area_patches": 768,
+          "t_count": 4,
+          "wait_levels": 11,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "391d4a3f798f0666fa15c45e03795178b1e1017dd1d216669b0004b8225a2278",
+          "schedule_seconds": 0.0032016000477597117
+        },
+        "rank_queue": {
+          "runtime_steps": 15,
+          "patch_cell_slices": 11520,
+          "allocated_area_patches": 768,
+          "t_count": 4,
+          "wait_levels": 11,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "391d4a3f798f0666fa15c45e03795178b1e1017dd1d216669b0004b8225a2278",
+          "schedule_seconds": 0.00312330003362149
+        }
+      },
+      "native_plan_sha256": "4578b39946d20d835f02262ff15d4be74d4f001a89ccd822496957c32a2271f3",
+      "native_replay_seconds": 0.0008648999501019716
+    },
+    {
+      "family": "parallel",
+      "circuit": "parallel-t/par-t-cx-commute-a",
+      "factories": 2,
+      "mode": "in_place",
+      "smoke_input": false,
+      "qasm_sha256": "38fb9322cf2bee7c8bee4a725bfc1fd6ac9d7370eb73bf4406d38b08bf2a16a8",
+      "native_compile_seconds": 0.002421999932266772,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 26,
+        "patch_cell_slices": 7462,
+        "allocated_area_patches": 287,
+        "t_count": 4,
+        "wait_levels": 20,
+        "used_factory_count": 2,
+        "peak_concurrent_injections": 2
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 26,
+          "patch_cell_slices": 7462,
+          "allocated_area_patches": 287,
+          "t_count": 4,
+          "wait_levels": 20,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "774da35a6731722fcd888cfe32b770738bcd7adddaa0a12071d9576cf58af89d",
+          "schedule_seconds": 0.0015430999919772148
+        },
+        "rank_queue": {
+          "runtime_steps": 26,
+          "patch_cell_slices": 7462,
+          "allocated_area_patches": 287,
+          "t_count": 4,
+          "wait_levels": 20,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "774da35a6731722fcd888cfe32b770738bcd7adddaa0a12071d9576cf58af89d",
+          "schedule_seconds": 0.0016859000315889716
+        }
+      },
+      "native_plan_sha256": "55d43f6ff587adfbb4fa5d4959a421e90c8be60d9d18cd4c783e043118c1f5c4",
+      "native_replay_seconds": 0.0007655000081285834
+    },
+    {
+      "family": "parallel",
+      "circuit": "parallel-t/par-t-cx-commute-b",
+      "factories": 4,
+      "mode": "backside_horizontal",
+      "smoke_input": false,
+      "qasm_sha256": "8aca3c47ac4831dad0d60241b8e3b276d693afd33938e4a9e2ad5c0a5387230a",
+      "native_compile_seconds": 0.0016907000681385398,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 17,
+        "patch_cell_slices": 8398,
+        "allocated_area_patches": 494,
+        "t_count": 3,
+        "wait_levels": 11,
+        "used_factory_count": 3,
+        "peak_concurrent_injections": 2
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 15,
+          "patch_cell_slices": 7410,
+          "allocated_area_patches": 494,
+          "t_count": 3,
+          "wait_levels": 11,
+          "used_factory_count": 3,
+          "peak_concurrent_injections": 3,
+          "plan_sha256": "3518c28f7077e9312b04d3065466a83eb7543d8eec6070bb6b09ccdfddeceb3e",
+          "schedule_seconds": 0.0023702000034973025
+        },
+        "rank_queue": {
+          "runtime_steps": 15,
+          "patch_cell_slices": 7410,
+          "allocated_area_patches": 494,
+          "t_count": 3,
+          "wait_levels": 11,
+          "used_factory_count": 3,
+          "peak_concurrent_injections": 3,
+          "plan_sha256": "3518c28f7077e9312b04d3065466a83eb7543d8eec6070bb6b09ccdfddeceb3e",
+          "schedule_seconds": 0.003280300064943731
+        }
+      },
+      "native_plan_sha256": "60d1df236dc463bfc79ade4717064e40e04b8e4a257ded51ccfd52e5123f2976",
+      "native_replay_seconds": 0.00082949991337955
+    },
+    {
+      "family": "parallel",
+      "circuit": "parallel-t/par-t-cx-commute-b",
+      "factories": 4,
+      "mode": "backside_vertical",
+      "smoke_input": false,
+      "qasm_sha256": "8aca3c47ac4831dad0d60241b8e3b276d693afd33938e4a9e2ad5c0a5387230a",
+      "native_compile_seconds": 0.002311399905011058,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 15,
+        "patch_cell_slices": 8280,
+        "allocated_area_patches": 552,
+        "t_count": 3,
+        "wait_levels": 11,
+        "used_factory_count": 3,
+        "peak_concurrent_injections": 3
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 15,
+          "patch_cell_slices": 8280,
+          "allocated_area_patches": 552,
+          "t_count": 3,
+          "wait_levels": 11,
+          "used_factory_count": 3,
+          "peak_concurrent_injections": 3,
+          "plan_sha256": "6c4a2dc8fc96951171f54a5b69a98640cc4395ce1f34a9f5b39a79a1775f80c1",
+          "schedule_seconds": 0.003448299947194755
+        },
+        "rank_queue": {
+          "runtime_steps": 15,
+          "patch_cell_slices": 8280,
+          "allocated_area_patches": 552,
+          "t_count": 3,
+          "wait_levels": 11,
+          "used_factory_count": 3,
+          "peak_concurrent_injections": 3,
+          "plan_sha256": "6c4a2dc8fc96951171f54a5b69a98640cc4395ce1f34a9f5b39a79a1775f80c1",
+          "schedule_seconds": 0.0030140000162646174
+        }
+      },
+      "native_plan_sha256": "b01e6fc8d51a7c4b66a94208fa4d190d121dc9de00ce140e5fc0e46bcd59c799",
+      "native_replay_seconds": 0.0006470000371336937
+    },
+    {
+      "family": "parallel",
+      "circuit": "parallel-t/par-t-cx-commute-b",
+      "factories": 2,
+      "mode": "in_place",
+      "smoke_input": false,
+      "qasm_sha256": "8aca3c47ac4831dad0d60241b8e3b276d693afd33938e4a9e2ad5c0a5387230a",
+      "native_compile_seconds": 0.002423599944449961,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 26,
+        "patch_cell_slices": 5824,
+        "allocated_area_patches": 224,
+        "t_count": 3,
+        "wait_levels": 20,
+        "used_factory_count": 2,
+        "peak_concurrent_injections": 2
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 26,
+          "patch_cell_slices": 5824,
+          "allocated_area_patches": 224,
+          "t_count": 3,
+          "wait_levels": 20,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "00bb2eaecca3a80b333ee8bd39446009adba7d11fdecbaffe6c5df51eaf91c9e",
+          "schedule_seconds": 0.0019397999858483672
+        },
+        "rank_queue": {
+          "runtime_steps": 26,
+          "patch_cell_slices": 5824,
+          "allocated_area_patches": 224,
+          "t_count": 3,
+          "wait_levels": 20,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "00bb2eaecca3a80b333ee8bd39446009adba7d11fdecbaffe6c5df51eaf91c9e",
+          "schedule_seconds": 0.0020930999889969826
+        }
+      },
+      "native_plan_sha256": "2324b6548d1787ef2133ff002cd0cface258633c791b97ab54e1ad0e0d3b0817",
+      "native_replay_seconds": 0.000903200008906424
+    },
+    {
+      "family": "parallel",
+      "circuit": "t-factory/t-factory-layer4",
+      "factories": 4,
+      "mode": "backside_horizontal",
+      "smoke_input": false,
+      "qasm_sha256": "e7cc053c5709a3b5f66a3d0d65c8b29c1b2c4383264ed883ab8cf6e80de9b70e",
+      "native_compile_seconds": 0.0019524999661371112,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 17,
+        "patch_cell_slices": 7752,
+        "allocated_area_patches": 456,
+        "t_count": 4,
+        "wait_levels": 11,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 2
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 13,
+          "patch_cell_slices": 5928,
+          "allocated_area_patches": 456,
+          "t_count": 4,
+          "wait_levels": 11,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "2569a946085215bb17debf2279887a956ff76277209ea0ebec9d2143bb01d344",
+          "schedule_seconds": 0.003131499979645014
+        },
+        "rank_queue": {
+          "runtime_steps": 13,
+          "patch_cell_slices": 5928,
+          "allocated_area_patches": 456,
+          "t_count": 4,
+          "wait_levels": 11,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "2569a946085215bb17debf2279887a956ff76277209ea0ebec9d2143bb01d344",
+          "schedule_seconds": 0.00327590003143996
+        }
+      },
+      "native_plan_sha256": "b947dd15420be11af0109f4e6fede54e396bca13c50b6e1692c3ec8fac869d58",
+      "native_replay_seconds": 0.0015140000032261014
+    },
+    {
+      "family": "parallel",
+      "circuit": "t-factory/t-factory-layer4",
+      "factories": 4,
+      "mode": "backside_vertical",
+      "smoke_input": false,
+      "qasm_sha256": "e7cc053c5709a3b5f66a3d0d65c8b29c1b2c4383264ed883ab8cf6e80de9b70e",
+      "native_compile_seconds": 0.0010821000905707479,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 13,
+        "patch_cell_slices": 7176,
+        "allocated_area_patches": 552,
+        "t_count": 4,
+        "wait_levels": 11,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 4
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 13,
+          "patch_cell_slices": 7176,
+          "allocated_area_patches": 552,
+          "t_count": 4,
+          "wait_levels": 11,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "636d19ad669ab2b69bbbf893adaa4a59d0e1f98436bdec9acc80b87c70efbe22",
+          "schedule_seconds": 0.0032471000449731946
+        },
+        "rank_queue": {
+          "runtime_steps": 13,
+          "patch_cell_slices": 7176,
+          "allocated_area_patches": 552,
+          "t_count": 4,
+          "wait_levels": 11,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "636d19ad669ab2b69bbbf893adaa4a59d0e1f98436bdec9acc80b87c70efbe22",
+          "schedule_seconds": 0.002411099965684116
+        }
+      },
+      "native_plan_sha256": "a56ce4fd43f2176f18d6195d15beb904eeca31a42e1a89b9e34e88695d0f4d9f",
+      "native_replay_seconds": 0.0010327999480068684
+    },
+    {
+      "family": "parallel",
+      "circuit": "t-factory/t-factory-layer4",
+      "factories": 2,
+      "mode": "in_place",
+      "smoke_input": false,
+      "qasm_sha256": "e7cc053c5709a3b5f66a3d0d65c8b29c1b2c4383264ed883ab8cf6e80de9b70e",
+      "native_compile_seconds": 0.0010830999817699194,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 24,
+        "patch_cell_slices": 5376,
+        "allocated_area_patches": 224,
+        "t_count": 4,
+        "wait_levels": 20,
+        "used_factory_count": 2,
+        "peak_concurrent_injections": 2
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 24,
+          "patch_cell_slices": 5376,
+          "allocated_area_patches": 224,
+          "t_count": 4,
+          "wait_levels": 20,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "4e0001d09214e96fc2d73351d8d6dad03453d7c1b6aa90875bfe799904028a40",
+          "schedule_seconds": 0.0020083999261260033
+        },
+        "rank_queue": {
+          "runtime_steps": 24,
+          "patch_cell_slices": 5376,
+          "allocated_area_patches": 224,
+          "t_count": 4,
+          "wait_levels": 20,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "4e0001d09214e96fc2d73351d8d6dad03453d7c1b6aa90875bfe799904028a40",
+          "schedule_seconds": 0.0017239999724552035
+        }
+      },
+      "native_plan_sha256": "04135ebe32b1a7cda346feb1c213c2b110343eeba29e70da9f05d8f0844c3abd",
+      "native_replay_seconds": 0.0007375000277534127
+    },
+    {
+      "family": "parallel",
+      "circuit": "t-factory/t-factory-layer8",
+      "factories": 4,
+      "mode": "backside_horizontal",
+      "smoke_input": false,
+      "qasm_sha256": "0edcc97d27e4b164bde1736114e92beb4158acd0d93288a3f4dd818cd81ce649",
+      "native_compile_seconds": 0.001988200005143881,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 26,
+        "patch_cell_slices": 11856,
+        "allocated_area_patches": 456,
+        "t_count": 8,
+        "wait_levels": 18,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 3
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 24,
+          "patch_cell_slices": 10944,
+          "allocated_area_patches": 456,
+          "t_count": 8,
+          "wait_levels": 20,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "40f5062c1cb4f824b420aecbf32e1fa2cfbd610dbab99e14beaf992e80fcf480",
+          "schedule_seconds": 0.0023376999888569117
+        },
+        "rank_queue": {
+          "runtime_steps": 24,
+          "patch_cell_slices": 10944,
+          "allocated_area_patches": 456,
+          "t_count": 8,
+          "wait_levels": 20,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "40f5062c1cb4f824b420aecbf32e1fa2cfbd610dbab99e14beaf992e80fcf480",
+          "schedule_seconds": 0.0020807000109925866
+        }
+      },
+      "native_plan_sha256": "3dbe5531425254f8fb5339ad77c8eb97047e63ebc33a88a5583092f8536255e4",
+      "native_replay_seconds": 0.0015339000383391976
+    },
+    {
+      "family": "parallel",
+      "circuit": "t-factory/t-factory-layer8",
+      "factories": 4,
+      "mode": "backside_vertical",
+      "smoke_input": false,
+      "qasm_sha256": "0edcc97d27e4b164bde1736114e92beb4158acd0d93288a3f4dd818cd81ce649",
+      "native_compile_seconds": 0.0012075999984517694,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 24,
+        "patch_cell_slices": 15552,
+        "allocated_area_patches": 648,
+        "t_count": 8,
+        "wait_levels": 20,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 4
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 24,
+          "patch_cell_slices": 15552,
+          "allocated_area_patches": 648,
+          "t_count": 8,
+          "wait_levels": 20,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "b2c9ff7f9ef6d82add4909fb83d4284d2f273aeea22dd6709fa5a5cd7bc43148",
+          "schedule_seconds": 0.004495500004850328
+        },
+        "rank_queue": {
+          "runtime_steps": 24,
+          "patch_cell_slices": 15552,
+          "allocated_area_patches": 648,
+          "t_count": 8,
+          "wait_levels": 20,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "b2c9ff7f9ef6d82add4909fb83d4284d2f273aeea22dd6709fa5a5cd7bc43148",
+          "schedule_seconds": 0.003325000056065619
+        }
+      },
+      "native_plan_sha256": "e412bdc4fa5fc5ad98cd9cea670a4c9f447e654d9c3cb636614df534b9d390e4",
+      "native_replay_seconds": 0.0009335000067949295
+    },
+    {
+      "family": "parallel",
+      "circuit": "t-factory/t-factory-layer8",
+      "factories": 2,
+      "mode": "in_place",
+      "smoke_input": false,
+      "qasm_sha256": "0edcc97d27e4b164bde1736114e92beb4158acd0d93288a3f4dd818cd81ce649",
+      "native_compile_seconds": 0.0010419999016448855,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 46,
+        "patch_cell_slices": 11592,
+        "allocated_area_patches": 252,
+        "t_count": 8,
+        "wait_levels": 38,
+        "used_factory_count": 2,
+        "peak_concurrent_injections": 2
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 46,
+          "patch_cell_slices": 11592,
+          "allocated_area_patches": 252,
+          "t_count": 8,
+          "wait_levels": 38,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "3f7072c654c4e11d5ac333e06992f3bfd9cd24bdb9cc7a239f0aa1f49ce498a0",
+          "schedule_seconds": 0.0013330000219866633
+        },
+        "rank_queue": {
+          "runtime_steps": 46,
+          "patch_cell_slices": 11592,
+          "allocated_area_patches": 252,
+          "t_count": 8,
+          "wait_levels": 38,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "3f7072c654c4e11d5ac333e06992f3bfd9cd24bdb9cc7a239f0aa1f49ce498a0",
+          "schedule_seconds": 0.0024292999878525734
+        }
+      },
+      "native_plan_sha256": "1e0072203f4d032d5e29d4f1b6724d2b2cb2a541fbec883ed6cfc821af6b5eaa",
+      "native_replay_seconds": 0.0007541000377386808
+    },
+    {
+      "family": "serial_control",
+      "circuit": "parallel-t/par-t-chain-8",
+      "factories": 4,
+      "mode": "backside_horizontal",
+      "smoke_input": false,
+      "qasm_sha256": "9672dfd90e399909a2d61f9699268fc195bad9b420d1348766bb01341fda6b0c",
+      "native_compile_seconds": 0.0013043000362813473,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 30,
+        "patch_cell_slices": 13680,
+        "allocated_area_patches": 456,
+        "t_count": 8,
+        "wait_levels": 14,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 1
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 30,
+          "patch_cell_slices": 13680,
+          "allocated_area_patches": 456,
+          "t_count": 8,
+          "wait_levels": 14,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 1,
+          "plan_sha256": "190fd4f5629f0ea21685b86df229dfbaa5862d823a8b3de29853c2639a96c718",
+          "schedule_seconds": 0.002738500013947487
+        },
+        "rank_queue": {
+          "runtime_steps": 30,
+          "patch_cell_slices": 13680,
+          "allocated_area_patches": 456,
+          "t_count": 8,
+          "wait_levels": 14,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 1,
+          "plan_sha256": "190fd4f5629f0ea21685b86df229dfbaa5862d823a8b3de29853c2639a96c718",
+          "schedule_seconds": 0.003479400067590177
+        }
+      },
+      "native_plan_sha256": "ed825b8cd8c68120c9ffc656649e12aea97e7475f4ae46f54dc1b9a1e961c3ab",
+      "native_replay_seconds": 0.0008773000445216894
+    },
+    {
+      "family": "serial_control",
+      "circuit": "parallel-t/par-t-chain-8",
+      "factories": 4,
+      "mode": "backside_vertical",
+      "smoke_input": false,
+      "qasm_sha256": "9672dfd90e399909a2d61f9699268fc195bad9b420d1348766bb01341fda6b0c",
+      "native_compile_seconds": 0.0012162000639364123,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 30,
+        "patch_cell_slices": 14400,
+        "allocated_area_patches": 480,
+        "t_count": 8,
+        "wait_levels": 14,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 1
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 30,
+          "patch_cell_slices": 14400,
+          "allocated_area_patches": 480,
+          "t_count": 8,
+          "wait_levels": 14,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 1,
+          "plan_sha256": "f1082e4935dc010d41612324db86e989d9c9457e108b875c39852a87b057c702",
+          "schedule_seconds": 0.002051600022241473
+        },
+        "rank_queue": {
+          "runtime_steps": 30,
+          "patch_cell_slices": 14400,
+          "allocated_area_patches": 480,
+          "t_count": 8,
+          "wait_levels": 14,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 1,
+          "plan_sha256": "f1082e4935dc010d41612324db86e989d9c9457e108b875c39852a87b057c702",
+          "schedule_seconds": 0.0022889000829309225
+        }
+      },
+      "native_plan_sha256": "8936c4e840dbee1c2aa3bf45fe358fa6ad3df0922911f4fa90e3a7e535454d61",
+      "native_replay_seconds": 0.0005877999356016517
+    },
+    {
+      "family": "serial_control",
+      "circuit": "parallel-t/par-t-chain-8",
+      "factories": 2,
+      "mode": "in_place",
+      "smoke_input": false,
+      "qasm_sha256": "9672dfd90e399909a2d61f9699268fc195bad9b420d1348766bb01341fda6b0c",
+      "native_compile_seconds": 0.0007951000006869435,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 48,
+        "patch_cell_slices": 9744,
+        "allocated_area_patches": 203,
+        "t_count": 8,
+        "wait_levels": 32,
+        "used_factory_count": 2,
+        "peak_concurrent_injections": 1
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 48,
+          "patch_cell_slices": 9744,
+          "allocated_area_patches": 203,
+          "t_count": 8,
+          "wait_levels": 32,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 1,
+          "plan_sha256": "b1c675ab79ac85e53c09fb0c5b5f46973e90e7a644927bc0bb6e4b853e7860f5",
+          "schedule_seconds": 0.0010663000866770744
+        },
+        "rank_queue": {
+          "runtime_steps": 48,
+          "patch_cell_slices": 9744,
+          "allocated_area_patches": 203,
+          "t_count": 8,
+          "wait_levels": 32,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 1,
+          "plan_sha256": "b1c675ab79ac85e53c09fb0c5b5f46973e90e7a644927bc0bb6e4b853e7860f5",
+          "schedule_seconds": 0.0015837999526411295
+        }
+      },
+      "native_plan_sha256": "6a70c28ab1d997256722d296cd5480cade437ea45bde7b288d43cd6b1df9b138",
+      "native_replay_seconds": 0.00043540005572140217
+    },
+    {
+      "family": "serial_control",
+      "circuit": "t-factory/t-factory-chain2",
+      "factories": 4,
+      "mode": "backside_horizontal",
+      "smoke_input": true,
+      "qasm_sha256": "4b4e11d4ef76d105369ef6c5c3961782ea92f0cf459ba04b429e43bcbf0ce143",
+      "native_compile_seconds": 0.0005985000170767307,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 15,
+        "patch_cell_slices": 6840,
+        "allocated_area_patches": 456,
+        "t_count": 2,
+        "wait_levels": 11,
+        "used_factory_count": 2,
+        "peak_concurrent_injections": 1
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 15,
+          "patch_cell_slices": 6840,
+          "allocated_area_patches": 456,
+          "t_count": 2,
+          "wait_levels": 11,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 1,
+          "plan_sha256": "bd30f64a24d40803d003f912e02ce89a33b1964528bdaa8afa60e6aa6c7fb332",
+          "schedule_seconds": 0.002210899954661727
+        },
+        "rank_queue": {
+          "runtime_steps": 15,
+          "patch_cell_slices": 6840,
+          "allocated_area_patches": 456,
+          "t_count": 2,
+          "wait_levels": 11,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 1,
+          "plan_sha256": "bd30f64a24d40803d003f912e02ce89a33b1964528bdaa8afa60e6aa6c7fb332",
+          "schedule_seconds": 0.0017485999269410968
+        }
+      },
+      "native_plan_sha256": "16049297491d301319f5ecdeb75ae6fdb7be57252f48f44d459549ad6d832d9f",
+      "native_replay_seconds": 0.00034250004682689905
+    },
+    {
+      "family": "serial_control",
+      "circuit": "t-factory/t-factory-chain2",
+      "factories": 4,
+      "mode": "backside_vertical",
+      "smoke_input": true,
+      "qasm_sha256": "4b4e11d4ef76d105369ef6c5c3961782ea92f0cf459ba04b429e43bcbf0ce143",
+      "native_compile_seconds": 0.0006576000014320016,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 15,
+        "patch_cell_slices": 7200,
+        "allocated_area_patches": 480,
+        "t_count": 2,
+        "wait_levels": 11,
+        "used_factory_count": 2,
+        "peak_concurrent_injections": 1
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 15,
+          "patch_cell_slices": 7200,
+          "allocated_area_patches": 480,
+          "t_count": 2,
+          "wait_levels": 11,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 1,
+          "plan_sha256": "d5a55e0b7d21d492f55853ee5587e0b78739156f60b782a11ad3d5e906bae2ab",
+          "schedule_seconds": 0.0017494000494480133
+        },
+        "rank_queue": {
+          "runtime_steps": 15,
+          "patch_cell_slices": 7200,
+          "allocated_area_patches": 480,
+          "t_count": 2,
+          "wait_levels": 11,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 1,
+          "plan_sha256": "d5a55e0b7d21d492f55853ee5587e0b78739156f60b782a11ad3d5e906bae2ab",
+          "schedule_seconds": 0.0022338000126183033
+        }
+      },
+      "native_plan_sha256": "7639bc40842fccd98ce15dd3ec5997fb136012c5ea8be435af9e819baf9430f6",
+      "native_replay_seconds": 0.0004835999570786953
+    },
+    {
+      "family": "serial_control",
+      "circuit": "t-factory/t-factory-chain2",
+      "factories": 2,
+      "mode": "in_place",
+      "smoke_input": true,
+      "qasm_sha256": "4b4e11d4ef76d105369ef6c5c3961782ea92f0cf459ba04b429e43bcbf0ce143",
+      "native_compile_seconds": 0.0006260999944061041,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 15,
+        "patch_cell_slices": 3045,
+        "allocated_area_patches": 203,
+        "t_count": 2,
+        "wait_levels": 11,
+        "used_factory_count": 2,
+        "peak_concurrent_injections": 1
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 15,
+          "patch_cell_slices": 3045,
+          "allocated_area_patches": 203,
+          "t_count": 2,
+          "wait_levels": 11,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 1,
+          "plan_sha256": "e060b34bd14ba640f25b2a1b9cbdb22ba40a60a93bbdbc1de1e1566b9705f7e9",
+          "schedule_seconds": 0.0008665999630466104
+        },
+        "rank_queue": {
+          "runtime_steps": 15,
+          "patch_cell_slices": 3045,
+          "allocated_area_patches": 203,
+          "t_count": 2,
+          "wait_levels": 11,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 1,
+          "plan_sha256": "e060b34bd14ba640f25b2a1b9cbdb22ba40a60a93bbdbc1de1e1566b9705f7e9",
+          "schedule_seconds": 0.0012184999650344253
+        }
+      },
+      "native_plan_sha256": "9832b1e9d81f4af3f34062c426ef91c78691483f9561d887105c306875c3b310",
+      "native_replay_seconds": 0.00030590000096708536
+    },
+    {
+      "family": "serial_control",
+      "circuit": "t-factory/t-factory-chain4",
+      "factories": 4,
+      "mode": "backside_horizontal",
+      "smoke_input": false,
+      "qasm_sha256": "85057a7db02319c401e8cbfd7de548ed6d2d766cfc1159795e3f9df58c00954a",
+      "native_compile_seconds": 0.0008655000710859895,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 19,
+        "patch_cell_slices": 8664,
+        "allocated_area_patches": 456,
+        "t_count": 4,
+        "wait_levels": 11,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 1
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 19,
+          "patch_cell_slices": 8664,
+          "allocated_area_patches": 456,
+          "t_count": 4,
+          "wait_levels": 11,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 1,
+          "plan_sha256": "3823e49e618e1af53c541a73c6fea4452d6311f469115fb81dcd331ed345a3ae",
+          "schedule_seconds": 0.0017239999724552035
+        },
+        "rank_queue": {
+          "runtime_steps": 19,
+          "patch_cell_slices": 8664,
+          "allocated_area_patches": 456,
+          "t_count": 4,
+          "wait_levels": 11,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 1,
+          "plan_sha256": "3823e49e618e1af53c541a73c6fea4452d6311f469115fb81dcd331ed345a3ae",
+          "schedule_seconds": 0.001966899959370494
+        }
+      },
+      "native_plan_sha256": "e4860b61c301d4c5459113af99a35154359fb780de5dc02c0519c330e9956245",
+      "native_replay_seconds": 0.0004988000728189945
+    },
+    {
+      "family": "serial_control",
+      "circuit": "t-factory/t-factory-chain4",
+      "factories": 4,
+      "mode": "backside_vertical",
+      "smoke_input": false,
+      "qasm_sha256": "85057a7db02319c401e8cbfd7de548ed6d2d766cfc1159795e3f9df58c00954a",
+      "native_compile_seconds": 0.0007393000414595008,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 19,
+        "patch_cell_slices": 9120,
+        "allocated_area_patches": 480,
+        "t_count": 4,
+        "wait_levels": 11,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 1
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 19,
+          "patch_cell_slices": 9120,
+          "allocated_area_patches": 480,
+          "t_count": 4,
+          "wait_levels": 11,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 1,
+          "plan_sha256": "bbbc5da08ca08f93cc2b0cb7e3162c6171b1fce18f66f2fe1a3b29384460822d",
+          "schedule_seconds": 0.0017056999495252967
+        },
+        "rank_queue": {
+          "runtime_steps": 19,
+          "patch_cell_slices": 9120,
+          "allocated_area_patches": 480,
+          "t_count": 4,
+          "wait_levels": 11,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 1,
+          "plan_sha256": "bbbc5da08ca08f93cc2b0cb7e3162c6171b1fce18f66f2fe1a3b29384460822d",
+          "schedule_seconds": 0.0016945000970736146
+        }
+      },
+      "native_plan_sha256": "9ddf7e94e93f08c6633541a2d4a4d6631ab7cba79cf501d7b8c1c651c0f27cf9",
+      "native_replay_seconds": 0.00044680002611130476
+    },
+    {
+      "family": "serial_control",
+      "circuit": "t-factory/t-factory-chain4",
+      "factories": 2,
+      "mode": "in_place",
+      "smoke_input": false,
+      "qasm_sha256": "85057a7db02319c401e8cbfd7de548ed6d2d766cfc1159795e3f9df58c00954a",
+      "native_compile_seconds": 0.0005556999240070581,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 26,
+        "patch_cell_slices": 5278,
+        "allocated_area_patches": 203,
+        "t_count": 4,
+        "wait_levels": 18,
+        "used_factory_count": 2,
+        "peak_concurrent_injections": 1
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 26,
+          "patch_cell_slices": 5278,
+          "allocated_area_patches": 203,
+          "t_count": 4,
+          "wait_levels": 18,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 1,
+          "plan_sha256": "c69bff3f3ed967503eb314dfce01b9791488ae46a383b778c4dbda1353a79a9c",
+          "schedule_seconds": 0.0008042999543249607
+        },
+        "rank_queue": {
+          "runtime_steps": 26,
+          "patch_cell_slices": 5278,
+          "allocated_area_patches": 203,
+          "t_count": 4,
+          "wait_levels": 18,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 1,
+          "plan_sha256": "c69bff3f3ed967503eb314dfce01b9791488ae46a383b778c4dbda1353a79a9c",
+          "schedule_seconds": 0.0008410000009462237
+        }
+      },
+      "native_plan_sha256": "c2cd162a098e71bffc8c1f4ae3c61daec517d3a1f2e2d7c96e67a06e1a820ce4",
+      "native_replay_seconds": 0.00029529992025345564
+    },
+    {
+      "family": "serial_control",
+      "circuit": "t-factory/t-factory-smoke",
+      "factories": 4,
+      "mode": "backside_horizontal",
+      "smoke_input": false,
+      "qasm_sha256": "fea0e6fd63f017c84ac354ac27535377e8ce71f56a4aa2395d5245fdb59865f1",
+      "native_compile_seconds": 0.0006892000092193484,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 13,
+        "patch_cell_slices": 5928,
+        "allocated_area_patches": 456,
+        "t_count": 1,
+        "wait_levels": 11,
+        "used_factory_count": 1,
+        "peak_concurrent_injections": 1
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 13,
+          "patch_cell_slices": 5928,
+          "allocated_area_patches": 456,
+          "t_count": 1,
+          "wait_levels": 11,
+          "used_factory_count": 1,
+          "peak_concurrent_injections": 1,
+          "plan_sha256": "13114abf53e2c793d02219b7e4da935d070a5eacc4e0798f4ab2605203139a41",
+          "schedule_seconds": 0.0014665999915450811
+        },
+        "rank_queue": {
+          "runtime_steps": 13,
+          "patch_cell_slices": 5928,
+          "allocated_area_patches": 456,
+          "t_count": 1,
+          "wait_levels": 11,
+          "used_factory_count": 1,
+          "peak_concurrent_injections": 1,
+          "plan_sha256": "13114abf53e2c793d02219b7e4da935d070a5eacc4e0798f4ab2605203139a41",
+          "schedule_seconds": 0.0014494000934064388
+        }
+      },
+      "native_plan_sha256": "4cbd40e93023a0f81ad652472fbab9b3f49de2d653518f504c07661272e3a953",
+      "native_replay_seconds": 0.00025949999690055847
+    },
+    {
+      "family": "serial_control",
+      "circuit": "t-factory/t-factory-smoke",
+      "factories": 4,
+      "mode": "backside_vertical",
+      "smoke_input": false,
+      "qasm_sha256": "fea0e6fd63f017c84ac354ac27535377e8ce71f56a4aa2395d5245fdb59865f1",
+      "native_compile_seconds": 0.0005159999709576368,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 13,
+        "patch_cell_slices": 6240,
+        "allocated_area_patches": 480,
+        "t_count": 1,
+        "wait_levels": 11,
+        "used_factory_count": 1,
+        "peak_concurrent_injections": 1
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 13,
+          "patch_cell_slices": 6240,
+          "allocated_area_patches": 480,
+          "t_count": 1,
+          "wait_levels": 11,
+          "used_factory_count": 1,
+          "peak_concurrent_injections": 1,
+          "plan_sha256": "29b5bc38aae840039ea524f3152566ce90e26b2474f895057a45625337a95e0c",
+          "schedule_seconds": 0.0016041999915614724
+        },
+        "rank_queue": {
+          "runtime_steps": 13,
+          "patch_cell_slices": 6240,
+          "allocated_area_patches": 480,
+          "t_count": 1,
+          "wait_levels": 11,
+          "used_factory_count": 1,
+          "peak_concurrent_injections": 1,
+          "plan_sha256": "29b5bc38aae840039ea524f3152566ce90e26b2474f895057a45625337a95e0c",
+          "schedule_seconds": 0.0015639999182894826
+        }
+      },
+      "native_plan_sha256": "e8bdb3832e0b3c5c4a3d43635463094584912d81bc77bc41107692cc87de7f2f",
+      "native_replay_seconds": 0.00024640001356601715
+    },
+    {
+      "family": "serial_control",
+      "circuit": "t-factory/t-factory-smoke",
+      "factories": 2,
+      "mode": "in_place",
+      "smoke_input": false,
+      "qasm_sha256": "fea0e6fd63f017c84ac354ac27535377e8ce71f56a4aa2395d5245fdb59865f1",
+      "native_compile_seconds": 0.00048589997459203005,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 13,
+        "patch_cell_slices": 2639,
+        "allocated_area_patches": 203,
+        "t_count": 1,
+        "wait_levels": 11,
+        "used_factory_count": 1,
+        "peak_concurrent_injections": 1
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 13,
+          "patch_cell_slices": 2639,
+          "allocated_area_patches": 203,
+          "t_count": 1,
+          "wait_levels": 11,
+          "used_factory_count": 1,
+          "peak_concurrent_injections": 1,
+          "plan_sha256": "d8b63ea08cc053f8a84d169325ac89523ac04c6d56014a4edd6eaa270b4bf6dd",
+          "schedule_seconds": 0.0006773000350221992
+        },
+        "rank_queue": {
+          "runtime_steps": 13,
+          "patch_cell_slices": 2639,
+          "allocated_area_patches": 203,
+          "t_count": 1,
+          "wait_levels": 11,
+          "used_factory_count": 1,
+          "peak_concurrent_injections": 1,
+          "plan_sha256": "d8b63ea08cc053f8a84d169325ac89523ac04c6d56014a4edd6eaa270b4bf6dd",
+          "schedule_seconds": 0.000685499981045723
+        }
+      },
+      "native_plan_sha256": "4a21200a46b0bbf8461680315498c9a092ebd25fd37b493d24f5623990189a86",
+      "native_replay_seconds": 0.0002161000156775117
+    },
+    {
+      "family": "arithmetic",
+      "circuit": "arithmetic/adder-8",
+      "factories": 4,
+      "mode": "backside_horizontal",
+      "smoke_input": false,
+      "qasm_sha256": "50bae66dfd3d44bc3c89a4d18f6f293498049fd3cf103a27642fc605777ba78f",
+      "native_compile_seconds": 0.44537259999196976,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 2136,
+        "patch_cell_slices": 4470648,
+        "allocated_area_patches": 2093,
+        "t_count": 399,
+        "wait_levels": 116,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 4
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 2067,
+          "patch_cell_slices": 4326231,
+          "allocated_area_patches": 2093,
+          "t_count": 399,
+          "wait_levels": 147,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "a98931b03dc4d86be89f40e0d6bbe88baedf347214db76694545d54007251eed",
+          "schedule_seconds": 1.003380100009963
+        },
+        "rank_queue": {
+          "runtime_steps": 2065,
+          "patch_cell_slices": 4322045,
+          "allocated_area_patches": 2093,
+          "t_count": 399,
+          "wait_levels": 147,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "2c6c131a550a54dc4af9bdd7523b21119309eaea524268bab6d8dfd3e0db57b1",
+          "schedule_seconds": 1.040404099971056
+        }
+      },
+      "native_plan_sha256": "1f956135e37159df9ce06c477226edbe51076f8288cb3120366e882b5bc133e3",
+      "native_replay_seconds": 0.22105039993766695
+    },
+    {
+      "family": "arithmetic",
+      "circuit": "arithmetic/adder-8",
+      "factories": 4,
+      "mode": "backside_vertical",
+      "smoke_input": false,
+      "qasm_sha256": "50bae66dfd3d44bc3c89a4d18f6f293498049fd3cf103a27642fc605777ba78f",
+      "native_compile_seconds": 0.4185259999940172,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 2110,
+        "patch_cell_slices": 8760720,
+        "allocated_area_patches": 4152,
+        "t_count": 399,
+        "wait_levels": 130,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 4
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 2067,
+          "patch_cell_slices": 8582184,
+          "allocated_area_patches": 4152,
+          "t_count": 399,
+          "wait_levels": 147,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "201ad353b1936708f6d952a2571fa7d004e58070433144a275282504dcc8b05c",
+          "schedule_seconds": 2.051434699911624
+        },
+        "rank_queue": {
+          "runtime_steps": 2065,
+          "patch_cell_slices": 8573880,
+          "allocated_area_patches": 4152,
+          "t_count": 399,
+          "wait_levels": 147,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "fe3799282220bfde3b8192f68fe5cf59c3685e5518381df9334d01c2ef2eef01",
+          "schedule_seconds": 2.10927860008087
+        }
+      },
+      "native_plan_sha256": "47f655548a6631a673e45600b67e4b06c198d54b29ab5d11eb7d49f815cee0ff",
+      "native_replay_seconds": 0.2610734000336379
+    },
+    {
+      "family": "arithmetic",
+      "circuit": "arithmetic/adder-8",
+      "factories": 2,
+      "mode": "in_place",
+      "smoke_input": false,
+      "qasm_sha256": "50bae66dfd3d44bc3c89a4d18f6f293498049fd3cf103a27642fc605777ba78f",
+      "native_compile_seconds": 0.3823429000331089,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 3022,
+        "patch_cell_slices": 3850028,
+        "allocated_area_patches": 1274,
+        "t_count": 399,
+        "wait_levels": 940,
+        "used_factory_count": 2,
+        "peak_concurrent_injections": 2
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 3022,
+          "patch_cell_slices": 3850028,
+          "allocated_area_patches": 1274,
+          "t_count": 399,
+          "wait_levels": 944,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "2c8d64a6ecee8a9f8afb1f930b0d5eec5547087da28a56d7a97b761e0e631248",
+          "schedule_seconds": 0.7037897000554949
+        },
+        "rank_queue": {
+          "runtime_steps": 3020,
+          "patch_cell_slices": 3847480,
+          "allocated_area_patches": 1274,
+          "t_count": 399,
+          "wait_levels": 946,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "2bd2bf5877678d77af3de0a673e256edcc7cb23147ad19d556f75c99feeded3c",
+          "schedule_seconds": 0.7057783999480307
+        }
+      },
+      "native_plan_sha256": "e5b5b9e4f2544b7b5ed2a7b9cee98bd373cbdab90aad6f5e8a0e6a800c2d04ad",
+      "native_replay_seconds": 0.17537810001522303
+    },
+    {
+      "family": "arithmetic",
+      "circuit": "arithmetic/ftcb-adder-4q",
+      "factories": 4,
+      "mode": "backside_horizontal",
+      "smoke_input": false,
+      "qasm_sha256": "9b62d52bb15ffd472fa7c0a04b6f6eafe685c4d84970f7f9c32df95b4ecb0dc6",
+      "native_compile_seconds": 0.006956700002774596,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 64,
+        "patch_cell_slices": 31616,
+        "allocated_area_patches": 494,
+        "t_count": 8,
+        "wait_levels": 11,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 2
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 60,
+          "patch_cell_slices": 29640,
+          "allocated_area_patches": 494,
+          "t_count": 8,
+          "wait_levels": 11,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 3,
+          "plan_sha256": "462808a63a33a5c22e02241b3766d03442e0f4c9299acc6c87a20b7393516a7c",
+          "schedule_seconds": 0.007091500097885728
+        },
+        "rank_queue": {
+          "runtime_steps": 60,
+          "patch_cell_slices": 29640,
+          "allocated_area_patches": 494,
+          "t_count": 8,
+          "wait_levels": 11,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 3,
+          "plan_sha256": "462808a63a33a5c22e02241b3766d03442e0f4c9299acc6c87a20b7393516a7c",
+          "schedule_seconds": 0.006644399953074753
+        }
+      },
+      "native_plan_sha256": "0b426f9e5cdb3d3081b837d698db12445eaec0840922003418211f8b754cd044",
+      "native_replay_seconds": 0.003506000037305057
+    },
+    {
+      "family": "arithmetic",
+      "circuit": "arithmetic/ftcb-adder-4q",
+      "factories": 4,
+      "mode": "backside_vertical",
+      "smoke_input": false,
+      "qasm_sha256": "9b62d52bb15ffd472fa7c0a04b6f6eafe685c4d84970f7f9c32df95b4ecb0dc6",
+      "native_compile_seconds": 0.0053931999718770385,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 60,
+        "patch_cell_slices": 40320,
+        "allocated_area_patches": 672,
+        "t_count": 8,
+        "wait_levels": 11,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 3
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 60,
+          "patch_cell_slices": 40320,
+          "allocated_area_patches": 672,
+          "t_count": 8,
+          "wait_levels": 11,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 3,
+          "plan_sha256": "43a31943d70896301dfd3a2b2afc32f7be8620c5d1022153b0a3b2b2aa17c5fc",
+          "schedule_seconds": 0.009295399999246001
+        },
+        "rank_queue": {
+          "runtime_steps": 60,
+          "patch_cell_slices": 40320,
+          "allocated_area_patches": 672,
+          "t_count": 8,
+          "wait_levels": 11,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 3,
+          "plan_sha256": "43a31943d70896301dfd3a2b2afc32f7be8620c5d1022153b0a3b2b2aa17c5fc",
+          "schedule_seconds": 0.008640199899673462
+        }
+      },
+      "native_plan_sha256": "702d4ff9ae2ae15005eceb5d55ad70b67987e6f9be17d287efc8421f8242df7a",
+      "native_replay_seconds": 0.0017355999443680048
+    },
+    {
+      "family": "arithmetic",
+      "circuit": "arithmetic/ftcb-adder-4q",
+      "factories": 2,
+      "mode": "in_place",
+      "smoke_input": false,
+      "qasm_sha256": "9b62d52bb15ffd472fa7c0a04b6f6eafe685c4d84970f7f9c32df95b4ecb0dc6",
+      "native_compile_seconds": 0.0048429000889882445,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 74,
+        "patch_cell_slices": 19166,
+        "allocated_area_patches": 259,
+        "t_count": 8,
+        "wait_levels": 23,
+        "used_factory_count": 2,
+        "peak_concurrent_injections": 2
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 74,
+          "patch_cell_slices": 19166,
+          "allocated_area_patches": 259,
+          "t_count": 8,
+          "wait_levels": 23,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "6e190485cd1f02ff28af1c765a4bc47cb6ec44b9f59e275314766d434119c079",
+          "schedule_seconds": 0.004077899968251586
+        },
+        "rank_queue": {
+          "runtime_steps": 74,
+          "patch_cell_slices": 19166,
+          "allocated_area_patches": 259,
+          "t_count": 8,
+          "wait_levels": 23,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "6e190485cd1f02ff28af1c765a4bc47cb6ec44b9f59e275314766d434119c079",
+          "schedule_seconds": 0.004342300002463162
+        }
+      },
+      "native_plan_sha256": "63b2a75858b4ee9d2c44716385eb1a40eb900cbbb4e5aabe773d2bd68dd37291",
+      "native_replay_seconds": 0.0016673000063747168
+    },
+    {
+      "family": "arithmetic",
+      "circuit": "arithmetic/ftcb-adder-10q",
+      "factories": 4,
+      "mode": "backside_horizontal",
+      "smoke_input": false,
+      "qasm_sha256": "267de34b969700a50ad43aad58f873e3acc24f216ddb20aaedbd4bbc90570d41",
+      "status": "upstream_failure",
+      "error": "CircuitError: 'Bit \\'<Clbit register=(5, \"ans\"), index=0>\\' is not in the circuit.'"
+    },
+    {
+      "family": "arithmetic",
+      "circuit": "arithmetic/ftcb-adder-10q",
+      "factories": 4,
+      "mode": "backside_vertical",
+      "smoke_input": false,
+      "qasm_sha256": "267de34b969700a50ad43aad58f873e3acc24f216ddb20aaedbd4bbc90570d41",
+      "status": "upstream_failure",
+      "error": "CircuitError: 'Bit \\'<Clbit register=(5, \"ans\"), index=0>\\' is not in the circuit.'"
+    },
+    {
+      "family": "arithmetic",
+      "circuit": "arithmetic/ftcb-adder-10q",
+      "factories": 2,
+      "mode": "in_place",
+      "smoke_input": false,
+      "qasm_sha256": "267de34b969700a50ad43aad58f873e3acc24f216ddb20aaedbd4bbc90570d41",
+      "status": "upstream_failure",
+      "error": "CircuitError: 'Bit \\'<Clbit register=(5, \"ans\"), index=0>\\' is not in the circuit.'"
+    },
+    {
+      "family": "arithmetic",
+      "circuit": "arithmetic/mod5-4",
+      "factories": 4,
+      "mode": "backside_horizontal",
+      "smoke_input": false,
+      "qasm_sha256": "436bb3118a9210c358685dd046115b67c2b317cce682d9f499430cf60b44a863",
+      "native_compile_seconds": 0.014149300055578351,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 230,
+        "patch_cell_slices": 113620,
+        "allocated_area_patches": 494,
+        "t_count": 28,
+        "wait_levels": 18,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 3
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 228,
+          "patch_cell_slices": 112632,
+          "allocated_area_patches": 494,
+          "t_count": 28,
+          "wait_levels": 20,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "9a2d3da96236b90a4104202f29aa68db8010a55003aa17bcc1856fa464035aa9",
+          "schedule_seconds": 0.032640699995681643
+        },
+        "rank_queue": {
+          "runtime_steps": 228,
+          "patch_cell_slices": 112632,
+          "allocated_area_patches": 494,
+          "t_count": 28,
+          "wait_levels": 20,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "9a2d3da96236b90a4104202f29aa68db8010a55003aa17bcc1856fa464035aa9",
+          "schedule_seconds": 0.032940000062808394
+        }
+      },
+      "native_plan_sha256": "04c24944c21500dfba152196d4471d6826552e91dba657b2fa568c12798907f6",
+      "native_replay_seconds": 0.0058376999804750085
+    },
+    {
+      "family": "arithmetic",
+      "circuit": "arithmetic/mod5-4",
+      "factories": 4,
+      "mode": "backside_vertical",
+      "smoke_input": false,
+      "qasm_sha256": "436bb3118a9210c358685dd046115b67c2b317cce682d9f499430cf60b44a863",
+      "native_compile_seconds": 0.01537609996739775,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 228,
+        "patch_cell_slices": 180576,
+        "allocated_area_patches": 792,
+        "t_count": 28,
+        "wait_levels": 20,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 4
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 228,
+          "patch_cell_slices": 180576,
+          "allocated_area_patches": 792,
+          "t_count": 28,
+          "wait_levels": 20,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "66bf9d134d1b734b1e28a1a40ceaca9f6ed6b9d0736ce602126e54d70ab96431",
+          "schedule_seconds": 0.05327730008866638
+        },
+        "rank_queue": {
+          "runtime_steps": 228,
+          "patch_cell_slices": 180576,
+          "allocated_area_patches": 792,
+          "t_count": 28,
+          "wait_levels": 20,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "66bf9d134d1b734b1e28a1a40ceaca9f6ed6b9d0736ce602126e54d70ab96431",
+          "schedule_seconds": 0.05342539993580431
+        }
+      },
+      "native_plan_sha256": "c326e64eccc3421d1e4efb2bdf7b2f7be69633477a4d81d42356fc705abdfe7f",
+      "native_replay_seconds": 0.0062206999864429235
+    },
+    {
+      "family": "arithmetic",
+      "circuit": "arithmetic/mod5-4",
+      "factories": 2,
+      "mode": "in_place",
+      "smoke_input": false,
+      "qasm_sha256": "436bb3118a9210c358685dd046115b67c2b317cce682d9f499430cf60b44a863",
+      "native_compile_seconds": 0.014591899933293462,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 251,
+        "patch_cell_slices": 73794,
+        "allocated_area_patches": 294,
+        "t_count": 28,
+        "wait_levels": 39,
+        "used_factory_count": 2,
+        "peak_concurrent_injections": 2
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 251,
+          "patch_cell_slices": 73794,
+          "allocated_area_patches": 294,
+          "t_count": 28,
+          "wait_levels": 39,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "6d30ad2557264ec55012179e8185b6f674fd5eeed215a231716897d265a6b6d1",
+          "schedule_seconds": 0.02170689997728914
+        },
+        "rank_queue": {
+          "runtime_steps": 251,
+          "patch_cell_slices": 73794,
+          "allocated_area_patches": 294,
+          "t_count": 28,
+          "wait_levels": 39,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "206e7a0984b13c9c82f02c0f7b428493447cf3f63854f4ba79e4abf78026d971",
+          "schedule_seconds": 0.021998299984261394
+        }
+      },
+      "native_plan_sha256": "1e3a3693e9dcd1db88fe3dba921896a1cf781bf0fb353ee25e9e8cc47c66fab2",
+      "native_replay_seconds": 0.005602799938060343
+    },
+    {
+      "family": "arithmetic",
+      "circuit": "arithmetic/rc-adder-6",
+      "factories": 4,
+      "mode": "backside_horizontal",
+      "smoke_input": false,
+      "qasm_sha256": "3c77217428dd8f08d87cb8493905c58fa4c87c7a2931708e7eb0a84ae08cf1c2",
+      "native_compile_seconds": 0.056242299964651465,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 611,
+        "patch_cell_slices": 452751,
+        "allocated_area_patches": 741,
+        "t_count": 77,
+        "wait_levels": 17,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 3
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 611,
+          "patch_cell_slices": 452751,
+          "allocated_area_patches": 741,
+          "t_count": 77,
+          "wait_levels": 17,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 3,
+          "plan_sha256": "738c2226ae88d0bbced26c9a7601e43c6ea05e8f6c84afcc0ebdde4d4fdf367b",
+          "schedule_seconds": 0.12827350001316518
+        },
+        "rank_queue": {
+          "runtime_steps": 611,
+          "patch_cell_slices": 452751,
+          "allocated_area_patches": 741,
+          "t_count": 77,
+          "wait_levels": 17,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 3,
+          "plan_sha256": "c821df1f7e2f5ba9be253f2856476e17c86df6e7d3068e0087bdbd49f912322f",
+          "schedule_seconds": 0.12764530000276864
+        }
+      },
+      "native_plan_sha256": "cb00a6f3d6773b75d21b40172872e39dd8c281dc7ac8b5845a5996001e0e2c41",
+      "native_replay_seconds": 0.026767299976199865
+    },
+    {
+      "family": "arithmetic",
+      "circuit": "arithmetic/rc-adder-6",
+      "factories": 4,
+      "mode": "backside_vertical",
+      "smoke_input": false,
+      "qasm_sha256": "3c77217428dd8f08d87cb8493905c58fa4c87c7a2931708e7eb0a84ae08cf1c2",
+      "native_compile_seconds": 0.06171830010134727,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 613,
+        "patch_cell_slices": 1015128,
+        "allocated_area_patches": 1656,
+        "t_count": 77,
+        "wait_levels": 17,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 2
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 611,
+          "patch_cell_slices": 1011816,
+          "allocated_area_patches": 1656,
+          "t_count": 77,
+          "wait_levels": 17,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 3,
+          "plan_sha256": "70dfae6e8409634fd625c672cda17b8e9b7a2574516f03a801f088c4a174ec71",
+          "schedule_seconds": 0.27140019997023046
+        },
+        "rank_queue": {
+          "runtime_steps": 611,
+          "patch_cell_slices": 1011816,
+          "allocated_area_patches": 1656,
+          "t_count": 77,
+          "wait_levels": 17,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 3,
+          "plan_sha256": "b356bd2a51410e32e7c06629644bad1845ebd61ba84b63f663580357ac5589c9",
+          "schedule_seconds": 0.2719869000138715
+        }
+      },
+      "native_plan_sha256": "4653b8b2156eb651c34fe8b694da5f4a7963af90161682227defe62ca4efbffd",
+      "native_replay_seconds": 0.0594791000476107
+    },
+    {
+      "family": "arithmetic",
+      "circuit": "arithmetic/rc-adder-6",
+      "factories": 2,
+      "mode": "in_place",
+      "smoke_input": false,
+      "qasm_sha256": "3c77217428dd8f08d87cb8493905c58fa4c87c7a2931708e7eb0a84ae08cf1c2",
+      "native_compile_seconds": 0.057622300111688673,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 692,
+        "patch_cell_slices": 377832,
+        "allocated_area_patches": 546,
+        "t_count": 77,
+        "wait_levels": 82,
+        "used_factory_count": 2,
+        "peak_concurrent_injections": 2
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 690,
+          "patch_cell_slices": 376740,
+          "allocated_area_patches": 546,
+          "t_count": 77,
+          "wait_levels": 84,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "0625b1fb7becb665bb627daad5dcce36f63a3c091d4dbc6f9cd74bdf4d3eb606",
+          "schedule_seconds": 0.12536559998989105
+        },
+        "rank_queue": {
+          "runtime_steps": 690,
+          "patch_cell_slices": 376740,
+          "allocated_area_patches": 546,
+          "t_count": 77,
+          "wait_levels": 84,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "1360fc8afddbcf5d425d9834e4e23adc8d2fa0488bcdde43c9173e5989e8b470",
+          "schedule_seconds": 0.09892679995391518
+        }
+      },
+      "native_plan_sha256": "7c986791e0a1cc8aaf06e3528aeef978d219b8b2dacc6e07993bf7e664d738a4",
+      "native_replay_seconds": 0.027783399913460016
+    },
+    {
+      "family": "arithmetic",
+      "circuit": "arithmetic/vbe-adder-3",
+      "factories": 4,
+      "mode": "backside_horizontal",
+      "smoke_input": false,
+      "qasm_sha256": "caca7c9345df8aa92235f15ce7b16f6295b115f47c37a94f09788d5b1004c0ef",
+      "native_compile_seconds": 0.04039709991775453,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 440,
+        "patch_cell_slices": 240240,
+        "allocated_area_patches": 546,
+        "t_count": 70,
+        "wait_levels": 35,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 4
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 438,
+          "patch_cell_slices": 239148,
+          "allocated_area_patches": 546,
+          "t_count": 70,
+          "wait_levels": 35,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "31d9a081718d8303b556236c43c9895707b6f9c233f2b936a05d52100423c537",
+          "schedule_seconds": 0.07361039996612817
+        },
+        "rank_queue": {
+          "runtime_steps": 438,
+          "patch_cell_slices": 239148,
+          "allocated_area_patches": 546,
+          "t_count": 70,
+          "wait_levels": 35,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "d74b9f6bed4f2bdbcb9ed123dc989bdb499daaba335f06f47900da1947e65a20",
+          "schedule_seconds": 0.07451579999178648
+        }
+      },
+      "native_plan_sha256": "d63ffb94694c990569b346dcf26b59cd5385094ba1de53498ca574f93d72e98c",
+      "native_replay_seconds": 0.018913400010205805
+    },
+    {
+      "family": "arithmetic",
+      "circuit": "arithmetic/vbe-adder-3",
+      "factories": 4,
+      "mode": "backside_vertical",
+      "smoke_input": false,
+      "qasm_sha256": "caca7c9345df8aa92235f15ce7b16f6295b115f47c37a94f09788d5b1004c0ef",
+      "native_compile_seconds": 0.04262439999729395,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 442,
+        "patch_cell_slices": 572832,
+        "allocated_area_patches": 1296,
+        "t_count": 70,
+        "wait_levels": 35,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 4
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 438,
+          "patch_cell_slices": 567648,
+          "allocated_area_patches": 1296,
+          "t_count": 70,
+          "wait_levels": 35,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "a84194bc36adde287eaafc0b482c53fc7bb230c287151c48a746044f59d1d5d1",
+          "schedule_seconds": 0.19585719995666295
+        },
+        "rank_queue": {
+          "runtime_steps": 438,
+          "patch_cell_slices": 567648,
+          "allocated_area_patches": 1296,
+          "t_count": 70,
+          "wait_levels": 35,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "36e56f2c19df4bfaca43ada570d5ba1e927512e738d399380a76358e41adff22",
+          "schedule_seconds": 0.1716899999883026
+        }
+      },
+      "native_plan_sha256": "027c5f929e1778e3eb9aa673f5e65dd64f3ba147f44ac7cf74d86b8b2e981a98",
+      "native_replay_seconds": 0.021177100017666817
+    },
+    {
+      "family": "arithmetic",
+      "circuit": "arithmetic/vbe-adder-3",
+      "factories": 2,
+      "mode": "in_place",
+      "smoke_input": false,
+      "qasm_sha256": "caca7c9345df8aa92235f15ce7b16f6295b115f47c37a94f09788d5b1004c0ef",
+      "native_compile_seconds": 0.04110979998949915,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 546,
+        "patch_cell_slices": 240786,
+        "allocated_area_patches": 441,
+        "t_count": 70,
+        "wait_levels": 125,
+        "used_factory_count": 2,
+        "peak_concurrent_injections": 2
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 546,
+          "patch_cell_slices": 240786,
+          "allocated_area_patches": 441,
+          "t_count": 70,
+          "wait_levels": 125,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "e400137758842599766892863e8c96ac7b85f32a007f4c371e3cba7316475ca3",
+          "schedule_seconds": 0.06522930006030947
+        },
+        "rank_queue": {
+          "runtime_steps": 546,
+          "patch_cell_slices": 240786,
+          "allocated_area_patches": 441,
+          "t_count": 70,
+          "wait_levels": 125,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "9b715c5e4f065496e04efbe89f03b93dc0b2d7ed8c5623ae4b5a5b3b4ae71264",
+          "schedule_seconds": 0.06504260003566742
+        }
+      },
+      "native_plan_sha256": "136800b7b2ba5ee2e5eda4420a9c9a3aa9bcbb4eba18908239ae15dcb301dd7c",
+      "native_replay_seconds": 0.018590799998492002
+    },
+    {
+      "family": "arithmetic",
+      "circuit": "arithmetic/qcla-com-7",
+      "factories": 4,
+      "mode": "backside_horizontal",
+      "smoke_input": false,
+      "qasm_sha256": "d32f05807b2814f4466e5d5378a79eab68eeaef6108ee4f0bea8048b3a49ac8b",
+      "native_compile_seconds": 0.17271319997962564,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 1000,
+        "patch_cell_slices": 1391000,
+        "allocated_area_patches": 1391,
+        "t_count": 203,
+        "wait_levels": 168,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 4
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 984,
+          "patch_cell_slices": 1368744,
+          "allocated_area_patches": 1391,
+          "t_count": 203,
+          "wait_levels": 188,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "faab77c795f81e4d0b76905ae18c44b8c4e01734a5a5f66e9263216e5279d4e8",
+          "schedule_seconds": 0.2526273999828845
+        },
+        "rank_queue": {
+          "runtime_steps": 982,
+          "patch_cell_slices": 1365962,
+          "allocated_area_patches": 1391,
+          "t_count": 203,
+          "wait_levels": 188,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "06cff7ec95d6021e0255d7c8e35e626613b91f171ad5c59b0a5fd876822e3a06",
+          "schedule_seconds": 0.25202670006547123
+        }
+      },
+      "native_plan_sha256": "d9395ab2096c5431b6d9d3d4bb0a5aec811fc7377cc3327fd6e8c291379278ed",
+      "native_replay_seconds": 0.06732620007824153
+    },
+    {
+      "family": "arithmetic",
+      "circuit": "arithmetic/qcla-com-7",
+      "factories": 4,
+      "mode": "backside_vertical",
+      "smoke_input": false,
+      "qasm_sha256": "d32f05807b2814f4466e5d5378a79eab68eeaef6108ee4f0bea8048b3a49ac8b",
+      "native_compile_seconds": 0.17420260002836585,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 1003,
+        "patch_cell_slices": 2864568,
+        "allocated_area_patches": 2856,
+        "t_count": 203,
+        "wait_levels": 169,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 4
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 984,
+          "patch_cell_slices": 2810304,
+          "allocated_area_patches": 2856,
+          "t_count": 203,
+          "wait_levels": 188,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "8a758f0d4707846a51604f5b87959bb145a6eb87fd1306263e1a74c8e86c298d",
+          "schedule_seconds": 0.48720430000685155
+        },
+        "rank_queue": {
+          "runtime_steps": 982,
+          "patch_cell_slices": 2804592,
+          "allocated_area_patches": 2856,
+          "t_count": 203,
+          "wait_levels": 188,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "e6e028c57755111dbaf08f8c7c33acddfb5da34c7321dd766b41e663a965a049",
+          "schedule_seconds": 0.5264528000261635
+        }
+      },
+      "native_plan_sha256": "72ed7e063e21959123a53a82445e7cd791d6044291e8f81f816c4731aaaeec08",
+      "native_replay_seconds": 0.13037120003718883
+    },
+    {
+      "family": "arithmetic",
+      "circuit": "arithmetic/qcla-com-7",
+      "factories": 2,
+      "mode": "in_place",
+      "smoke_input": false,
+      "qasm_sha256": "d32f05807b2814f4466e5d5378a79eab68eeaef6108ee4f0bea8048b3a49ac8b",
+      "native_compile_seconds": 0.14320259995292872,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 1515,
+        "patch_cell_slices": 1357440,
+        "allocated_area_patches": 896,
+        "t_count": 203,
+        "wait_levels": 617,
+        "used_factory_count": 2,
+        "peak_concurrent_injections": 2
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 1511,
+          "patch_cell_slices": 1353856,
+          "allocated_area_patches": 896,
+          "t_count": 203,
+          "wait_levels": 617,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "7b87bf03d45181addc119c3eb1ad9747407d91ba009d540a37eb2844fb124db4",
+          "schedule_seconds": 0.18197450006846339
+        },
+        "rank_queue": {
+          "runtime_steps": 1511,
+          "patch_cell_slices": 1353856,
+          "allocated_area_patches": 896,
+          "t_count": 203,
+          "wait_levels": 617,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "a2279535d4f17df601680068b47d686ac8567d95281e820ea6e3d52240c610bc",
+          "schedule_seconds": 0.18209049990400672
+        }
+      },
+      "native_plan_sha256": "25d204e07146716134b3652e11d166728ddb10063902b74c719588af1aa36654",
+      "native_replay_seconds": 0.09864570002537221
+    },
+    {
+      "family": "toffoli",
+      "circuit": "toffoli/tof-3",
+      "factories": 4,
+      "mode": "backside_horizontal",
+      "smoke_input": true,
+      "qasm_sha256": "cc47f4c420d5f45834b7a2b22333f6327a18ae25f3bbd45d15f878d63121c4cd",
+      "native_compile_seconds": 0.012006499920971692,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 144,
+        "patch_cell_slices": 71136,
+        "allocated_area_patches": 494,
+        "t_count": 21,
+        "wait_levels": 11,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 2
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 142,
+          "patch_cell_slices": 70148,
+          "allocated_area_patches": 494,
+          "t_count": 21,
+          "wait_levels": 11,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 3,
+          "plan_sha256": "1ad988b8e6a5dc68eff8cdedd905308f89c1fc4a0fca001a757d8f73d1abfaee",
+          "schedule_seconds": 0.023688900051638484
+        },
+        "rank_queue": {
+          "runtime_steps": 142,
+          "patch_cell_slices": 70148,
+          "allocated_area_patches": 494,
+          "t_count": 21,
+          "wait_levels": 11,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 3,
+          "plan_sha256": "1ad988b8e6a5dc68eff8cdedd905308f89c1fc4a0fca001a757d8f73d1abfaee",
+          "schedule_seconds": 0.023974200012162328
+        }
+      },
+      "native_plan_sha256": "697dd57442a4bea092a806aca0d06b31187225cd6ce5dd455af736b7a28499db",
+      "native_replay_seconds": 0.005401000031270087
+    },
+    {
+      "family": "toffoli",
+      "circuit": "toffoli/tof-3",
+      "factories": 4,
+      "mode": "backside_vertical",
+      "smoke_input": true,
+      "qasm_sha256": "cc47f4c420d5f45834b7a2b22333f6327a18ae25f3bbd45d15f878d63121c4cd",
+      "native_compile_seconds": 0.011993100051768124,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 142,
+        "patch_cell_slices": 109056,
+        "allocated_area_patches": 768,
+        "t_count": 21,
+        "wait_levels": 11,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 3
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 142,
+          "patch_cell_slices": 109056,
+          "allocated_area_patches": 768,
+          "t_count": 21,
+          "wait_levels": 11,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 3,
+          "plan_sha256": "d4020873aa7d80658702b292173ded378660e5edfad93e2e635c4f4d8f4d5337",
+          "schedule_seconds": 0.03751439996995032
+        },
+        "rank_queue": {
+          "runtime_steps": 142,
+          "patch_cell_slices": 109056,
+          "allocated_area_patches": 768,
+          "t_count": 21,
+          "wait_levels": 11,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 3,
+          "plan_sha256": "d4020873aa7d80658702b292173ded378660e5edfad93e2e635c4f4d8f4d5337",
+          "schedule_seconds": 0.03758370003197342
+        }
+      },
+      "native_plan_sha256": "142761cc6891e6a92465adb4f6e4e1b2141eed66e26760265ff5e64979eb2135",
+      "native_replay_seconds": 0.0046585999662056565
+    },
+    {
+      "family": "toffoli",
+      "circuit": "toffoli/tof-3",
+      "factories": 2,
+      "mode": "in_place",
+      "smoke_input": true,
+      "qasm_sha256": "cc47f4c420d5f45834b7a2b22333f6327a18ae25f3bbd45d15f878d63121c4cd",
+      "native_compile_seconds": 0.011776500032283366,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 160,
+        "patch_cell_slices": 45920,
+        "allocated_area_patches": 287,
+        "t_count": 21,
+        "wait_levels": 25,
+        "used_factory_count": 2,
+        "peak_concurrent_injections": 2
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 158,
+          "patch_cell_slices": 45346,
+          "allocated_area_patches": 287,
+          "t_count": 21,
+          "wait_levels": 25,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "c9fcfac8cd3421793ac9e50669fe06300157325d1c5985a1efff4a36f07700e5",
+          "schedule_seconds": 0.014953400008380413
+        },
+        "rank_queue": {
+          "runtime_steps": 158,
+          "patch_cell_slices": 45346,
+          "allocated_area_patches": 287,
+          "t_count": 21,
+          "wait_levels": 25,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "c9fcfac8cd3421793ac9e50669fe06300157325d1c5985a1efff4a36f07700e5",
+          "schedule_seconds": 0.0152162000304088
+        }
+      },
+      "native_plan_sha256": "fadd7593652f2b2ac7271778b958ba3dfcf10a4f16a5723359426931ae74edad",
+      "native_replay_seconds": 0.004002099973149598
+    },
+    {
+      "family": "toffoli",
+      "circuit": "toffoli/tof-4",
+      "factories": 4,
+      "mode": "backside_horizontal",
+      "smoke_input": false,
+      "qasm_sha256": "8c6a3140f61e7d989da8eeb01d1d85181b52a7f3a50c66e7fca65b14c099fffa",
+      "native_compile_seconds": 0.04429230000823736,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 247,
+        "patch_cell_slices": 122018,
+        "allocated_area_patches": 494,
+        "t_count": 35,
+        "wait_levels": 18,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 3
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 245,
+          "patch_cell_slices": 121030,
+          "allocated_area_patches": 494,
+          "t_count": 35,
+          "wait_levels": 20,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "a1abacfd2458732baf89a5060fd8b1dc250b9fc2b5b9bdb0821f9335598070b7",
+          "schedule_seconds": 0.03906890004873276
+        },
+        "rank_queue": {
+          "runtime_steps": 245,
+          "patch_cell_slices": 121030,
+          "allocated_area_patches": 494,
+          "t_count": 35,
+          "wait_levels": 20,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "1ede8caebe7b74be0a59bfd5566194433a6453e1e72b9862c3d99b62c6febfd8",
+          "schedule_seconds": 0.039276600000448525
+        }
+      },
+      "native_plan_sha256": "8aed3fc1ea66e37d13b2d6d0c7eaa32abdaa9ff40b0aa47d4ace71132ec91598",
+      "native_replay_seconds": 0.007810099981725216
+    },
+    {
+      "family": "toffoli",
+      "circuit": "toffoli/tof-4",
+      "factories": 4,
+      "mode": "backside_vertical",
+      "smoke_input": false,
+      "qasm_sha256": "8c6a3140f61e7d989da8eeb01d1d85181b52a7f3a50c66e7fca65b14c099fffa",
+      "native_compile_seconds": 0.01989190001040697,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 245,
+        "patch_cell_slices": 258720,
+        "allocated_area_patches": 1056,
+        "t_count": 35,
+        "wait_levels": 20,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 4
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 245,
+          "patch_cell_slices": 258720,
+          "allocated_area_patches": 1056,
+          "t_count": 35,
+          "wait_levels": 20,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "71d587254fcc57143b7c8c11e5defd35772dd50a039c82c4ed6412d04bf0f3ea",
+          "schedule_seconds": 0.08379099995363504
+        },
+        "rank_queue": {
+          "runtime_steps": 245,
+          "patch_cell_slices": 258720,
+          "allocated_area_patches": 1056,
+          "t_count": 35,
+          "wait_levels": 20,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "914e1663c17eac3701b617fd8f24e778c1ae028bc0073fd9c331b7431cc21124",
+          "schedule_seconds": 0.08326159999705851
+        }
+      },
+      "native_plan_sha256": "c4db85d42df1e9916bf2d30b459887cd9d555d9f07856f39e28c2dc18edf1420",
+      "native_replay_seconds": 0.00987950002308935
+    },
+    {
+      "family": "toffoli",
+      "circuit": "toffoli/tof-4",
+      "factories": 2,
+      "mode": "in_place",
+      "smoke_input": false,
+      "qasm_sha256": "8c6a3140f61e7d989da8eeb01d1d85181b52a7f3a50c66e7fca65b14c099fffa",
+      "native_compile_seconds": 0.01822540001012385,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 268,
+        "patch_cell_slices": 99428,
+        "allocated_area_patches": 371,
+        "t_count": 35,
+        "wait_levels": 39,
+        "used_factory_count": 2,
+        "peak_concurrent_injections": 2
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 268,
+          "patch_cell_slices": 99428,
+          "allocated_area_patches": 371,
+          "t_count": 35,
+          "wait_levels": 39,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "21865c140471e3fa751cb9a67cda3b642a0fbe4555fb3baeedf465abaa24c52c",
+          "schedule_seconds": 0.03135049995034933
+        },
+        "rank_queue": {
+          "runtime_steps": 268,
+          "patch_cell_slices": 99428,
+          "allocated_area_patches": 371,
+          "t_count": 35,
+          "wait_levels": 39,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "7eeca98f1b7f56f1aac95326fc6b35341f7af7934ddb729c8c67e39b6838364f",
+          "schedule_seconds": 0.03116410004440695
+        }
+      },
+      "native_plan_sha256": "ac06f78cd2aba121dd2bbd217a026a7e36f4795754861ddb88a2b8688cc1a085",
+      "native_replay_seconds": 0.00784660002682358
+    },
+    {
+      "family": "toffoli",
+      "circuit": "toffoli/tof-5",
+      "factories": 4,
+      "mode": "backside_horizontal",
+      "smoke_input": false,
+      "qasm_sha256": "9c42ff143a6ba6229f3528d396c7c71453f83e48b2efb8b7e7723a94fa87c4cc",
+      "native_compile_seconds": 0.02622610004618764,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 333,
+        "patch_cell_slices": 177489,
+        "allocated_area_patches": 533,
+        "t_count": 49,
+        "wait_levels": 18,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 3
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 331,
+          "patch_cell_slices": 176423,
+          "allocated_area_patches": 533,
+          "t_count": 49,
+          "wait_levels": 20,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "856a54b766c6b7cf22affb52ba10e0cf4f2a6e773aa4798c1bb2a05e26a9de27",
+          "schedule_seconds": 0.058015999966301024
+        },
+        "rank_queue": {
+          "runtime_steps": 331,
+          "patch_cell_slices": 176423,
+          "allocated_area_patches": 533,
+          "t_count": 49,
+          "wait_levels": 20,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "45793ed1c60fb13f9a0c1aeddca8f7e281457e1c24a31fd88dd22ec55d7f3da4",
+          "schedule_seconds": 0.05715590005274862
+        }
+      },
+      "native_plan_sha256": "ffdfe181d451eddbb6cf4085ba2ed8a8f5feba9506f64143a8b3dca84d8c664c",
+      "native_replay_seconds": 0.011837900034151971
+    },
+    {
+      "family": "toffoli",
+      "circuit": "toffoli/tof-5",
+      "factories": 4,
+      "mode": "backside_vertical",
+      "smoke_input": false,
+      "qasm_sha256": "9c42ff143a6ba6229f3528d396c7c71453f83e48b2efb8b7e7723a94fa87c4cc",
+      "native_compile_seconds": 0.02787619992159307,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 331,
+        "patch_cell_slices": 421032,
+        "allocated_area_patches": 1272,
+        "t_count": 49,
+        "wait_levels": 20,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 4
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 331,
+          "patch_cell_slices": 421032,
+          "allocated_area_patches": 1272,
+          "t_count": 49,
+          "wait_levels": 20,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "9ed7497e2866ac0fe0602ff52f963d1f29bd4829b99fdc95e643d6bba6f3b061",
+          "schedule_seconds": 0.13990910002030432
+        },
+        "rank_queue": {
+          "runtime_steps": 331,
+          "patch_cell_slices": 421032,
+          "allocated_area_patches": 1272,
+          "t_count": 49,
+          "wait_levels": 20,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "e023aad4de86ddfbba387c9a559823954fd5e9c06075539403095aee81a8e445",
+          "schedule_seconds": 0.13789959996938705
+        }
+      },
+      "native_plan_sha256": "9f52321b55927f394de1244dda76e60ca10c6939b5ecf6302a4b81b259326540",
+      "native_replay_seconds": 0.03967470000497997
+    },
+    {
+      "family": "toffoli",
+      "circuit": "toffoli/tof-5",
+      "factories": 2,
+      "mode": "in_place",
+      "smoke_input": false,
+      "qasm_sha256": "9c42ff143a6ba6229f3528d396c7c71453f83e48b2efb8b7e7723a94fa87c4cc",
+      "native_compile_seconds": 0.026454700040630996,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 374,
+        "patch_cell_slices": 162316,
+        "allocated_area_patches": 434,
+        "t_count": 49,
+        "wait_levels": 53,
+        "used_factory_count": 2,
+        "peak_concurrent_injections": 2
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 372,
+          "patch_cell_slices": 161448,
+          "allocated_area_patches": 434,
+          "t_count": 49,
+          "wait_levels": 53,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "10dc6cd4f1c85a0bf0340d5ebdcb549252f95fbce85431c3586c7a70883f4579",
+          "schedule_seconds": 0.04976669989991933
+        },
+        "rank_queue": {
+          "runtime_steps": 372,
+          "patch_cell_slices": 161448,
+          "allocated_area_patches": 434,
+          "t_count": 49,
+          "wait_levels": 53,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "dc2780a26abbb125ca958d61722d7b246b9054778abb956f3ae91df2ad219ced",
+          "schedule_seconds": 0.05060760001651943
+        }
+      },
+      "native_plan_sha256": "abc41120d6ab72e48151ab47bb06ec8b3460ef9adef0ea26bd5b873824a7c036",
+      "native_replay_seconds": 0.011995299952104688
+    },
+    {
+      "family": "toffoli",
+      "circuit": "toffoli/barenco-tof-3",
+      "factories": 4,
+      "mode": "backside_horizontal",
+      "smoke_input": false,
+      "qasm_sha256": "86cdb49fc8b65a3aa66cd65565e5df167fe7345c8b614f76305e4007120924f3",
+      "native_compile_seconds": 0.014503499958664179,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 203,
+        "patch_cell_slices": 100282,
+        "allocated_area_patches": 494,
+        "t_count": 28,
+        "wait_levels": 18,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 3
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 201,
+          "patch_cell_slices": 99294,
+          "allocated_area_patches": 494,
+          "t_count": 28,
+          "wait_levels": 20,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "ee9a75f904f13c09d808a72572fa54b8ef92a1fc36f9bcc1b4fdc8cdcffedc36",
+          "schedule_seconds": 0.029925999930128455
+        },
+        "rank_queue": {
+          "runtime_steps": 201,
+          "patch_cell_slices": 99294,
+          "allocated_area_patches": 494,
+          "t_count": 28,
+          "wait_levels": 20,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "ee9a75f904f13c09d808a72572fa54b8ef92a1fc36f9bcc1b4fdc8cdcffedc36",
+          "schedule_seconds": 0.030236799968406558
+        }
+      },
+      "native_plan_sha256": "20a464de0451c1a37c8c760a3ee0b1ba01d200ed2b181f3b528a7b2d9e3f17a2",
+      "native_replay_seconds": 0.005527199944481254
+    },
+    {
+      "family": "toffoli",
+      "circuit": "toffoli/barenco-tof-3",
+      "factories": 4,
+      "mode": "backside_vertical",
+      "smoke_input": false,
+      "qasm_sha256": "86cdb49fc8b65a3aa66cd65565e5df167fe7345c8b614f76305e4007120924f3",
+      "native_compile_seconds": 0.014016099972650409,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 201,
+        "patch_cell_slices": 149544,
+        "allocated_area_patches": 744,
+        "t_count": 28,
+        "wait_levels": 20,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 4
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 201,
+          "patch_cell_slices": 149544,
+          "allocated_area_patches": 744,
+          "t_count": 28,
+          "wait_levels": 20,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "7c769ba92ec4929444a7d29f0b5754537f9179b0953878103f44536dc5b1194b",
+          "schedule_seconds": 0.045743900001980364
+        },
+        "rank_queue": {
+          "runtime_steps": 201,
+          "patch_cell_slices": 149544,
+          "allocated_area_patches": 744,
+          "t_count": 28,
+          "wait_levels": 20,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "c7863f1b0e0776a449a1e3e2091e630764dd496efe6b6b89e674934792a7b5b5",
+          "schedule_seconds": 0.04638710001017898
+        }
+      },
+      "native_plan_sha256": "a2d8798f4fe8614c4549cc28473b51f68077e4e9fef096f87a910e415dd2dc55",
+      "native_replay_seconds": 0.005360200069844723
+    },
+    {
+      "family": "toffoli",
+      "circuit": "toffoli/barenco-tof-3",
+      "factories": 2,
+      "mode": "in_place",
+      "smoke_input": false,
+      "qasm_sha256": "86cdb49fc8b65a3aa66cd65565e5df167fe7345c8b614f76305e4007120924f3",
+      "native_compile_seconds": 0.013885800028219819,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 219,
+        "patch_cell_slices": 61320,
+        "allocated_area_patches": 280,
+        "t_count": 28,
+        "wait_levels": 34,
+        "used_factory_count": 2,
+        "peak_concurrent_injections": 2
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 219,
+          "patch_cell_slices": 61320,
+          "allocated_area_patches": 280,
+          "t_count": 28,
+          "wait_levels": 34,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "f689872510b9a43f42de9c5cd429c1dc00aa360ca6b6c35ecc22433509006090",
+          "schedule_seconds": 0.01922519993968308
+        },
+        "rank_queue": {
+          "runtime_steps": 219,
+          "patch_cell_slices": 61320,
+          "allocated_area_patches": 280,
+          "t_count": 28,
+          "wait_levels": 34,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "9dffb8f3201e8100a088a6a954786bb5158390975868b8fea7ebf87cafbd7ff1",
+          "schedule_seconds": 0.018950900062918663
+        }
+      },
+      "native_plan_sha256": "53bcb96008da10ec962b17024b0477d6dd2ede5893b555a3d0ee0ea539983e0a",
+      "native_replay_seconds": 0.004995699971914291
+    },
+    {
+      "family": "toffoli",
+      "circuit": "toffoli/barenco-tof-4",
+      "factories": 4,
+      "mode": "backside_horizontal",
+      "smoke_input": false,
+      "qasm_sha256": "252731168df847fc5b6eaa149f2259b468ff59a05d5c6463c0581f690fc7185f",
+      "native_compile_seconds": 0.0553766000084579,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 378,
+        "patch_cell_slices": 186732,
+        "allocated_area_patches": 494,
+        "t_count": 56,
+        "wait_levels": 27,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 4
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 378,
+          "patch_cell_slices": 186732,
+          "allocated_area_patches": 494,
+          "t_count": 56,
+          "wait_levels": 29,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "3759e6f788cfba8ff6dd035b4d26cf0d0808a6b72cb2d7ffc7f0e23059b22a80",
+          "schedule_seconds": 0.05805830005556345
+        },
+        "rank_queue": {
+          "runtime_steps": 378,
+          "patch_cell_slices": 186732,
+          "allocated_area_patches": 494,
+          "t_count": 56,
+          "wait_levels": 29,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "3759e6f788cfba8ff6dd035b4d26cf0d0808a6b72cb2d7ffc7f0e23059b22a80",
+          "schedule_seconds": 0.05897859996184707
+        }
+      },
+      "native_plan_sha256": "ade211e46d4b4f68f1c9a96f6205ef0568536cfa3cfc7ae3850f514397405dab",
+      "native_replay_seconds": 0.011123600066639483
+    },
+    {
+      "family": "toffoli",
+      "circuit": "toffoli/barenco-tof-4",
+      "factories": 4,
+      "mode": "backside_vertical",
+      "smoke_input": false,
+      "qasm_sha256": "252731168df847fc5b6eaa149f2259b468ff59a05d5c6463c0581f690fc7185f",
+      "native_compile_seconds": 0.028025800012983382,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 380,
+        "patch_cell_slices": 355680,
+        "allocated_area_patches": 936,
+        "t_count": 56,
+        "wait_levels": 29,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 4
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 378,
+          "patch_cell_slices": 353808,
+          "allocated_area_patches": 936,
+          "t_count": 56,
+          "wait_levels": 29,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "67b4a0f7a703d75c7ae6de474a9b797ec1a0c2eb7400be20a7e2789c4248c77a",
+          "schedule_seconds": 0.1150583999697119
+        },
+        "rank_queue": {
+          "runtime_steps": 378,
+          "patch_cell_slices": 353808,
+          "allocated_area_patches": 936,
+          "t_count": 56,
+          "wait_levels": 29,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "a4604be4c958deac057ca744252b68b388fb192d02d91b7297ea0d0c1dd6699c",
+          "schedule_seconds": 0.11431590002030134
+        }
+      },
+      "native_plan_sha256": "14a564ad79c15e29839489327f6084884d9fa539c55e01ec8c9ee78012b514c1",
+      "native_replay_seconds": 0.012194299953989685
+    },
+    {
+      "family": "toffoli",
+      "circuit": "toffoli/barenco-tof-4",
+      "factories": 2,
+      "mode": "in_place",
+      "smoke_input": false,
+      "qasm_sha256": "252731168df847fc5b6eaa149f2259b468ff59a05d5c6463c0581f690fc7185f",
+      "native_compile_seconds": 0.027045900002121925,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 425,
+        "patch_cell_slices": 142800,
+        "allocated_area_patches": 336,
+        "t_count": 56,
+        "wait_levels": 64,
+        "used_factory_count": 2,
+        "peak_concurrent_injections": 2
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 425,
+          "patch_cell_slices": 142800,
+          "allocated_area_patches": 336,
+          "t_count": 56,
+          "wait_levels": 66,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "a1cbe9ff3b3023361dfa3d2c607fc55b91e6fa0146718aeee73468d02fdbf79a",
+          "schedule_seconds": 0.06822919996920973
+        },
+        "rank_queue": {
+          "runtime_steps": 425,
+          "patch_cell_slices": 142800,
+          "allocated_area_patches": 336,
+          "t_count": 56,
+          "wait_levels": 66,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "e1db70e583510df47e211a28db1fd82e6b75c91307d3df6aab3a1e1f47cb505f",
+          "schedule_seconds": 0.0430015999590978
+        }
+      },
+      "native_plan_sha256": "a63bb6e45c7155ec91eb0f70c942ad82ac2f23965cfa60fa3e94cca99dbc086f",
+      "native_replay_seconds": 0.010955000063404441
+    },
+    {
+      "family": "toffoli",
+      "circuit": "toffoli/barenco-tof-5",
+      "factories": 4,
+      "mode": "backside_horizontal",
+      "smoke_input": false,
+      "qasm_sha256": "c0c3bb08b72da43354213a882ad3de2a7829b2f27ca5641cb2e7b92d1908241a",
+      "native_compile_seconds": 0.04033029999118298,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 557,
+        "patch_cell_slices": 275158,
+        "allocated_area_patches": 494,
+        "t_count": 84,
+        "wait_levels": 38,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 4
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 555,
+          "patch_cell_slices": 274170,
+          "allocated_area_patches": 494,
+          "t_count": 84,
+          "wait_levels": 38,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "75b1acbe6b33805ec6ee9557d98191a60dfd66f3e82d0968372b946f031a40e4",
+          "schedule_seconds": 0.08867139997892082
+        },
+        "rank_queue": {
+          "runtime_steps": 555,
+          "patch_cell_slices": 274170,
+          "allocated_area_patches": 494,
+          "t_count": 84,
+          "wait_levels": 38,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "982b612759fe9fb739d07c1d5315daebd9234e32651eef6cd9244cdc3db8eea4",
+          "schedule_seconds": 0.08837829995900393
+        }
+      },
+      "native_plan_sha256": "4160b24b968640624fd07c6172b3e50748104f3959984527c50a0c0332ca0d5c",
+      "native_replay_seconds": 0.01944279996678233
+    },
+    {
+      "family": "toffoli",
+      "circuit": "toffoli/barenco-tof-5",
+      "factories": 4,
+      "mode": "backside_vertical",
+      "smoke_input": false,
+      "qasm_sha256": "c0c3bb08b72da43354213a882ad3de2a7829b2f27ca5641cb2e7b92d1908241a",
+      "native_compile_seconds": 0.04225709999445826,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 559,
+        "patch_cell_slices": 630552,
+        "allocated_area_patches": 1128,
+        "t_count": 84,
+        "wait_levels": 38,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 4
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 555,
+          "patch_cell_slices": 626040,
+          "allocated_area_patches": 1128,
+          "t_count": 84,
+          "wait_levels": 38,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "efa71dcd664769b8176f687f59240bf392daf031b574be221a07d2248665d13b",
+          "schedule_seconds": 0.23303959995973855
+        },
+        "rank_queue": {
+          "runtime_steps": 555,
+          "patch_cell_slices": 626040,
+          "allocated_area_patches": 1128,
+          "t_count": 84,
+          "wait_levels": 38,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "a2d2427c0932a0e035676776bfa7c8c85ffc791e45479568067c634684837d47",
+          "schedule_seconds": 0.2074492999818176
+        }
+      },
+      "native_plan_sha256": "6273604a2174959b7400f47fc09a70d9bd6675bf23bf5b1bf2c197ae484b64b3",
+      "native_replay_seconds": 0.020515299984253943
+    },
+    {
+      "family": "toffoli",
+      "circuit": "toffoli/barenco-tof-5",
+      "factories": 2,
+      "mode": "in_place",
+      "smoke_input": false,
+      "qasm_sha256": "c0c3bb08b72da43354213a882ad3de2a7829b2f27ca5641cb2e7b92d1908241a",
+      "native_compile_seconds": 0.041035100002773106,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 625,
+        "patch_cell_slices": 245000,
+        "allocated_area_patches": 392,
+        "t_count": 84,
+        "wait_levels": 90,
+        "used_factory_count": 2,
+        "peak_concurrent_injections": 2
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 625,
+          "patch_cell_slices": 245000,
+          "allocated_area_patches": 392,
+          "t_count": 84,
+          "wait_levels": 90,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "9997be1494bed40c4c57432343482b46ab3c54bca035a8c1a54b7f8a1b96895a",
+          "schedule_seconds": 0.07765449990984052
+        },
+        "rank_queue": {
+          "runtime_steps": 625,
+          "patch_cell_slices": 245000,
+          "allocated_area_patches": 392,
+          "t_count": 84,
+          "wait_levels": 90,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "90b448d6ea3b001bacf04d1d118fee6688fc9fc07b4c10b9b1fa247883b2591e",
+          "schedule_seconds": 0.07560049998573959
+        }
+      },
+      "native_plan_sha256": "9e29d9c6938ecaca60debd72eb3e0a5c0df022fbc0b934b18ece96da086ddda2",
+      "native_replay_seconds": 0.01906089996919036
+    },
+    {
+      "family": "field_arithmetic",
+      "circuit": "gf-mult/gfmult-gf2",
+      "factories": 4,
+      "mode": "backside_horizontal",
+      "smoke_input": false,
+      "qasm_sha256": "8e0b9dbb0b8b736396457dd378c4bdaf0b716450df0f758052b18b2b1ec37ba6",
+      "native_compile_seconds": 0.01394909992814064,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 157,
+        "patch_cell_slices": 77558,
+        "allocated_area_patches": 494,
+        "t_count": 21,
+        "wait_levels": 11,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 3
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 152,
+          "patch_cell_slices": 75088,
+          "allocated_area_patches": 494,
+          "t_count": 21,
+          "wait_levels": 12,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "46a129763680fcaa2a93261b5122b285ae0bd23674dee58f9516fde45d64767a",
+          "schedule_seconds": 0.019808399956673384
+        },
+        "rank_queue": {
+          "runtime_steps": 152,
+          "patch_cell_slices": 75088,
+          "allocated_area_patches": 494,
+          "t_count": 21,
+          "wait_levels": 12,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "46a129763680fcaa2a93261b5122b285ae0bd23674dee58f9516fde45d64767a",
+          "schedule_seconds": 0.02004009997472167
+        }
+      },
+      "native_plan_sha256": "4f6ae08669a78622254c0bfe528d29c9ca07f0a7f13a002fe3b169b73312dee7",
+      "native_replay_seconds": 0.006271100020967424
+    },
+    {
+      "family": "field_arithmetic",
+      "circuit": "gf-mult/gfmult-gf2",
+      "factories": 4,
+      "mode": "backside_vertical",
+      "smoke_input": false,
+      "qasm_sha256": "8e0b9dbb0b8b736396457dd378c4bdaf0b716450df0f758052b18b2b1ec37ba6",
+      "native_compile_seconds": 0.012655900092795491,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 152,
+        "patch_cell_slices": 175104,
+        "allocated_area_patches": 1152,
+        "t_count": 21,
+        "wait_levels": 12,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 4
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 152,
+          "patch_cell_slices": 175104,
+          "allocated_area_patches": 1152,
+          "t_count": 21,
+          "wait_levels": 12,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "36982ce6a1ba31477ad7ca6ef797a0c07ca14513ca8e0a50e06e2a3643772b81",
+          "schedule_seconds": 0.06850349996238947
+        },
+        "rank_queue": {
+          "runtime_steps": 152,
+          "patch_cell_slices": 175104,
+          "allocated_area_patches": 1152,
+          "t_count": 21,
+          "wait_levels": 12,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "36982ce6a1ba31477ad7ca6ef797a0c07ca14513ca8e0a50e06e2a3643772b81",
+          "schedule_seconds": 0.043713900027796626
+        }
+      },
+      "native_plan_sha256": "f44510dccfac8aa98011dafba70439b688cf5f34a2e01d60cfe404c07376538c",
+      "native_replay_seconds": 0.006309000076726079
+    },
+    {
+      "family": "field_arithmetic",
+      "circuit": "gf-mult/gfmult-gf2",
+      "factories": 2,
+      "mode": "in_place",
+      "smoke_input": false,
+      "qasm_sha256": "8e0b9dbb0b8b736396457dd378c4bdaf0b716450df0f758052b18b2b1ec37ba6",
+      "native_compile_seconds": 0.012133700074627995,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 178,
+        "patch_cell_slices": 71022,
+        "allocated_area_patches": 399,
+        "t_count": 21,
+        "wait_levels": 36,
+        "used_factory_count": 2,
+        "peak_concurrent_injections": 2
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 178,
+          "patch_cell_slices": 71022,
+          "allocated_area_patches": 399,
+          "t_count": 21,
+          "wait_levels": 36,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "c502015aa230477dbf8c19bf0ab61506aaefcc4860872de26086b6f5ce166382",
+          "schedule_seconds": 0.017605300061404705
+        },
+        "rank_queue": {
+          "runtime_steps": 178,
+          "patch_cell_slices": 71022,
+          "allocated_area_patches": 399,
+          "t_count": 21,
+          "wait_levels": 36,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "c502015aa230477dbf8c19bf0ab61506aaefcc4860872de26086b6f5ce166382",
+          "schedule_seconds": 0.018579399911686778
+        }
+      },
+      "native_plan_sha256": "e3fb458617f60f8e2e2c7709a9e7a4d21ce375d7bb1c155c4c3dd368a3de7751",
+      "native_replay_seconds": 0.006360700004734099
+    },
+    {
+      "family": "field_arithmetic",
+      "circuit": "gf-mult/gfmult-gf4",
+      "factories": 4,
+      "mode": "backside_horizontal",
+      "smoke_input": false,
+      "qasm_sha256": "e5150d1791a7d5caa180238ba954b53863295ea68e3e26e1c059358347b7f558",
+      "native_compile_seconds": 0.06404079997446388,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 464,
+        "patch_cell_slices": 838448,
+        "allocated_area_patches": 1807,
+        "t_count": 63,
+        "wait_levels": 31,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 4
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 438,
+          "patch_cell_slices": 791466,
+          "allocated_area_patches": 1807,
+          "t_count": 63,
+          "wait_levels": 43,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "fcd086ef0d9505dd75938ec3a817caa6e3b0b0d7ed4b400a8dfd904e043d3e6e",
+          "schedule_seconds": 0.121870799921453
+        },
+        "rank_queue": {
+          "runtime_steps": 438,
+          "patch_cell_slices": 791466,
+          "allocated_area_patches": 1807,
+          "t_count": 63,
+          "wait_levels": 43,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "fcd086ef0d9505dd75938ec3a817caa6e3b0b0d7ed4b400a8dfd904e043d3e6e",
+          "schedule_seconds": 0.12260459992103279
+        }
+      },
+      "native_plan_sha256": "100b4ab89c68ff1f7b729ae6b6f364b41bbec922c33ffcdadc67214838efd527",
+      "native_replay_seconds": 0.042081600055098534
+    },
+    {
+      "family": "field_arithmetic",
+      "circuit": "gf-mult/gfmult-gf4",
+      "factories": 4,
+      "mode": "backside_vertical",
+      "smoke_input": false,
+      "qasm_sha256": "e5150d1791a7d5caa180238ba954b53863295ea68e3e26e1c059358347b7f558",
+      "native_compile_seconds": 0.06030389992520213,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 444,
+        "patch_cell_slices": 1609056,
+        "allocated_area_patches": 3624,
+        "t_count": 63,
+        "wait_levels": 41,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 4
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 438,
+          "patch_cell_slices": 1587312,
+          "allocated_area_patches": 3624,
+          "t_count": 63,
+          "wait_levels": 43,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "b3231080455e0cc8fb6da76df380da5fc02b4f8bae59ec7907b6abdf73873901",
+          "schedule_seconds": 0.22784419998060912
+        },
+        "rank_queue": {
+          "runtime_steps": 438,
+          "patch_cell_slices": 1587312,
+          "allocated_area_patches": 3624,
+          "t_count": 63,
+          "wait_levels": 43,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "b3231080455e0cc8fb6da76df380da5fc02b4f8bae59ec7907b6abdf73873901",
+          "schedule_seconds": 0.25143910001497716
+        }
+      },
+      "native_plan_sha256": "ae3d044ae18936b4cad8cefe514986015214472f6cbc10912fd3c1a624e03651",
+      "native_replay_seconds": 0.03907619998790324
+    },
+    {
+      "family": "field_arithmetic",
+      "circuit": "gf-mult/gfmult-gf4",
+      "factories": 2,
+      "mode": "in_place",
+      "smoke_input": false,
+      "qasm_sha256": "e5150d1791a7d5caa180238ba954b53863295ea68e3e26e1c059358347b7f558",
+      "native_compile_seconds": 0.05571770004462451,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 582,
+        "patch_cell_slices": 651840,
+        "allocated_area_patches": 1120,
+        "t_count": 63,
+        "wait_levels": 161,
+        "used_factory_count": 2,
+        "peak_concurrent_injections": 2
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 582,
+          "patch_cell_slices": 651840,
+          "allocated_area_patches": 1120,
+          "t_count": 63,
+          "wait_levels": 161,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "f2382779c851098e29f84b7ff1093b7c273c3d08ccfcd59837c1939b096db529",
+          "schedule_seconds": 0.08533919998444617
+        },
+        "rank_queue": {
+          "runtime_steps": 582,
+          "patch_cell_slices": 651840,
+          "allocated_area_patches": 1120,
+          "t_count": 63,
+          "wait_levels": 161,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "f2382779c851098e29f84b7ff1093b7c273c3d08ccfcd59837c1939b096db529",
+          "schedule_seconds": 0.08436910004820675
+        }
+      },
+      "native_plan_sha256": "990e16c404000b7bd3b3860a4ab2c97c96988c46110cf3e955c0a3ef7a613c4f",
+      "native_replay_seconds": 0.034974099951796234
+    },
+    {
+      "family": "field_arithmetic",
+      "circuit": "gf-mult/gf2e4-mult",
+      "factories": 4,
+      "mode": "backside_horizontal",
+      "smoke_input": false,
+      "qasm_sha256": "4261f94bed08aa3760b71d3bb74a14723bf96eaa0bbfcc6840302e2f9b4e6fed",
+      "native_compile_seconds": 0.06374570005573332,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 684,
+        "patch_cell_slices": 729144,
+        "allocated_area_patches": 1066,
+        "t_count": 112,
+        "wait_levels": 37,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 3
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 670,
+          "patch_cell_slices": 714220,
+          "allocated_area_patches": 1066,
+          "t_count": 112,
+          "wait_levels": 47,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "b333790953b411a05e0f0951a6d538d8188cfee213659d7da07b00a78a661a07",
+          "schedule_seconds": 0.1904056000057608
+        },
+        "rank_queue": {
+          "runtime_steps": 670,
+          "patch_cell_slices": 714220,
+          "allocated_area_patches": 1066,
+          "t_count": 112,
+          "wait_levels": 47,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "b333790953b411a05e0f0951a6d538d8188cfee213659d7da07b00a78a661a07",
+          "schedule_seconds": 0.1906582999508828
+        }
+      },
+      "native_plan_sha256": "fa44e54c3de76432350b0d348086d44b7ed97cd591a914ea2afd3a5e97fa418c",
+      "native_replay_seconds": 0.031098600011318922
+    },
+    {
+      "family": "field_arithmetic",
+      "circuit": "gf-mult/gf2e4-mult",
+      "factories": 4,
+      "mode": "backside_vertical",
+      "smoke_input": false,
+      "qasm_sha256": "4261f94bed08aa3760b71d3bb74a14723bf96eaa0bbfcc6840302e2f9b4e6fed",
+      "native_compile_seconds": 0.09512260009068996,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 676,
+        "patch_cell_slices": 1525056,
+        "allocated_area_patches": 2256,
+        "t_count": 112,
+        "wait_levels": 47,
+        "used_factory_count": 4,
+        "peak_concurrent_injections": 4
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 670,
+          "patch_cell_slices": 1511520,
+          "allocated_area_patches": 2256,
+          "t_count": 112,
+          "wait_levels": 47,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "a8f06d895db8e8a4e102b1db464d0de169ad90aab15d7c56ae4e517c435b0dc1",
+          "schedule_seconds": 0.3947144999401644
+        },
+        "rank_queue": {
+          "runtime_steps": 670,
+          "patch_cell_slices": 1511520,
+          "allocated_area_patches": 2256,
+          "t_count": 112,
+          "wait_levels": 47,
+          "used_factory_count": 4,
+          "peak_concurrent_injections": 4,
+          "plan_sha256": "a8f06d895db8e8a4e102b1db464d0de169ad90aab15d7c56ae4e517c435b0dc1",
+          "schedule_seconds": 0.39381060004234314
+        }
+      },
+      "native_plan_sha256": "15d31563107086889ecffe629178bcc3c041b2f7838c9517d29c49aef467de7c",
+      "native_replay_seconds": 0.03641010005958378
+    },
+    {
+      "family": "field_arithmetic",
+      "circuit": "gf-mult/gf2e4-mult",
+      "factories": 2,
+      "mode": "in_place",
+      "smoke_input": false,
+      "qasm_sha256": "4261f94bed08aa3760b71d3bb74a14723bf96eaa0bbfcc6840302e2f9b4e6fed",
+      "native_compile_seconds": 0.06314530002418905,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 814,
+        "patch_cell_slices": 586894,
+        "allocated_area_patches": 721,
+        "t_count": 112,
+        "wait_levels": 173,
+        "used_factory_count": 2,
+        "peak_concurrent_injections": 2
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 814,
+          "patch_cell_slices": 586894,
+          "allocated_area_patches": 721,
+          "t_count": 112,
+          "wait_levels": 173,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "d14303b775c3b5c198abe29da667a3bbde158b407f524353b316a12aebd5b6cb",
+          "schedule_seconds": 0.13427999999839813
+        },
+        "rank_queue": {
+          "runtime_steps": 814,
+          "patch_cell_slices": 586894,
+          "allocated_area_patches": 721,
+          "t_count": 112,
+          "wait_levels": 173,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "9de39993f51274d774d19bc1e239ed401dd085a9d73f3fe2cf7f56e1f142dbaa",
+          "schedule_seconds": 0.13632320007309318
+        }
+      },
+      "native_plan_sha256": "691a3824d3518aa6a25bbbdfda2d11cb23e7e96f58e636e47382b38b6e729450",
+      "native_replay_seconds": 0.0584792000008747
+    },
+    {
+      "family": "control",
+      "circuit": "algorithms/ghz8",
+      "factories": 4,
+      "mode": "backside_horizontal",
+      "smoke_input": false,
+      "qasm_sha256": "2916cfb093e5550ad0c3c91605a2ac4cb30f2cfa7d52de2993d7158753b8923d",
+      "native_compile_seconds": 0.0023858000058680773,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 22,
+        "patch_cell_slices": 2156,
+        "allocated_area_patches": 98,
+        "t_count": 0,
+        "wait_levels": 0,
+        "used_factory_count": 0,
+        "peak_concurrent_injections": 0
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 22,
+          "patch_cell_slices": 2156,
+          "allocated_area_patches": 98,
+          "t_count": 0,
+          "wait_levels": 0,
+          "used_factory_count": 0,
+          "peak_concurrent_injections": 0,
+          "plan_sha256": "6ebee7a84434eb13e20e1569ed72890e202a236cb1f2c3567ead3edb2f788f68",
+          "schedule_seconds": 0.0007645000005140901
+        },
+        "rank_queue": {
+          "runtime_steps": 22,
+          "patch_cell_slices": 2156,
+          "allocated_area_patches": 98,
+          "t_count": 0,
+          "wait_levels": 0,
+          "used_factory_count": 0,
+          "peak_concurrent_injections": 0,
+          "plan_sha256": "6ebee7a84434eb13e20e1569ed72890e202a236cb1f2c3567ead3edb2f788f68",
+          "schedule_seconds": 0.0006936000427231193
+        }
+      },
+      "native_plan_sha256": "6ebee7a84434eb13e20e1569ed72890e202a236cb1f2c3567ead3edb2f788f68",
+      "native_replay_seconds": 0.0010918999323621392
+    },
+    {
+      "family": "control",
+      "circuit": "algorithms/ghz8",
+      "factories": 4,
+      "mode": "backside_vertical",
+      "smoke_input": false,
+      "qasm_sha256": "2916cfb093e5550ad0c3c91605a2ac4cb30f2cfa7d52de2993d7158753b8923d",
+      "native_compile_seconds": 0.0019265000009909272,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 22,
+        "patch_cell_slices": 3388,
+        "allocated_area_patches": 154,
+        "t_count": 0,
+        "wait_levels": 0,
+        "used_factory_count": 0,
+        "peak_concurrent_injections": 0
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 22,
+          "patch_cell_slices": 3388,
+          "allocated_area_patches": 154,
+          "t_count": 0,
+          "wait_levels": 0,
+          "used_factory_count": 0,
+          "peak_concurrent_injections": 0,
+          "plan_sha256": "ecf85b6abe95d67a478935c415a1d7e5c3283379dd9c3dd78317bacbf91057f7",
+          "schedule_seconds": 0.0006451000226661563
+        },
+        "rank_queue": {
+          "runtime_steps": 22,
+          "patch_cell_slices": 3388,
+          "allocated_area_patches": 154,
+          "t_count": 0,
+          "wait_levels": 0,
+          "used_factory_count": 0,
+          "peak_concurrent_injections": 0,
+          "plan_sha256": "ecf85b6abe95d67a478935c415a1d7e5c3283379dd9c3dd78317bacbf91057f7",
+          "schedule_seconds": 0.0006788999307900667
+        }
+      },
+      "native_plan_sha256": "ecf85b6abe95d67a478935c415a1d7e5c3283379dd9c3dd78317bacbf91057f7",
+      "native_replay_seconds": 0.0007170999888330698
+    },
+    {
+      "family": "control",
+      "circuit": "algorithms/ghz8",
+      "factories": 2,
+      "mode": "in_place",
+      "smoke_input": false,
+      "qasm_sha256": "2916cfb093e5550ad0c3c91605a2ac4cb30f2cfa7d52de2993d7158753b8923d",
+      "native_compile_seconds": 0.002125800005160272,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 22,
+        "patch_cell_slices": 2772,
+        "allocated_area_patches": 126,
+        "t_count": 0,
+        "wait_levels": 0,
+        "used_factory_count": 0,
+        "peak_concurrent_injections": 0
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 22,
+          "patch_cell_slices": 2772,
+          "allocated_area_patches": 126,
+          "t_count": 0,
+          "wait_levels": 0,
+          "used_factory_count": 0,
+          "peak_concurrent_injections": 0,
+          "plan_sha256": "7600f0661f3e002dfdbf92a6c1231f52565cd69c3d9d6865f79b1012e79ccade",
+          "schedule_seconds": 0.0006424000021070242
+        },
+        "rank_queue": {
+          "runtime_steps": 22,
+          "patch_cell_slices": 2772,
+          "allocated_area_patches": 126,
+          "t_count": 0,
+          "wait_levels": 0,
+          "used_factory_count": 0,
+          "peak_concurrent_injections": 0,
+          "plan_sha256": "7600f0661f3e002dfdbf92a6c1231f52565cd69c3d9d6865f79b1012e79ccade",
+          "schedule_seconds": 0.0006926000351086259
+        }
+      },
+      "native_plan_sha256": "7600f0661f3e002dfdbf92a6c1231f52565cd69c3d9d6865f79b1012e79ccade",
+      "native_replay_seconds": 0.0007071999134495854
+    },
+    {
+      "family": "control",
+      "circuit": "parallel-t/par-t-cx-dep",
+      "factories": 4,
+      "mode": "backside_horizontal",
+      "smoke_input": false,
+      "qasm_sha256": "50b890a4bcc8cbadc7d1afc59be143695b67db81767396e0a82639a6b53db012",
+      "native_compile_seconds": 0.0014739000471308827,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 13,
+        "patch_cell_slices": 6422,
+        "allocated_area_patches": 494,
+        "t_count": 2,
+        "wait_levels": 9,
+        "used_factory_count": 2,
+        "peak_concurrent_injections": 2
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 13,
+          "patch_cell_slices": 6422,
+          "allocated_area_patches": 494,
+          "t_count": 2,
+          "wait_levels": 9,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "5361fb0b187b97f0b91ed64cd3c5957d04c8e4bd18987a40e1bf71c113fa1e9c",
+          "schedule_seconds": 0.0016084000235423446
+        },
+        "rank_queue": {
+          "runtime_steps": 13,
+          "patch_cell_slices": 6422,
+          "allocated_area_patches": 494,
+          "t_count": 2,
+          "wait_levels": 9,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "5361fb0b187b97f0b91ed64cd3c5957d04c8e4bd18987a40e1bf71c113fa1e9c",
+          "schedule_seconds": 0.0017648000502958894
+        }
+      },
+      "native_plan_sha256": "641b87f902d639bd0020b4cc47dc6cbbbfeac1c7b28c9b2f5eceb641e41b91b9",
+      "native_replay_seconds": 0.0004197000525891781
+    },
+    {
+      "family": "control",
+      "circuit": "parallel-t/par-t-cx-dep",
+      "factories": 4,
+      "mode": "backside_vertical",
+      "smoke_input": false,
+      "qasm_sha256": "50b890a4bcc8cbadc7d1afc59be143695b67db81767396e0a82639a6b53db012",
+      "native_compile_seconds": 0.0012187999673187733,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 13,
+        "patch_cell_slices": 7176,
+        "allocated_area_patches": 552,
+        "t_count": 2,
+        "wait_levels": 9,
+        "used_factory_count": 2,
+        "peak_concurrent_injections": 2
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 13,
+          "patch_cell_slices": 7176,
+          "allocated_area_patches": 552,
+          "t_count": 2,
+          "wait_levels": 9,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "541f8e3c2e03f2ba28b0f81549ce7870ed9a790c30ee7939f63b100e58c70adf",
+          "schedule_seconds": 0.001728000002913177
+        },
+        "rank_queue": {
+          "runtime_steps": 13,
+          "patch_cell_slices": 7176,
+          "allocated_area_patches": 552,
+          "t_count": 2,
+          "wait_levels": 9,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "541f8e3c2e03f2ba28b0f81549ce7870ed9a790c30ee7939f63b100e58c70adf",
+          "schedule_seconds": 0.0018717999337241054
+        }
+      },
+      "native_plan_sha256": "8d71fbc33eed9b6daf0aed0c14ff543be3751bd84da9787119e0b42414476291",
+      "native_replay_seconds": 0.0005415000487118959
+    },
+    {
+      "family": "control",
+      "circuit": "parallel-t/par-t-cx-dep",
+      "factories": 2,
+      "mode": "in_place",
+      "smoke_input": false,
+      "qasm_sha256": "50b890a4bcc8cbadc7d1afc59be143695b67db81767396e0a82639a6b53db012",
+      "native_compile_seconds": 0.0012599000474438071,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 13,
+        "patch_cell_slices": 2912,
+        "allocated_area_patches": 224,
+        "t_count": 2,
+        "wait_levels": 9,
+        "used_factory_count": 2,
+        "peak_concurrent_injections": 2
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 13,
+          "patch_cell_slices": 2912,
+          "allocated_area_patches": 224,
+          "t_count": 2,
+          "wait_levels": 9,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "b3721863446b55458e2dace5bccfc23f20db1e104a3fb6cc85b144c97b898c78",
+          "schedule_seconds": 0.0008580998983234167
+        },
+        "rank_queue": {
+          "runtime_steps": 13,
+          "patch_cell_slices": 2912,
+          "allocated_area_patches": 224,
+          "t_count": 2,
+          "wait_levels": 9,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 2,
+          "plan_sha256": "b3721863446b55458e2dace5bccfc23f20db1e104a3fb6cc85b144c97b898c78",
+          "schedule_seconds": 0.0009831000352278352
+        }
+      },
+      "native_plan_sha256": "61da18aa79cc2b7d98b8e6c90b68f200a1609babd9835843209582bf48055063",
+      "native_replay_seconds": 0.0003664999967440963
+    },
+    {
+      "family": "control",
+      "circuit": "t-factory/t-factory-sandwich",
+      "factories": 4,
+      "mode": "backside_horizontal",
+      "smoke_input": false,
+      "qasm_sha256": "1574a98889896e78f92c40b10596faf60f6dbb0903a1120dd28909028fd5de94",
+      "native_compile_seconds": 0.001317500020377338,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 21,
+        "patch_cell_slices": 10374,
+        "allocated_area_patches": 494,
+        "t_count": 2,
+        "wait_levels": 11,
+        "used_factory_count": 2,
+        "peak_concurrent_injections": 1
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 21,
+          "patch_cell_slices": 10374,
+          "allocated_area_patches": 494,
+          "t_count": 2,
+          "wait_levels": 11,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 1,
+          "plan_sha256": "3840794d3c2a80b6407aece8ccd768ba563743bb0acac00bc3d7162702544425",
+          "schedule_seconds": 0.0027523000026121736
+        },
+        "rank_queue": {
+          "runtime_steps": 21,
+          "patch_cell_slices": 10374,
+          "allocated_area_patches": 494,
+          "t_count": 2,
+          "wait_levels": 11,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 1,
+          "plan_sha256": "3840794d3c2a80b6407aece8ccd768ba563743bb0acac00bc3d7162702544425",
+          "schedule_seconds": 0.00285950000397861
+        }
+      },
+      "native_plan_sha256": "be11b0e0f50613174cff1bfe06c32a7a49e7c3b7c939ccc397a71d7ae868b3f5",
+      "native_replay_seconds": 0.00040010001976042986
+    },
+    {
+      "family": "control",
+      "circuit": "t-factory/t-factory-sandwich",
+      "factories": 4,
+      "mode": "backside_vertical",
+      "smoke_input": false,
+      "qasm_sha256": "1574a98889896e78f92c40b10596faf60f6dbb0903a1120dd28909028fd5de94",
+      "native_compile_seconds": 0.0012567999074235559,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 21,
+        "patch_cell_slices": 10584,
+        "allocated_area_patches": 504,
+        "t_count": 2,
+        "wait_levels": 11,
+        "used_factory_count": 2,
+        "peak_concurrent_injections": 1
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 21,
+          "patch_cell_slices": 10584,
+          "allocated_area_patches": 504,
+          "t_count": 2,
+          "wait_levels": 11,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 1,
+          "plan_sha256": "6fcb7e82ece07d022548ad8ac58eb561756d2a850cb356a7581fd307b84713c3",
+          "schedule_seconds": 0.002892600023187697
+        },
+        "rank_queue": {
+          "runtime_steps": 21,
+          "patch_cell_slices": 10584,
+          "allocated_area_patches": 504,
+          "t_count": 2,
+          "wait_levels": 11,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 1,
+          "plan_sha256": "6fcb7e82ece07d022548ad8ac58eb561756d2a850cb356a7581fd307b84713c3",
+          "schedule_seconds": 0.0027347999857738614
+        }
+      },
+      "native_plan_sha256": "d82419ad36e9f9af2d970f3208ae24cf0b0a835fd7315857662c72fbfc58c785",
+      "native_replay_seconds": 0.0003991000121459365
+    },
+    {
+      "family": "control",
+      "circuit": "t-factory/t-factory-sandwich",
+      "factories": 2,
+      "mode": "in_place",
+      "smoke_input": false,
+      "qasm_sha256": "1574a98889896e78f92c40b10596faf60f6dbb0903a1120dd28909028fd5de94",
+      "native_compile_seconds": 0.0012161999475210905,
+      "status": "ok",
+      "author": {
+        "runtime_steps": 21,
+        "patch_cell_slices": 4410,
+        "allocated_area_patches": 210,
+        "t_count": 2,
+        "wait_levels": 11,
+        "used_factory_count": 2,
+        "peak_concurrent_injections": 1
+      },
+      "policies": {
+        "rank": {
+          "runtime_steps": 21,
+          "patch_cell_slices": 4410,
+          "allocated_area_patches": 210,
+          "t_count": 2,
+          "wait_levels": 11,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 1,
+          "plan_sha256": "b3183d6925017efafd25d0db89d483f1601b1886d8f08486fc276bf1929468a7",
+          "schedule_seconds": 0.001288199913688004
+        },
+        "rank_queue": {
+          "runtime_steps": 21,
+          "patch_cell_slices": 4410,
+          "allocated_area_patches": 210,
+          "t_count": 2,
+          "wait_levels": 11,
+          "used_factory_count": 2,
+          "peak_concurrent_injections": 1,
+          "plan_sha256": "b3183d6925017efafd25d0db89d483f1601b1886d8f08486fc276bf1929468a7",
+          "schedule_seconds": 0.0013770000077784061
+        }
+      },
+      "native_plan_sha256": "23fb8a4f53349adcb7c1735cf546a85ac9e5176759842175da9b068ebbc3389a",
+      "native_replay_seconds": 0.0005336999893188477
+    }
+  ],
+  "complete": true
+}

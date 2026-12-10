@@ -1,0 +1,169 @@
+{
+ "complete": true,
+ "commit": "8cd7ecca0850f0714932963af1ed4ef760a0fea6",
+ "frozen": {
+  "mixed_8q:bus": {
+   "listed": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "nearest": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "selected": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "transfer": [
+    [
+     0,
+     6
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "cap_listed": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "cap_nearest": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ]
+  }
+ },
+ "policies_sha256": "25544b7940e0f8193b3e3b97bb7d9c134093f1b77c85a5fe81c89c0b2dcb7425",
+ "schedules": 1,
+ "cycles": 613,
+ "totals": {
+  "listed": "610",
+  "nearest": "627",
+  "selected": "652",
+  "transfer": "624",
+  "cap_listed": "643",
+  "cap_nearest": "627",
+  "individual": "543",
+  "synchronized": "779"
+ },
+ "bootstrap_ratio_95": {
+  "selected/nearest": [
+   1.039872408293461,
+   1.039872408293461
+  ],
+  "cap_listed/listed": [
+   1.0540983606557377,
+   1.0540983606557377
+  ],
+  "cap_nearest/nearest": [
+   1.0,
+   1.0
+  ],
+  "transfer/nearest": [
+   0.9952153110047847,
+   0.9952153110047847
+  ],
+  "selected/synchronized": [
+   0.8369704749679076,
+   0.8369704749679076
+  ]
+ },
+ "rows": [
+  {
+   "circuit": "mixed_8q",
+   "mode": "bus",
+   "seed": 993181,
+   "cycles": 613,
+   "service": {
+    "listed": "610",
+    "nearest": "627",
+    "selected": "652",
+    "transfer": "624",
+    "cap_listed": "643",
+    "cap_nearest": "627",
+    "individual": "543",
+    "synchronized": "779"
+   }
+  }
+ ]
+}

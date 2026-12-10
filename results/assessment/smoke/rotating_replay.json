@@ -1,0 +1,245 @@
+{
+ "complete": true,
+ "commit": "8cd7ecca0850f0714932963af1ed4ef760a0fea6",
+ "frozen": {
+  "mixed_8q:bus": {
+   "listed": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "nearest": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "selected": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "transfer": [
+    [
+     0,
+     6
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "cap_listed": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "cap_nearest": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "rotating": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "rotating_list": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "rotating_short": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ]
+  }
+ },
+ "policies_sha256": "3e4033b3fdd7ff40adf648ca546af12b3d975ef2cf29bf21811ed286ffe5bd50",
+ "schedules": 1,
+ "cycles": 576,
+ "totals": {
+  "listed": "486",
+  "nearest": "483",
+  "selected": "465",
+  "transfer": "440",
+  "cap_listed": "475",
+  "cap_nearest": "483",
+  "rotating": "465",
+  "rotating_list": "475",
+  "rotating_short": "483",
+  "individual": "352",
+  "synchronized": "708"
+ },
+ "bootstrap_ratio_95": {
+  "selected/nearest": [
+   0.9627329192546584,
+   0.9627329192546584
+  ],
+  "cap_listed/listed": [
+   0.977366255144033,
+   0.977366255144033
+  ],
+  "cap_nearest/nearest": [
+   1.0,
+   1.0
+  ],
+  "transfer/nearest": [
+   0.9109730848861284,
+   0.9109730848861284
+  ],
+  "selected/synchronized": [
+   0.6567796610169492,
+   0.6567796610169492
+  ],
+  "rotating/nearest": [
+   0.9627329192546584,
+   0.9627329192546584
+  ],
+  "rotating/selected": [
+   1.0,
+   1.0
+  ],
+  "rotating_list/listed": [
+   0.977366255144033,
+   0.977366255144033
+  ],
+  "rotating_short/nearest": [
+   1.0,
+   1.0
+  ]
+ },
+ "rows": [
+  {
+   "circuit": "mixed_8q",
+   "mode": "bus",
+   "seed": 1793181,
+   "cycles": 576,
+   "service": {
+    "listed": "486",
+    "nearest": "483",
+    "selected": "465",
+    "transfer": "440",
+    "cap_listed": "475",
+    "cap_nearest": "483",
+    "rotating": "465",
+    "rotating_list": "475",
+    "rotating_short": "483",
+    "individual": "352",
+    "synchronized": "708"
+   }
+  }
+ ]
+}

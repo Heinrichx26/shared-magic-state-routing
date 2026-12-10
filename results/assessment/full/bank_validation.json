@@ -1,0 +1,6520 @@
+{
+ "complete": true,
+ "sharpness": [
+  {
+   "outputs": 1,
+   "marginal_rate": "1",
+   "bank_rate": "1",
+   "factor": 1
+  },
+  {
+   "outputs": 2,
+   "marginal_rate": "1/2",
+   "bank_rate": "1",
+   "factor": 2
+  },
+  {
+   "outputs": 3,
+   "marginal_rate": "1/3",
+   "bank_rate": "1",
+   "factor": 3
+  },
+  {
+   "outputs": 4,
+   "marginal_rate": "1/4",
+   "bank_rate": "1",
+   "factor": 4
+  },
+  {
+   "outputs": 8,
+   "marginal_rate": "1/8",
+   "bank_rate": "1",
+   "factor": 8
+  },
+  {
+   "outputs": 16,
+   "marginal_rate": "1/16",
+   "bank_rate": "1",
+   "factor": 16
+  },
+  {
+   "outputs": 32,
+   "marginal_rate": "1/32",
+   "bank_rate": "1",
+   "factor": 32
+  }
+ ],
+ "finite_sample": [
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 128,
+   "seed": 71203,
+   "exact": 0.20833333333333334,
+   "point": 0.21788194444444445,
+   "lower95": 0.15089777227474707,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 128,
+   "seed": 71204,
+   "exact": 0.20833333333333334,
+   "point": 0.20225694444444445,
+   "lower95": 0.15350193894141373,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 128,
+   "seed": 71205,
+   "exact": 0.20833333333333334,
+   "point": 0.19791666666666666,
+   "lower95": 0.15002971671919152,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 128,
+   "seed": 71206,
+   "exact": 0.20833333333333334,
+   "point": 0.203125,
+   "lower95": 0.15697416116363597,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 128,
+   "seed": 71207,
+   "exact": 0.20833333333333334,
+   "point": 0.2152777777777778,
+   "lower95": 0.14829360560808041,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 128,
+   "seed": 71208,
+   "exact": 0.20833333333333334,
+   "point": 0.21875,
+   "lower95": 0.15871027227474707,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 128,
+   "seed": 71209,
+   "exact": 0.20833333333333334,
+   "point": 0.22135416666666666,
+   "lower95": 0.14916166116363597,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 128,
+   "seed": 71210,
+   "exact": 0.20833333333333334,
+   "point": 0.21006944444444445,
+   "lower95": 0.15697416116363597,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 128,
+   "seed": 71211,
+   "exact": 0.20833333333333334,
+   "point": 0.21961805555555555,
+   "lower95": 0.14395332783030262,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 128,
+   "seed": 71212,
+   "exact": 0.20833333333333334,
+   "point": 0.20572916666666666,
+   "lower95": 0.14308527227474707,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 128,
+   "seed": 71213,
+   "exact": 0.20833333333333334,
+   "point": 0.2013888888888889,
+   "lower95": 0.15002971671919152,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 128,
+   "seed": 71214,
+   "exact": 0.20833333333333334,
+   "point": 0.21180555555555555,
+   "lower95": 0.14395332783030262,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 128,
+   "seed": 71215,
+   "exact": 0.20833333333333334,
+   "point": 0.20225694444444445,
+   "lower95": 0.16044638338585818,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 128,
+   "seed": 71216,
+   "exact": 0.20833333333333334,
+   "point": 0.1970486111111111,
+   "lower95": 0.15176582783030262,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 128,
+   "seed": 71217,
+   "exact": 0.20833333333333334,
+   "point": 0.2048611111111111,
+   "lower95": 0.14742555005252486,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 128,
+   "seed": 71218,
+   "exact": 0.20833333333333334,
+   "point": 0.1996527777777778,
+   "lower95": 0.14395332783030262,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 128,
+   "seed": 71219,
+   "exact": 0.20833333333333334,
+   "point": 0.203125,
+   "lower95": 0.15957832783030262,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 128,
+   "seed": 71220,
+   "exact": 0.20833333333333334,
+   "point": 0.21006944444444445,
+   "lower95": 0.15089777227474707,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 128,
+   "seed": 71221,
+   "exact": 0.20833333333333334,
+   "point": 0.20572916666666666,
+   "lower95": 0.14829360560808041,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 128,
+   "seed": 71222,
+   "exact": 0.20833333333333334,
+   "point": 0.2074652777777778,
+   "lower95": 0.16391860560808041,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 128,
+   "seed": 71223,
+   "exact": 0.20833333333333334,
+   "point": 0.20399305555555555,
+   "lower95": 0.13006443894141373,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 128,
+   "seed": 71224,
+   "exact": 0.20833333333333334,
+   "point": 0.2013888888888889,
+   "lower95": 0.15697416116363597,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 128,
+   "seed": 71225,
+   "exact": 0.20833333333333334,
+   "point": 0.1996527777777778,
+   "lower95": 0.15176582783030262,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 128,
+   "seed": 71226,
+   "exact": 0.20833333333333334,
+   "point": 0.21875,
+   "lower95": 0.14742555005252486,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 128,
+   "seed": 71227,
+   "exact": 0.20833333333333334,
+   "point": 0.2204861111111111,
+   "lower95": 0.14916166116363597,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 128,
+   "seed": 71228,
+   "exact": 0.20833333333333334,
+   "point": 0.20833333333333334,
+   "lower95": 0.15147686674545396,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 128,
+   "seed": 71229,
+   "exact": 0.20833333333333334,
+   "point": 0.19618055555555555,
+   "lower95": 0.16565471671919152,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 128,
+   "seed": 71230,
+   "exact": 0.20833333333333334,
+   "point": 0.2109375,
+   "lower95": 0.16912693894141373,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 128,
+   "seed": 71231,
+   "exact": 0.20833333333333334,
+   "point": 0.2126736111111111,
+   "lower95": 0.1465574944969693,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 128,
+   "seed": 71232,
+   "exact": 0.20833333333333334,
+   "point": 0.2013888888888889,
+   "lower95": 0.14308527227474707,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 128,
+   "seed": 71233,
+   "exact": 0.20833333333333334,
+   "point": 0.1909722222222222,
+   "lower95": 0.14308527227474707,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 128,
+   "seed": 71234,
+   "exact": 0.20833333333333334,
+   "point": 0.21180555555555555,
+   "lower95": 0.15871027227474707,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 512,
+   "seed": 71203,
+   "exact": 0.20833333333333334,
+   "point": 0.2033420138888889,
+   "lower95": 0.16898187224848465,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 512,
+   "seed": 71204,
+   "exact": 0.20833333333333334,
+   "point": 0.21571180555555555,
+   "lower95": 0.17831346947070686,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 512,
+   "seed": 71205,
+   "exact": 0.20833333333333334,
+   "point": 0.20833333333333334,
+   "lower95": 0.18243673335959576,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 512,
+   "seed": 71206,
+   "exact": 0.20833333333333334,
+   "point": 0.21028645833333334,
+   "lower95": 0.18048360835959576,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 512,
+   "seed": 71207,
+   "exact": 0.20833333333333334,
+   "point": 0.20703125,
+   "lower95": 0.17440721947070686,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 512,
+   "seed": 71208,
+   "exact": 0.20833333333333334,
+   "point": 0.20572916666666666,
+   "lower95": 0.1852579139151513,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 512,
+   "seed": 71209,
+   "exact": 0.20833333333333334,
+   "point": 0.2068142361111111,
+   "lower95": 0.18070062224848465,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 512,
+   "seed": 71210,
+   "exact": 0.20833333333333334,
+   "point": 0.20442708333333334,
+   "lower95": 0.1817856916929291,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 512,
+   "seed": 71211,
+   "exact": 0.20833333333333334,
+   "point": 0.2113715277777778,
+   "lower95": 0.18113465002626242,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 512,
+   "seed": 71212,
+   "exact": 0.20833333333333334,
+   "point": 0.2105034722222222,
+   "lower95": 0.17896451113737355,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 512,
+   "seed": 71213,
+   "exact": 0.20833333333333334,
+   "point": 0.20811631944444445,
+   "lower95": 0.1833047889151513,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 512,
+   "seed": 71214,
+   "exact": 0.20833333333333334,
+   "point": 0.20789930555555555,
+   "lower95": 0.17809645558181797,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 512,
+   "seed": 71215,
+   "exact": 0.20833333333333334,
+   "point": 0.20985243055555555,
+   "lower95": 0.1754922889151513,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 512,
+   "seed": 71216,
+   "exact": 0.20833333333333334,
+   "point": 0.21549479166666666,
+   "lower95": 0.18308777502626242,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 512,
+   "seed": 71217,
+   "exact": 0.20833333333333334,
+   "point": 0.20833333333333334,
+   "lower95": 0.18417284447070686,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 512,
+   "seed": 71218,
+   "exact": 0.20833333333333334,
+   "point": 0.2094184027777778,
+   "lower95": 0.18243673335959576,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 512,
+   "seed": 71219,
+   "exact": 0.20833333333333334,
+   "point": 0.2133246527777778,
+   "lower95": 0.1852579139151513,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 512,
+   "seed": 71220,
+   "exact": 0.20833333333333334,
+   "point": 0.2087673611111111,
+   "lower95": 0.18113465002626242,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 512,
+   "seed": 71221,
+   "exact": 0.20833333333333334,
+   "point": 0.2068142361111111,
+   "lower95": 0.18048360835959576,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 512,
+   "seed": 71222,
+   "exact": 0.20833333333333334,
+   "point": 0.212890625,
+   "lower95": 0.18417284447070686,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 512,
+   "seed": 71223,
+   "exact": 0.20833333333333334,
+   "point": 0.21180555555555555,
+   "lower95": 0.1798325666929291,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 512,
+   "seed": 71224,
+   "exact": 0.20833333333333334,
+   "point": 0.20638020833333334,
+   "lower95": 0.1813516639151513,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 512,
+   "seed": 71225,
+   "exact": 0.20833333333333334,
+   "point": 0.1996527777777778,
+   "lower95": 0.17722840002626242,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 512,
+   "seed": 71226,
+   "exact": 0.20833333333333334,
+   "point": 0.2035590277777778,
+   "lower95": 0.18070062224848465,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 512,
+   "seed": 71227,
+   "exact": 0.20833333333333334,
+   "point": 0.20052083333333334,
+   "lower95": 0.1817856916929291,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 512,
+   "seed": 71228,
+   "exact": 0.20833333333333334,
+   "point": 0.20225694444444445,
+   "lower95": 0.17809645558181797,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 512,
+   "seed": 71229,
+   "exact": 0.20833333333333334,
+   "point": 0.208984375,
+   "lower95": 0.1757093028040402,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 512,
+   "seed": 71230,
+   "exact": 0.20833333333333334,
+   "point": 0.2163628472222222,
+   "lower95": 0.18070062224848465,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 512,
+   "seed": 71231,
+   "exact": 0.20833333333333334,
+   "point": 0.20616319444444445,
+   "lower95": 0.1778794416929291,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 512,
+   "seed": 71232,
+   "exact": 0.20833333333333334,
+   "point": 0.2146267361111111,
+   "lower95": 0.17527527502626242,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 512,
+   "seed": 71233,
+   "exact": 0.20833333333333334,
+   "point": 0.20789930555555555,
+   "lower95": 0.17657735835959576,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 512,
+   "seed": 71234,
+   "exact": 0.20833333333333334,
+   "point": 0.20030381944444445,
+   "lower95": 0.18308777502626242,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71203,
+   "exact": 0.20833333333333334,
+   "point": 0.21012369791666666,
+   "lower95": 0.19326914792979788,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71204,
+   "exact": 0.20833333333333334,
+   "point": 0.21028645833333334,
+   "lower95": 0.19402869654090898,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71205,
+   "exact": 0.20833333333333334,
+   "point": 0.2074652777777778,
+   "lower95": 0.19419145695757567,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71206,
+   "exact": 0.20833333333333334,
+   "point": 0.2070855034722222,
+   "lower95": 0.19473399167979788,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71207,
+   "exact": 0.20833333333333334,
+   "point": 0.21034071180555555,
+   "lower95": 0.19261810626313122,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71208,
+   "exact": 0.20833333333333334,
+   "point": 0.2109917534722222,
+   "lower95": 0.19462548473535343,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71209,
+   "exact": 0.20833333333333334,
+   "point": 0.2089301215277778,
+   "lower95": 0.19267235973535343,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71210,
+   "exact": 0.20833333333333334,
+   "point": 0.20594618055555555,
+   "lower95": 0.1933234014020201,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71211,
+   "exact": 0.20833333333333334,
+   "point": 0.2082248263888889,
+   "lower95": 0.19484249862424233,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71212,
+   "exact": 0.20833333333333334,
+   "point": 0.2087131076388889,
+   "lower95": 0.19370317570757567,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71213,
+   "exact": 0.20833333333333334,
+   "point": 0.20838758680555555,
+   "lower95": 0.19250959931868677,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71214,
+   "exact": 0.20833333333333334,
+   "point": 0.20914713541666666,
+   "lower95": 0.19614458195757567,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71215,
+   "exact": 0.20833333333333334,
+   "point": 0.2082790798611111,
+   "lower95": 0.19316064098535343,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71216,
+   "exact": 0.20833333333333334,
+   "point": 0.20963541666666666,
+   "lower95": 0.19392018959646454,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71217,
+   "exact": 0.20833333333333334,
+   "point": 0.21044921875,
+   "lower95": 0.1982062139020201,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71218,
+   "exact": 0.20833333333333334,
+   "point": 0.20556640625,
+   "lower95": 0.19044796737424233,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71219,
+   "exact": 0.20833333333333334,
+   "point": 0.2077365451388889,
+   "lower95": 0.19033946042979788,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71220,
+   "exact": 0.20833333333333334,
+   "point": 0.20621744791666666,
+   "lower95": 0.19435421737424233,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71221,
+   "exact": 0.20833333333333334,
+   "point": 0.20860460069444445,
+   "lower95": 0.19538503334646454,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71222,
+   "exact": 0.20833333333333334,
+   "point": 0.2099609375,
+   "lower95": 0.19272661320757567,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71223,
+   "exact": 0.20833333333333334,
+   "point": 0.20817057291666666,
+   "lower95": 0.19402869654090898,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71224,
+   "exact": 0.20833333333333334,
+   "point": 0.2062717013888889,
+   "lower95": 0.19489675209646454,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71225,
+   "exact": 0.20833333333333334,
+   "point": 0.20958116319444445,
+   "lower95": 0.18985117917979788,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71226,
+   "exact": 0.20833333333333334,
+   "point": 0.20686848958333334,
+   "lower95": 0.19305213404090898,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71227,
+   "exact": 0.20833333333333334,
+   "point": 0.2119140625,
+   "lower95": 0.19419145695757567,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71228,
+   "exact": 0.20833333333333334,
+   "point": 0.2080078125,
+   "lower95": 0.19950829723535343,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71229,
+   "exact": 0.20833333333333334,
+   "point": 0.2074652777777778,
+   "lower95": 0.19397444306868677,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71230,
+   "exact": 0.20833333333333334,
+   "point": 0.20979817708333334,
+   "lower95": 0.19522227292979788,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71231,
+   "exact": 0.20833333333333334,
+   "point": 0.2079535590277778,
+   "lower95": 0.19370317570757567,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71232,
+   "exact": 0.20833333333333334,
+   "point": 0.20762803819444445,
+   "lower95": 0.19581906112424233,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71233,
+   "exact": 0.20833333333333334,
+   "point": 0.21299913194444445,
+   "lower95": 0.19299788056868677,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71234,
+   "exact": 0.20833333333333334,
+   "point": 0.2094184027777778,
+   "lower95": 0.19592756806868677,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71203,
+   "exact": 0.20833333333333334,
+   "point": 0.2088080512152778,
+   "lower95": 0.2011131980968434,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71204,
+   "exact": 0.20833333333333334,
+   "point": 0.20728895399305555,
+   "lower95": 0.20157435261073228,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71205,
+   "exact": 0.20833333333333334,
+   "point": 0.2077365451388889,
+   "lower95": 0.2008690574718434,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71206,
+   "exact": 0.20833333333333334,
+   "point": 0.2078314887152778,
+   "lower95": 0.20161504271489894,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71207,
+   "exact": 0.20833333333333334,
+   "point": 0.2084282769097222,
+   "lower95": 0.20028583264545452,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71208,
+   "exact": 0.20833333333333334,
+   "point": 0.21024576822916666,
+   "lower95": 0.2000145652843434,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71209,
+   "exact": 0.20833333333333334,
+   "point": 0.20650227864583334,
+   "lower95": 0.20203550712462118,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71210,
+   "exact": 0.20833333333333334,
+   "point": 0.20787217881944445,
+   "lower95": 0.20265942205517673,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71211,
+   "exact": 0.20833333333333334,
+   "point": 0.20936414930555555,
+   "lower95": 0.20108607136073228,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71212,
+   "exact": 0.20833333333333334,
+   "point": 0.2093505859375,
+   "lower95": 0.20044859306212118,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71213,
+   "exact": 0.20833333333333334,
+   "point": 0.2072075737847222,
+   "lower95": 0.20169642292323228,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71214,
+   "exact": 0.20833333333333334,
+   "point": 0.20894368489583334,
+   "lower95": 0.20085549410378783,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71215,
+   "exact": 0.20833333333333334,
+   "point": 0.2081841362847222,
+   "lower95": 0.2011131980968434,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71216,
+   "exact": 0.20833333333333334,
+   "point": 0.20869954427083334,
+   "lower95": 0.20017732570101007,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71217,
+   "exact": 0.20833333333333334,
+   "point": 0.2086724175347222,
+   "lower95": 0.20210332396489894,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71218,
+   "exact": 0.20833333333333334,
+   "point": 0.2072075737847222,
+   "lower95": 0.20130308524962118,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71219,
+   "exact": 0.20833333333333334,
+   "point": 0.20914713541666666,
+   "lower95": 0.20202194375656563,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71220,
+   "exact": 0.20833333333333334,
+   "point": 0.2073432074652778,
+   "lower95": 0.19956697413851007,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71221,
+   "exact": 0.20833333333333334,
+   "point": 0.2103271484375,
+   "lower95": 0.20040790295795452,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71222,
+   "exact": 0.20833333333333334,
+   "point": 0.20955403645833334,
+   "lower95": 0.20307988646489894,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71223,
+   "exact": 0.20833333333333334,
+   "point": 0.2066650390625,
+   "lower95": 0.20067917031906563,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71224,
+   "exact": 0.20833333333333334,
+   "point": 0.20628526475694445,
+   "lower95": 0.20039433958989894,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71225,
+   "exact": 0.20833333333333334,
+   "point": 0.21053059895833334,
+   "lower95": 0.20244240816628783,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71226,
+   "exact": 0.20833333333333334,
+   "point": 0.20792643229166666,
+   "lower95": 0.20138446545795452,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71227,
+   "exact": 0.20833333333333334,
+   "point": 0.20652940538194445,
+   "lower95": 0.20031295938156563,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71228,
+   "exact": 0.20833333333333334,
+   "point": 0.20845540364583334,
+   "lower95": 0.2011131980968434,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71229,
+   "exact": 0.20833333333333334,
+   "point": 0.20841471354166666,
+   "lower95": 0.20112676146489894,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71230,
+   "exact": 0.20833333333333334,
+   "point": 0.20762803819444445,
+   "lower95": 0.20149297240239894,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71231,
+   "exact": 0.20833333333333334,
+   "point": 0.20707194010416666,
+   "lower95": 0.20042146632601007,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71232,
+   "exact": 0.20833333333333334,
+   "point": 0.2070855034722222,
+   "lower95": 0.20012307222878783,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71233,
+   "exact": 0.20833333333333334,
+   "point": 0.2070990668402778,
+   "lower95": 0.20195412691628783,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71234,
+   "exact": 0.20833333333333334,
+   "point": 0.20960828993055555,
+   "lower95": 0.20115388820101007,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 128,
+   "seed": 71203,
+   "exact": 0.22743055555555555,
+   "point": 0.21788194444444445,
+   "lower95": 0.1469195750787873,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 128,
+   "seed": 71204,
+   "exact": 0.22743055555555555,
+   "point": 0.2282986111111111,
+   "lower95": 0.17751853341212062,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 128,
+   "seed": 71205,
+   "exact": 0.22743055555555555,
+   "point": 0.2309027777777778,
+   "lower95": 0.1527789500787873,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 128,
+   "seed": 71206,
+   "exact": 0.22743055555555555,
+   "point": 0.234375,
+   "lower95": 0.15342999174545396,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 128,
+   "seed": 71207,
+   "exact": 0.22743055555555555,
+   "point": 0.2421875,
+   "lower95": 0.14366436674545396,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 128,
+   "seed": 71208,
+   "exact": 0.22743055555555555,
+   "point": 0.23177083333333334,
+   "lower95": 0.15017478341212062,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 128,
+   "seed": 71209,
+   "exact": 0.22743055555555555,
+   "point": 0.2282986111111111,
+   "lower95": 0.16775290841212062,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 128,
+   "seed": 71210,
+   "exact": 0.22743055555555555,
+   "point": 0.2222222222222222,
+   "lower95": 0.1430133250787873,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 128,
+   "seed": 71211,
+   "exact": 0.22743055555555555,
+   "point": 0.2309027777777778,
+   "lower95": 0.1391070750787873,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 128,
+   "seed": 71212,
+   "exact": 0.22743055555555555,
+   "point": 0.22569444444444445,
+   "lower95": 0.1273883250787873,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 128,
+   "seed": 71213,
+   "exact": 0.22743055555555555,
+   "point": 0.2282986111111111,
+   "lower95": 0.1508258250787873,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 128,
+   "seed": 71214,
+   "exact": 0.22743055555555555,
+   "point": 0.2144097222222222,
+   "lower95": 0.15017478341212062,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 128,
+   "seed": 71215,
+   "exact": 0.22743055555555555,
+   "point": 0.22743055555555555,
+   "lower95": 0.1469195750787873,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 128,
+   "seed": 71216,
+   "exact": 0.22743055555555555,
+   "point": 0.2300347222222222,
+   "lower95": 0.14431540841212062,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 128,
+   "seed": 71217,
+   "exact": 0.22743055555555555,
+   "point": 0.22916666666666666,
+   "lower95": 0.13194561674545396,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 128,
+   "seed": 71218,
+   "exact": 0.22743055555555555,
+   "point": 0.21875,
+   "lower95": 0.14822165841212062,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 128,
+   "seed": 71219,
+   "exact": 0.22743055555555555,
+   "point": 0.2204861111111111,
+   "lower95": 0.1508258250787873,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 128,
+   "seed": 71220,
+   "exact": 0.22743055555555555,
+   "point": 0.2222222222222222,
+   "lower95": 0.15342999174545396,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 128,
+   "seed": 71221,
+   "exact": 0.22743055555555555,
+   "point": 0.2230902777777778,
+   "lower95": 0.1644977000787873,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 128,
+   "seed": 71222,
+   "exact": 0.22743055555555555,
+   "point": 0.2361111111111111,
+   "lower95": 0.14626853341212062,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 128,
+   "seed": 71223,
+   "exact": 0.22743055555555555,
+   "point": 0.2230902777777778,
+   "lower95": 0.14952374174545396,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 128,
+   "seed": 71224,
+   "exact": 0.22743055555555555,
+   "point": 0.2222222222222222,
+   "lower95": 0.14626853341212062,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 128,
+   "seed": 71225,
+   "exact": 0.22743055555555555,
+   "point": 0.2230902777777778,
+   "lower95": 0.1508258250787873,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 128,
+   "seed": 71226,
+   "exact": 0.22743055555555555,
+   "point": 0.2404513888888889,
+   "lower95": 0.14822165841212062,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 128,
+   "seed": 71227,
+   "exact": 0.22743055555555555,
+   "point": 0.22135416666666666,
+   "lower95": 0.14236228341212062,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 128,
+   "seed": 71228,
+   "exact": 0.22743055555555555,
+   "point": 0.22743055555555555,
+   "lower95": 0.14366436674545396,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 128,
+   "seed": 71229,
+   "exact": 0.22743055555555555,
+   "point": 0.24305555555555555,
+   "lower95": 0.1566852000787873,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 128,
+   "seed": 71230,
+   "exact": 0.22743055555555555,
+   "point": 0.23697916666666666,
+   "lower95": 0.1527789500787873,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 128,
+   "seed": 71231,
+   "exact": 0.22743055555555555,
+   "point": 0.2265625,
+   "lower95": 0.1508258250787873,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 128,
+   "seed": 71232,
+   "exact": 0.22743055555555555,
+   "point": 0.2300347222222222,
+   "lower95": 0.1488727000787873,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 128,
+   "seed": 71233,
+   "exact": 0.22743055555555555,
+   "point": 0.22743055555555555,
+   "lower95": 0.14236228341212062,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 128,
+   "seed": 71234,
+   "exact": 0.22743055555555555,
+   "point": 0.2387152777777778,
+   "lower95": 0.14757061674545396,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 512,
+   "seed": 71203,
+   "exact": 0.22743055555555555,
+   "point": 0.22960069444444445,
+   "lower95": 0.1917866104560603,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 512,
+   "seed": 71204,
+   "exact": 0.22743055555555555,
+   "point": 0.22743055555555555,
+   "lower95": 0.19357697503939364,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 512,
+   "seed": 71205,
+   "exact": 0.22743055555555555,
+   "point": 0.2328559027777778,
+   "lower95": 0.1952045792060603,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 512,
+   "seed": 71206,
+   "exact": 0.22743055555555555,
+   "point": 0.2300347222222222,
+   "lower95": 0.19487905837272698,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 512,
+   "seed": 71207,
+   "exact": 0.22743055555555555,
+   "point": 0.2387152777777778,
+   "lower95": 0.1888569229560603,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 512,
+   "seed": 71208,
+   "exact": 0.22743055555555555,
+   "point": 0.23177083333333334,
+   "lower95": 0.1893452042060603,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 512,
+   "seed": 71209,
+   "exact": 0.22743055555555555,
+   "point": 0.2289496527777778,
+   "lower95": 0.19292593337272698,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 512,
+   "seed": 71210,
+   "exact": 0.22743055555555555,
+   "point": 0.2228732638888889,
+   "lower95": 0.18657827712272698,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 512,
+   "seed": 71211,
+   "exact": 0.22743055555555555,
+   "point": 0.2287326388888889,
+   "lower95": 0.1966694229560603,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 512,
+   "seed": 71212,
+   "exact": 0.22743055555555555,
+   "point": 0.22743055555555555,
+   "lower95": 0.19748322503939364,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 512,
+   "seed": 71213,
+   "exact": 0.22743055555555555,
+   "point": 0.22721354166666666,
+   "lower95": 0.19113556878939364,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 512,
+   "seed": 71214,
+   "exact": 0.22743055555555555,
+   "point": 0.2289496527777778,
+   "lower95": 0.19357697503939364,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 512,
+   "seed": 71215,
+   "exact": 0.22743055555555555,
+   "point": 0.21961805555555555,
+   "lower95": 0.19632562224848465,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 512,
+   "seed": 71216,
+   "exact": 0.22743055555555555,
+   "point": 0.22352430555555555,
+   "lower95": 0.1971577042060603,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 512,
+   "seed": 71217,
+   "exact": 0.22743055555555555,
+   "point": 0.22330729166666666,
+   "lower95": 0.20187775628939364,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 512,
+   "seed": 71218,
+   "exact": 0.22743055555555555,
+   "point": 0.232421875,
+   "lower95": 0.19632562224848465,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 512,
+   "seed": 71219,
+   "exact": 0.22743055555555555,
+   "point": 0.21744791666666666,
+   "lower95": 0.19260041253939364,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 512,
+   "seed": 71220,
+   "exact": 0.22743055555555555,
+   "point": 0.232421875,
+   "lower95": 0.19567458058181797,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 512,
+   "seed": 71221,
+   "exact": 0.22743055555555555,
+   "point": 0.2326388888888889,
+   "lower95": 0.19390249587272698,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 512,
+   "seed": 71222,
+   "exact": 0.22743055555555555,
+   "point": 0.23111979166666666,
+   "lower95": 0.1942280167060603,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 512,
+   "seed": 71223,
+   "exact": 0.22743055555555555,
+   "point": 0.23328993055555555,
+   "lower95": 0.1927631729560603,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 512,
+   "seed": 71224,
+   "exact": 0.22743055555555555,
+   "point": 0.22547743055555555,
+   "lower95": 0.20138947503939364,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 512,
+   "seed": 71225,
+   "exact": 0.22743055555555555,
+   "point": 0.2263454861111111,
+   "lower95": 0.20218499724848465,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 512,
+   "seed": 71226,
+   "exact": 0.22743055555555555,
+   "point": 0.22395833333333334,
+   "lower95": 0.20025015212272698,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 512,
+   "seed": 71227,
+   "exact": 0.22743055555555555,
+   "point": 0.21940104166666666,
+   "lower95": 0.19285340002626242,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 512,
+   "seed": 71228,
+   "exact": 0.22743055555555555,
+   "point": 0.22764756944444445,
+   "lower95": 0.1935044416929291,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 512,
+   "seed": 71229,
+   "exact": 0.22743055555555555,
+   "point": 0.2280815972222222,
+   "lower95": 0.20659780837272698,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 512,
+   "seed": 71230,
+   "exact": 0.22743055555555555,
+   "point": 0.2345920138888889,
+   "lower95": 0.19829702712272698,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 512,
+   "seed": 71231,
+   "exact": 0.22743055555555555,
+   "point": 0.22178819444444445,
+   "lower95": 0.1893452042060603,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 512,
+   "seed": 71232,
+   "exact": 0.22743055555555555,
+   "point": 0.22960069444444445,
+   "lower95": 0.18853140212272698,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 512,
+   "seed": 71233,
+   "exact": 0.22743055555555555,
+   "point": 0.2228732638888889,
+   "lower95": 0.19390249587272698,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 512,
+   "seed": 71234,
+   "exact": 0.22743055555555555,
+   "point": 0.2263454861111111,
+   "lower95": 0.19415548335959576,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71203,
+   "exact": 0.22743055555555555,
+   "point": 0.2260199652777778,
+   "lower95": 0.21350569306868677,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71204,
+   "exact": 0.22743055555555555,
+   "point": 0.2273220486111111,
+   "lower95": 0.21307166529090898,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71205,
+   "exact": 0.22743055555555555,
+   "point": 0.2255859375,
+   "lower95": 0.2133429326520201,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71206,
+   "exact": 0.22743055555555555,
+   "point": 0.22542317708333334,
+   "lower95": 0.21171532848535343,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71207,
+   "exact": 0.22743055555555555,
+   "point": 0.2326388888888889,
+   "lower95": 0.21057600556868677,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71208,
+   "exact": 0.22743055555555555,
+   "point": 0.22867838541666666,
+   "lower95": 0.2172491826520201,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71209,
+   "exact": 0.22743055555555555,
+   "point": 0.22509765625,
+   "lower95": 0.21307166529090898,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71210,
+   "exact": 0.22743055555555555,
+   "point": 0.22526041666666666,
+   "lower95": 0.21323442570757567,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71211,
+   "exact": 0.22743055555555555,
+   "point": 0.2269965277777778,
+   "lower95": 0.21339718612424233,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71212,
+   "exact": 0.22743055555555555,
+   "point": 0.2268337673611111,
+   "lower95": 0.21594709931868677,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71213,
+   "exact": 0.22743055555555555,
+   "point": 0.22965494791666666,
+   "lower95": 0.21290890487424233,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71214,
+   "exact": 0.22743055555555555,
+   "point": 0.22667100694444445,
+   "lower95": 0.21486202987424233,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71215,
+   "exact": 0.22743055555555555,
+   "point": 0.22569444444444445,
+   "lower95": 0.21323442570757567,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71216,
+   "exact": 0.22743055555555555,
+   "point": 0.22884114583333334,
+   "lower95": 0.21242062362424233,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71217,
+   "exact": 0.22743055555555555,
+   "point": 0.2266167534722222,
+   "lower95": 0.21681515487424233,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71218,
+   "exact": 0.22743055555555555,
+   "point": 0.2255859375,
+   "lower95": 0.21437374862424233,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71219,
+   "exact": 0.22743055555555555,
+   "point": 0.22819010416666666,
+   "lower95": 0.21176958195757567,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71220,
+   "exact": 0.22743055555555555,
+   "point": 0.2261284722222222,
+   "lower95": 0.21507904376313122,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71221,
+   "exact": 0.22743055555555555,
+   "point": 0.23258463541666666,
+   "lower95": 0.21355994654090898,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71222,
+   "exact": 0.22743055555555555,
+   "point": 0.22819010416666666,
+   "lower95": 0.21182383542979788,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71223,
+   "exact": 0.22743055555555555,
+   "point": 0.2292751736111111,
+   "lower95": 0.21475352292979788,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71224,
+   "exact": 0.22743055555555555,
+   "point": 0.23036024305555555,
+   "lower95": 0.21198659584646454,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71225,
+   "exact": 0.22743055555555555,
+   "point": 0.2272677951388889,
+   "lower95": 0.21242062362424233,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71226,
+   "exact": 0.22743055555555555,
+   "point": 0.22607421875,
+   "lower95": 0.21231211667979788,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71227,
+   "exact": 0.22743055555555555,
+   "point": 0.23030598958333334,
+   "lower95": 0.21301741181868677,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71228,
+   "exact": 0.22743055555555555,
+   "point": 0.2263454861111111,
+   "lower95": 0.21068451251313122,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71229,
+   "exact": 0.22743055555555555,
+   "point": 0.2272677951388889,
+   "lower95": 0.21350569306868677,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71230,
+   "exact": 0.22743055555555555,
+   "point": 0.2287326388888889,
+   "lower95": 0.2167609014020201,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71231,
+   "exact": 0.22743055555555555,
+   "point": 0.2297634548611111,
+   "lower95": 0.21318017223535343,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71232,
+   "exact": 0.22743055555555555,
+   "point": 0.22395833333333334,
+   "lower95": 0.21117279376313122,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71233,
+   "exact": 0.22743055555555555,
+   "point": 0.2301974826388889,
+   "lower95": 0.21475352292979788,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71234,
+   "exact": 0.22743055555555555,
+   "point": 0.2277560763888889,
+   "lower95": 0.21220360973535343,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71203,
+   "exact": 0.22743055555555555,
+   "point": 0.2283664279513889,
+   "lower95": 0.22012904011073228,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71204,
+   "exact": 0.22743055555555555,
+   "point": 0.22755262586805555,
+   "lower95": 0.22021042031906563,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71205,
+   "exact": 0.22743055555555555,
+   "point": 0.2265353732638889,
+   "lower95": 0.21814878837462118,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71206,
+   "exact": 0.22743055555555555,
+   "point": 0.2267523871527778,
+   "lower95": 0.22000696979823228,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71207,
+   "exact": 0.22743055555555555,
+   "point": 0.22554524739583334,
+   "lower95": 0.22152606702045452,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71208,
+   "exact": 0.22743055555555555,
+   "point": 0.2268744574652778,
+   "lower95": 0.22065801146489894,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71209,
+   "exact": 0.22743055555555555,
+   "point": 0.2258843315972222,
+   "lower95": 0.21927454792323228,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71210,
+   "exact": 0.22743055555555555,
+   "point": 0.2278781467013889,
+   "lower95": 0.22130905313156563,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71211,
+   "exact": 0.22743055555555555,
+   "point": 0.22865125868055555,
+   "lower95": 0.2210106590343434,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71212,
+   "exact": 0.22743055555555555,
+   "point": 0.2288547092013889,
+   "lower95": 0.22073939167323228,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71213,
+   "exact": 0.22743055555555555,
+   "point": 0.22667100694444445,
+   "lower95": 0.21860994288851007,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71214,
+   "exact": 0.22743055555555555,
+   "point": 0.2271457248263889,
+   "lower95": 0.22141756007601007,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71215,
+   "exact": 0.22743055555555555,
+   "point": 0.2268744574652778,
+   "lower95": 0.2195458152843434,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71216,
+   "exact": 0.22743055555555555,
+   "point": 0.2280815972222222,
+   "lower95": 0.22189227795795452,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71217,
+   "exact": 0.22743055555555555,
+   "point": 0.2281222873263889,
+   "lower95": 0.22054950452045452,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71218,
+   "exact": 0.22743055555555555,
+   "point": 0.2263454861111111,
+   "lower95": 0.22059019462462118,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71219,
+   "exact": 0.22743055555555555,
+   "point": 0.2279324001736111,
+   "lower95": 0.2193016746593434,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71220,
+   "exact": 0.22743055555555555,
+   "point": 0.2271728515625,
+   "lower95": 0.22022398368712118,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71221,
+   "exact": 0.22743055555555555,
+   "point": 0.2281222873263889,
+   "lower95": 0.22034605399962118,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71222,
+   "exact": 0.22743055555555555,
+   "point": 0.2285698784722222,
+   "lower95": 0.21950512518017673,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71223,
+   "exact": 0.22743055555555555,
+   "point": 0.22550455729166666,
+   "lower95": 0.21977639254128783,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71224,
+   "exact": 0.22743055555555555,
+   "point": 0.2280544704861111,
+   "lower95": 0.21958650538851007,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71225,
+   "exact": 0.22743055555555555,
+   "point": 0.22859700520833334,
+   "lower95": 0.21932880139545452,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71226,
+   "exact": 0.22743055555555555,
+   "point": 0.2280544704861111,
+   "lower95": 0.21972213906906563,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71227,
+   "exact": 0.22743055555555555,
+   "point": 0.2279324001736111,
+   "lower95": 0.22030536389545452,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71228,
+   "exact": 0.22743055555555555,
+   "point": 0.2274441189236111,
+   "lower95": 0.21836580226351007,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71229,
+   "exact": 0.22743055555555555,
+   "point": 0.22667100694444445,
+   "lower95": 0.22069870156906563,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71230,
+   "exact": 0.22743055555555555,
+   "point": 0.22721354166666666,
+   "lower95": 0.2178368309093434,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71231,
+   "exact": 0.22743055555555555,
+   "point": 0.22694227430555555,
+   "lower95": 0.21949156181212118,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71232,
+   "exact": 0.22743055555555555,
+   "point": 0.22652180989583334,
+   "lower95": 0.22018329358295452,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71233,
+   "exact": 0.22743055555555555,
+   "point": 0.226806640625,
+   "lower95": 0.22124123629128783,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "sampled",
+   "marginal": "37/192",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71234,
+   "exact": 0.22743055555555555,
+   "point": 0.2296685112847222,
+   "lower95": 0.22010191337462118,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 128,
+   "seed": 71203,
+   "exact": 0.11538461538461539,
+   "point": 0.11448317307692307,
+   "lower95": 0.07445469267488261,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 128,
+   "seed": 71204,
+   "exact": 0.11538461538461539,
+   "point": 0.1123798076923077,
+   "lower95": 0.0756566157518057,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 128,
+   "seed": 71205,
+   "exact": 0.11538461538461539,
+   "point": 0.11388221153846154,
+   "lower95": 0.07144988498257493,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 128,
+   "seed": 71206,
+   "exact": 0.11538461538461539,
+   "point": 0.11087740384615384,
+   "lower95": 0.07445469267488261,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 128,
+   "seed": 71207,
+   "exact": 0.11538461538461539,
+   "point": 0.11778846153846154,
+   "lower95": 0.072651808059498,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 128,
+   "seed": 71208,
+   "exact": 0.11538461538461539,
+   "point": 0.12079326923076923,
+   "lower95": 0.07535613498257493,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 128,
+   "seed": 71209,
+   "exact": 0.11538461538461539,
+   "point": 0.1180889423076923,
+   "lower95": 0.07595709652103647,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 128,
+   "seed": 71210,
+   "exact": 0.11538461538461539,
+   "point": 0.11207932692307693,
+   "lower95": 0.07325276959795954,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 128,
+   "seed": 71211,
+   "exact": 0.11538461538461539,
+   "point": 0.1201923076923077,
+   "lower95": 0.06754363498257493,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 128,
+   "seed": 71212,
+   "exact": 0.11538461538461539,
+   "point": 0.11899038461538461,
+   "lower95": 0.0657407503671903,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 128,
+   "seed": 71213,
+   "exact": 0.11538461538461539,
+   "point": 0.11778846153846154,
+   "lower95": 0.07715901959795954,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 128,
+   "seed": 71214,
+   "exact": 0.11538461538461539,
+   "point": 0.11868990384615384,
+   "lower95": 0.06754363498257493,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 128,
+   "seed": 71215,
+   "exact": 0.11538461538461539,
+   "point": 0.11268028846153846,
+   "lower95": 0.07385373113642107,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 128,
+   "seed": 71216,
+   "exact": 0.11538461538461539,
+   "point": 0.1141826923076923,
+   "lower95": 0.0717503657518057,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 128,
+   "seed": 71217,
+   "exact": 0.11538461538461539,
+   "point": 0.11207932692307693,
+   "lower95": 0.06664219267488261,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 128,
+   "seed": 71218,
+   "exact": 0.11538461538461539,
+   "point": 0.10817307692307693,
+   "lower95": 0.07054844267488261,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 128,
+   "seed": 71219,
+   "exact": 0.11538461538461539,
+   "point": 0.11207932692307693,
+   "lower95": 0.07926238498257493,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 128,
+   "seed": 71220,
+   "exact": 0.11538461538461539,
+   "point": 0.11778846153846154,
+   "lower95": 0.07205084652103647,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 128,
+   "seed": 71221,
+   "exact": 0.11538461538461539,
+   "point": 0.11478365384615384,
+   "lower95": 0.07535613498257493,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 128,
+   "seed": 71222,
+   "exact": 0.11538461538461539,
+   "point": 0.1141826923076923,
+   "lower95": 0.07505565421334416,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 128,
+   "seed": 71223,
+   "exact": 0.11538461538461539,
+   "point": 0.1102764423076923,
+   "lower95": 0.06634171190565184,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 128,
+   "seed": 71224,
+   "exact": 0.11538461538461539,
+   "point": 0.1102764423076923,
+   "lower95": 0.076558058059498,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 128,
+   "seed": 71225,
+   "exact": 0.11538461538461539,
+   "point": 0.11177884615384616,
+   "lower95": 0.07144988498257493,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 128,
+   "seed": 71226,
+   "exact": 0.11538461538461539,
+   "point": 0.11778846153846154,
+   "lower95": 0.07205084652103647,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 128,
+   "seed": 71227,
+   "exact": 0.11538461538461539,
+   "point": 0.1171875,
+   "lower95": 0.072651808059498,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 128,
+   "seed": 71228,
+   "exact": 0.11538461538461539,
+   "point": 0.11658653846153846,
+   "lower95": 0.06814459652103647,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 128,
+   "seed": 71229,
+   "exact": 0.11538461538461539,
+   "point": 0.1141826923076923,
+   "lower95": 0.07986334652103647,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 128,
+   "seed": 71230,
+   "exact": 0.11538461538461539,
+   "point": 0.11899038461538461,
+   "lower95": 0.07896190421334416,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 128,
+   "seed": 71231,
+   "exact": 0.11538461538461539,
+   "point": 0.1141826923076923,
+   "lower95": 0.072651808059498,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 128,
+   "seed": 71232,
+   "exact": 0.11538461538461539,
+   "point": 0.1162860576923077,
+   "lower95": 0.07325276959795954,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 128,
+   "seed": 71233,
+   "exact": 0.11538461538461539,
+   "point": 0.11598557692307693,
+   "lower95": 0.07114940421334416,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 128,
+   "seed": 71234,
+   "exact": 0.11538461538461539,
+   "point": 0.1162860576923077,
+   "lower95": 0.07295228882872877,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 512,
+   "seed": 71203,
+   "exact": 0.11538461538461539,
+   "point": 0.11463341346153846,
+   "lower95": 0.08958612037590284,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 512,
+   "seed": 71204,
+   "exact": 0.11538461538461539,
+   "point": 0.11606069711538461,
+   "lower95": 0.092966529029749,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 512,
+   "seed": 71205,
+   "exact": 0.11538461538461539,
+   "point": 0.11786358173076923,
+   "lower95": 0.09529525499128746,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 512,
+   "seed": 71206,
+   "exact": 0.11538461538461539,
+   "point": 0.11703725961538461,
+   "lower95": 0.09514501460667207,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 512,
+   "seed": 71207,
+   "exact": 0.11538461538461539,
+   "point": 0.11365685096153846,
+   "lower95": 0.09168948576051823,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 512,
+   "seed": 71208,
+   "exact": 0.11538461538461539,
+   "point": 0.11478365384615384,
+   "lower95": 0.09529525499128746,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 512,
+   "seed": 71209,
+   "exact": 0.11538461538461539,
+   "point": 0.1143329326923077,
+   "lower95": 0.09702301941436439,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 512,
+   "seed": 71210,
+   "exact": 0.11538461538461539,
+   "point": 0.11170372596153846,
+   "lower95": 0.09672253864513361,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 512,
+   "seed": 71211,
+   "exact": 0.11538461538461539,
+   "point": 0.11756310096153846,
+   "lower95": 0.09559573576051823,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 512,
+   "seed": 71212,
+   "exact": 0.11538461538461539,
+   "point": 0.11681189903846154,
+   "lower95": 0.09439381268359516,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 512,
+   "seed": 71213,
+   "exact": 0.11538461538461539,
+   "point": 0.11583533653846154,
+   "lower95": 0.09732350018359516,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 512,
+   "seed": 71214,
+   "exact": 0.11538461538461539,
+   "point": 0.11591045673076923,
+   "lower95": 0.09334212999128746,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 512,
+   "seed": 71215,
+   "exact": 0.11538461538461539,
+   "point": 0.11545973557692307,
+   "lower95": 0.09349237037590284,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 512,
+   "seed": 71216,
+   "exact": 0.11538461538461539,
+   "point": 0.11801382211538461,
+   "lower95": 0.0948445338374413,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 512,
+   "seed": 71217,
+   "exact": 0.11538461538461539,
+   "point": 0.1161358173076923,
+   "lower95": 0.09754886076051823,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 512,
+   "seed": 71218,
+   "exact": 0.11538461538461539,
+   "point": 0.11868990384615384,
+   "lower95": 0.095896216529749,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 512,
+   "seed": 71219,
+   "exact": 0.11538461538461539,
+   "point": 0.1143329326923077,
+   "lower95": 0.0967976588374413,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 512,
+   "seed": 71220,
+   "exact": 0.11538461538461539,
+   "point": 0.11673677884615384,
+   "lower95": 0.094919654029749,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 512,
+   "seed": 71221,
+   "exact": 0.11538461538461539,
+   "point": 0.11681189903846154,
+   "lower95": 0.09259092806821054,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 512,
+   "seed": 71222,
+   "exact": 0.11538461538461539,
+   "point": 0.11929086538461539,
+   "lower95": 0.0949947742220567,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 512,
+   "seed": 71223,
+   "exact": 0.11538461538461539,
+   "point": 0.11838942307692307,
+   "lower95": 0.0930416492220567,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 512,
+   "seed": 71224,
+   "exact": 0.11538461538461539,
+   "point": 0.11245492788461539,
+   "lower95": 0.0958210963374413,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 512,
+   "seed": 71225,
+   "exact": 0.11538461538461539,
+   "point": 0.11200420673076923,
+   "lower95": 0.0940182117220567,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 512,
+   "seed": 71226,
+   "exact": 0.11538461538461539,
+   "point": 0.11380709134615384,
+   "lower95": 0.09732350018359516,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 512,
+   "seed": 71227,
+   "exact": 0.11538461538461539,
+   "point": 0.11057692307692307,
+   "lower95": 0.0928914088374413,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 512,
+   "seed": 71228,
+   "exact": 0.11538461538461539,
+   "point": 0.1104266826923077,
+   "lower95": 0.09319188960667207,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 512,
+   "seed": 71229,
+   "exact": 0.11538461538461539,
+   "point": 0.11741286057692307,
+   "lower95": 0.09341725018359516,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 512,
+   "seed": 71230,
+   "exact": 0.11538461538461539,
+   "point": 0.11951622596153846,
+   "lower95": 0.09334212999128746,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 512,
+   "seed": 71231,
+   "exact": 0.11538461538461539,
+   "point": 0.11365685096153846,
+   "lower95": 0.09221532710667207,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 512,
+   "seed": 71232,
+   "exact": 0.11538461538461539,
+   "point": 0.11778846153846154,
+   "lower95": 0.09356749056821054,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 512,
+   "seed": 71233,
+   "exact": 0.11538461538461539,
+   "point": 0.11410757211538461,
+   "lower95": 0.093943091529749,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 512,
+   "seed": 71234,
+   "exact": 0.11538461538461539,
+   "point": 0.11313100961538461,
+   "lower95": 0.0930416492220567,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71203,
+   "exact": 0.11538461538461539,
+   "point": 0.11675555889423077,
+   "lower95": 0.10496433422641296,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71204,
+   "exact": 0.11538461538461539,
+   "point": 0.1166240985576923,
+   "lower95": 0.10391265153410527,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71205,
+   "exact": 0.11538461538461539,
+   "point": 0.11508413461538461,
+   "lower95": 0.10389387148602834,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71206,
+   "exact": 0.11538461538461539,
+   "point": 0.11437049278846154,
+   "lower95": 0.10571553614948989,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71207,
+   "exact": 0.11538461538461539,
+   "point": 0.11602313701923077,
+   "lower95": 0.1044197128321822,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71208,
+   "exact": 0.11538461538461539,
+   "point": 0.11619215745192307,
+   "lower95": 0.10460751331295143,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71209,
+   "exact": 0.11538461538461539,
+   "point": 0.11529071514423077,
+   "lower95": 0.10535871523602834,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71210,
+   "exact": 0.11538461538461539,
+   "point": 0.11427659254807693,
+   "lower95": 0.10571553614948989,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71211,
+   "exact": 0.11538461538461539,
+   "point": 0.11643629807692307,
+   "lower95": 0.1050018943225668,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71212,
+   "exact": 0.11538461538461539,
+   "point": 0.11598557692307693,
+   "lower95": 0.1054901755725668,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71213,
+   "exact": 0.11538461538461539,
+   "point": 0.11453951322115384,
+   "lower95": 0.10492677413025911,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71214,
+   "exact": 0.11538461538461539,
+   "point": 0.1165301983173077,
+   "lower95": 0.10641039792833604,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71215,
+   "exact": 0.11538461538461539,
+   "point": 0.1156475360576923,
+   "lower95": 0.1039314315821822,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71216,
+   "exact": 0.11538461538461539,
+   "point": 0.11660531850961539,
+   "lower95": 0.10398777172641296,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71217,
+   "exact": 0.11538461538461539,
+   "point": 0.11705603966346154,
+   "lower95": 0.10432581259179757,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71218,
+   "exact": 0.11538461538461539,
+   "point": 0.11391977163461539,
+   "lower95": 0.10421313230333604,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71219,
+   "exact": 0.11538461538461539,
+   "point": 0.11542217548076923,
+   "lower95": 0.10310510946679757,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71220,
+   "exact": 0.11538461538461539,
+   "point": 0.11483999399038461,
+   "lower95": 0.10387509143795143,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71221,
+   "exact": 0.11538461538461539,
+   "point": 0.11529071514423077,
+   "lower95": 0.1058094363898745,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71222,
+   "exact": 0.11538461538461539,
+   "point": 0.11536583533653846,
+   "lower95": 0.10503945441872066,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71223,
+   "exact": 0.11538461538461539,
+   "point": 0.11478365384615384,
+   "lower95": 0.10577187629372066,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71224,
+   "exact": 0.11538461538461539,
+   "point": 0.11337515024038461,
+   "lower95": 0.10503945441872066,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71225,
+   "exact": 0.11538461538461539,
+   "point": 0.1158916766826923,
+   "lower95": 0.10244780778410527,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71226,
+   "exact": 0.11538461538461539,
+   "point": 0.1138446514423077,
+   "lower95": 0.1046638534571822,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71227,
+   "exact": 0.11538461538461539,
+   "point": 0.11696213942307693,
+   "lower95": 0.10363095081295143,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71228,
+   "exact": 0.11538461538461539,
+   "point": 0.11497145432692307,
+   "lower95": 0.10691745922641296,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71229,
+   "exact": 0.11538461538461539,
+   "point": 0.11562875600961539,
+   "lower95": 0.10430703254372066,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71230,
+   "exact": 0.11538461538461539,
+   "point": 0.1162860576923077,
+   "lower95": 0.1067108786975668,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71231,
+   "exact": 0.11538461538461539,
+   "point": 0.1133563701923077,
+   "lower95": 0.1042694724475668,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71232,
+   "exact": 0.11538461538461539,
+   "point": 0.11412635216346154,
+   "lower95": 0.10400655177448989,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71233,
+   "exact": 0.11538461538461539,
+   "point": 0.11754432091346154,
+   "lower95": 0.10479531379372066,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71234,
+   "exact": 0.11538461538461539,
+   "point": 0.1161358173076923,
+   "lower95": 0.10562163590910527,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71203,
+   "exact": 0.11538461538461539,
+   "point": 0.11562875600961539,
+   "lower95": 0.11119329241368724,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71204,
+   "exact": 0.11538461538461539,
+   "point": 0.11545504056490384,
+   "lower95": 0.11016977979349493,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71205,
+   "exact": 0.11538461538461539,
+   "point": 0.1151263897235577,
+   "lower95": 0.10948900305070647,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71206,
+   "exact": 0.11538461538461539,
+   "point": 0.11525315504807693,
+   "lower95": 0.110822386464168,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71207,
+   "exact": 0.11538461538461539,
+   "point": 0.11545034555288461,
+   "lower95": 0.1098739940362834,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71208,
+   "exact": 0.11538461538461539,
+   "point": 0.1162109375,
+   "lower95": 0.10977539878387955,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71209,
+   "exact": 0.11538461538461539,
+   "point": 0.11480712890625,
+   "lower95": 0.11063458598339879,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71210,
+   "exact": 0.11538461538461539,
+   "point": 0.11551607572115384,
+   "lower95": 0.11103835701705263,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71211,
+   "exact": 0.11538461538461539,
+   "point": 0.11653958834134616,
+   "lower95": 0.10997258928868724,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71212,
+   "exact": 0.11538461538461539,
+   "point": 0.11623441256009616,
+   "lower95": 0.109601683339168,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71213,
+   "exact": 0.11538461538461539,
+   "point": 0.11462871844951923,
+   "lower95": 0.11045148051464879,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71214,
+   "exact": 0.11538461538461539,
+   "point": 0.11574143629807693,
+   "lower95": 0.11060172089926416,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71215,
+   "exact": 0.11538461538461539,
+   "point": 0.11557241586538461,
+   "lower95": 0.1100570995050334,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71216,
+   "exact": 0.11538461538461539,
+   "point": 0.1153564453125,
+   "lower95": 0.10975661873580263,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71217,
+   "exact": 0.11538461538461539,
+   "point": 0.11571326622596154,
+   "lower95": 0.11003831945695647,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71218,
+   "exact": 0.11538461538461539,
+   "point": 0.1148822490985577,
+   "lower95": 0.11023550996176416,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71219,
+   "exact": 0.11538461538461539,
+   "point": 0.11549729567307693,
+   "lower95": 0.1106064159112834,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71220,
+   "exact": 0.11538461538461539,
+   "point": 0.11524376502403846,
+   "lower95": 0.10946552799061032,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71221,
+   "exact": 0.11538461538461539,
+   "point": 0.1165301983173077,
+   "lower95": 0.1101040496252257,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71222,
+   "exact": 0.11538461538461539,
+   "point": 0.11568509615384616,
+   "lower95": 0.11064397600743724,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71223,
+   "exact": 0.11538461538461539,
+   "point": 0.11436110276442307,
+   "lower95": 0.11077074133195647,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71224,
+   "exact": 0.11538461538461539,
+   "point": 0.11411696213942307,
+   "lower95": 0.110028929432918,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71225,
+   "exact": 0.11538461538461539,
+   "point": 0.11615459735576923,
+   "lower95": 0.10980356885599493,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71226,
+   "exact": 0.11538461538461539,
+   "point": 0.11510760967548077,
+   "lower95": 0.10953125815887955,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71227,
+   "exact": 0.11538461538461539,
+   "point": 0.11468036358173077,
+   "lower95": 0.10930120256993724,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71228,
+   "exact": 0.11538461538461539,
+   "point": 0.1159527118389423,
+   "lower95": 0.10927303249782186,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71229,
+   "exact": 0.11538461538461539,
+   "point": 0.11547382061298077,
+   "lower95": 0.11003362444493724,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71230,
+   "exact": 0.11538461538461539,
+   "point": 0.11547382061298077,
+   "lower95": 0.1099209441564757,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71231,
+   "exact": 0.11538461538461539,
+   "point": 0.11504187950721154,
+   "lower95": 0.10978948381993724,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71232,
+   "exact": 0.11538461538461539,
+   "point": 0.1146240234375,
+   "lower95": 0.10952186813484109,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71233,
+   "exact": 0.11538461538461539,
+   "point": 0.11539400540865384,
+   "lower95": 0.11016038976945647,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "independent",
+   "marginal": "1/10",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71234,
+   "exact": 0.11538461538461539,
+   "point": 0.11667104867788461,
+   "lower95": 0.10984112895214879,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 128,
+   "seed": 71203,
+   "exact": 0.10997596153846154,
+   "point": 0.10727163461538461,
+   "lower95": 0.06604123113642107,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 128,
+   "seed": 71204,
+   "exact": 0.10997596153846154,
+   "point": 0.10787259615384616,
+   "lower95": 0.08016382729026723,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 128,
+   "seed": 71205,
+   "exact": 0.10997596153846154,
+   "point": 0.11147836538461539,
+   "lower95": 0.068745558059498,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 128,
+   "seed": 71206,
+   "exact": 0.10997596153846154,
+   "point": 0.10997596153846154,
+   "lower95": 0.06904603882872877,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 128,
+   "seed": 71207,
+   "exact": 0.10997596153846154,
+   "point": 0.11658653846153846,
+   "lower95": 0.06453882729026723,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 128,
+   "seed": 71208,
+   "exact": 0.10997596153846154,
+   "point": 0.11568509615384616,
+   "lower95": 0.06754363498257493,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 128,
+   "seed": 71209,
+   "exact": 0.10997596153846154,
+   "point": 0.11117788461538461,
+   "lower95": 0.0756566157518057,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 128,
+   "seed": 71210,
+   "exact": 0.10997596153846154,
+   "point": 0.10727163461538461,
+   "lower95": 0.06423834652103647,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 128,
+   "seed": 71211,
+   "exact": 0.10997596153846154,
+   "point": 0.11207932692307693,
+   "lower95": 0.06243546190565185,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 128,
+   "seed": 71212,
+   "exact": 0.10997596153846154,
+   "point": 0.11177884615384616,
+   "lower95": 0.057026808059498,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 128,
+   "seed": 71213,
+   "exact": 0.10997596153846154,
+   "point": 0.11508413461538461,
+   "lower95": 0.0678441157518057,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 128,
+   "seed": 71214,
+   "exact": 0.10997596153846154,
+   "point": 0.10997596153846154,
+   "lower95": 0.06754363498257493,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 128,
+   "seed": 71215,
+   "exact": 0.10997596153846154,
+   "point": 0.10727163461538461,
+   "lower95": 0.06604123113642107,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 128,
+   "seed": 71216,
+   "exact": 0.10997596153846154,
+   "point": 0.11748798076923077,
+   "lower95": 0.064839308059498,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 128,
+   "seed": 71217,
+   "exact": 0.10997596153846154,
+   "point": 0.11117788461538461,
+   "lower95": 0.059130173444113386,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 128,
+   "seed": 71218,
+   "exact": 0.10997596153846154,
+   "point": 0.10366586538461539,
+   "lower95": 0.06664219267488261,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 128,
+   "seed": 71219,
+   "exact": 0.10997596153846154,
+   "point": 0.1063701923076923,
+   "lower95": 0.0678441157518057,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 128,
+   "seed": 71220,
+   "exact": 0.10997596153846154,
+   "point": 0.1084735576923077,
+   "lower95": 0.06904603882872877,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 128,
+   "seed": 71221,
+   "exact": 0.10997596153846154,
+   "point": 0.10907451923076923,
+   "lower95": 0.07415421190565184,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 128,
+   "seed": 71222,
+   "exact": 0.10997596153846154,
+   "point": 0.11268028846153846,
+   "lower95": 0.0657407503671903,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 128,
+   "seed": 71223,
+   "exact": 0.10997596153846154,
+   "point": 0.10667067307692307,
+   "lower95": 0.06724315421334416,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 128,
+   "seed": 71224,
+   "exact": 0.10997596153846154,
+   "point": 0.10576923076923077,
+   "lower95": 0.0657407503671903,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 128,
+   "seed": 71225,
+   "exact": 0.10997596153846154,
+   "point": 0.10757211538461539,
+   "lower95": 0.0678441157518057,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 128,
+   "seed": 71226,
+   "exact": 0.10997596153846154,
+   "point": 0.11298076923076923,
+   "lower95": 0.06664219267488261,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 128,
+   "seed": 71227,
+   "exact": 0.10997596153846154,
+   "point": 0.10516826923076923,
+   "lower95": 0.0639378657518057,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 128,
+   "seed": 71228,
+   "exact": 0.10997596153846154,
+   "point": 0.10787259615384616,
+   "lower95": 0.06453882729026723,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 128,
+   "seed": 71229,
+   "exact": 0.10997596153846154,
+   "point": 0.11508413461538461,
+   "lower95": 0.07054844267488261,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 128,
+   "seed": 71230,
+   "exact": 0.10997596153846154,
+   "point": 0.11388221153846154,
+   "lower95": 0.068745558059498,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 128,
+   "seed": 71231,
+   "exact": 0.10997596153846154,
+   "point": 0.11177884615384616,
+   "lower95": 0.0678441157518057,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 128,
+   "seed": 71232,
+   "exact": 0.10997596153846154,
+   "point": 0.1102764423076923,
+   "lower95": 0.06694267344411339,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 128,
+   "seed": 71233,
+   "exact": 0.10997596153846154,
+   "point": 0.1084735576923077,
+   "lower95": 0.0639378657518057,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 128,
+   "seed": 71234,
+   "exact": 0.10997596153846154,
+   "point": 0.11658653846153846,
+   "lower95": 0.06634171190565184,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 512,
+   "seed": 71203,
+   "exact": 0.10997596153846154,
+   "point": 0.11185396634615384,
+   "lower95": 0.08763299537590284,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 512,
+   "seed": 71204,
+   "exact": 0.10997596153846154,
+   "point": 0.11102764423076923,
+   "lower95": 0.08845931749128746,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 512,
+   "seed": 71205,
+   "exact": 0.10997596153846154,
+   "point": 0.11358173076923077,
+   "lower95": 0.08921051941436439,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 512,
+   "seed": 71206,
+   "exact": 0.10997596153846154,
+   "point": 0.11005108173076923,
+   "lower95": 0.089060279029749,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 512,
+   "seed": 71207,
+   "exact": 0.10997596153846154,
+   "point": 0.11545973557692307,
+   "lower95": 0.08628083191436439,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 512,
+   "seed": 71208,
+   "exact": 0.10997596153846154,
+   "point": 0.11253004807692307,
+   "lower95": 0.08650619249128746,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 512,
+   "seed": 71209,
+   "exact": 0.10997596153846154,
+   "point": 0.11170372596153846,
+   "lower95": 0.0881588367220567,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 512,
+   "seed": 71210,
+   "exact": 0.10997596153846154,
+   "point": 0.10899939903846154,
+   "lower95": 0.0852291492220567,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 512,
+   "seed": 71211,
+   "exact": 0.10997596153846154,
+   "point": 0.10990084134615384,
+   "lower95": 0.08988660114513361,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 512,
+   "seed": 71212,
+   "exact": 0.10997596153846154,
+   "point": 0.10892427884615384,
+   "lower95": 0.09026220210667207,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 512,
+   "seed": 71213,
+   "exact": 0.10997596153846154,
+   "point": 0.11080228365384616,
+   "lower95": 0.08733251460667207,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 512,
+   "seed": 71214,
+   "exact": 0.10997596153846154,
+   "point": 0.11147836538461539,
+   "lower95": 0.08845931749128746,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 512,
+   "seed": 71215,
+   "exact": 0.10997596153846154,
+   "point": 0.10787259615384616,
+   "lower95": 0.09048756268359516,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 512,
+   "seed": 71216,
+   "exact": 0.10997596153846154,
+   "point": 0.11057692307692307,
+   "lower95": 0.0901119617220567,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 512,
+   "seed": 71217,
+   "exact": 0.10997596153846154,
+   "point": 0.10531850961538461,
+   "lower95": 0.09229044729897977,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 512,
+   "seed": 71218,
+   "exact": 0.10997596153846154,
+   "point": 0.11275540865384616,
+   "lower95": 0.090036841529749,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 512,
+   "seed": 71219,
+   "exact": 0.10997596153846154,
+   "point": 0.10606971153846154,
+   "lower95": 0.0880085963374413,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 512,
+   "seed": 71220,
+   "exact": 0.10997596153846154,
+   "point": 0.1122295673076923,
+   "lower95": 0.08973636076051823,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 512,
+   "seed": 71221,
+   "exact": 0.10997596153846154,
+   "point": 0.11110276442307693,
+   "lower95": 0.08860955787590284,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 512,
+   "seed": 71222,
+   "exact": 0.10997596153846154,
+   "point": 0.11170372596153846,
+   "lower95": 0.08875979826051823,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 512,
+   "seed": 71223,
+   "exact": 0.10997596153846154,
+   "point": 0.11358173076923077,
+   "lower95": 0.088083716529749,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 512,
+   "seed": 71224,
+   "exact": 0.10997596153846154,
+   "point": 0.10802283653846154,
+   "lower95": 0.0920650867220567,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 512,
+   "seed": 71225,
+   "exact": 0.10997596153846154,
+   "point": 0.10967548076923077,
+   "lower95": 0.09311676941436439,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 512,
+   "seed": 71226,
+   "exact": 0.10997596153846154,
+   "point": 0.10802283653846154,
+   "lower95": 0.09153924537590284,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 512,
+   "seed": 71227,
+   "exact": 0.10997596153846154,
+   "point": 0.10606971153846154,
+   "lower95": 0.08823395691436439,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 512,
+   "seed": 71228,
+   "exact": 0.10997596153846154,
+   "point": 0.10824819711538461,
+   "lower95": 0.089060279029749,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 512,
+   "seed": 71229,
+   "exact": 0.10997596153846154,
+   "point": 0.10960036057692307,
+   "lower95": 0.09446893287590284,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 512,
+   "seed": 71230,
+   "exact": 0.10997596153846154,
+   "point": 0.11365685096153846,
+   "lower95": 0.09063780306821054,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 512,
+   "seed": 71231,
+   "exact": 0.10997596153846154,
+   "point": 0.10614483173076923,
+   "lower95": 0.08650619249128746,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 512,
+   "seed": 71232,
+   "exact": 0.10997596153846154,
+   "point": 0.10997596153846154,
+   "lower95": 0.086130591529749,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 512,
+   "seed": 71233,
+   "exact": 0.10997596153846154,
+   "point": 0.1092998798076923,
+   "lower95": 0.08860955787590284,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 512,
+   "seed": 71234,
+   "exact": 0.10997596153846154,
+   "point": 0.10914963942307693,
+   "lower95": 0.09161436556821054,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71203,
+   "exact": 0.10997596153846154,
+   "point": 0.10933743990384616,
+   "lower95": 0.10064492316872066,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71204,
+   "exact": 0.10997596153846154,
+   "point": 0.10980694110576923,
+   "lower95": 0.09814717677448989,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71205,
+   "exact": 0.10997596153846154,
+   "point": 0.109375,
+   "lower95": 0.09983738110141296,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71206,
+   "exact": 0.10997596153846154,
+   "point": 0.10935621995192307,
+   "lower95": 0.09906739913025911,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71207,
+   "exact": 0.10997596153846154,
+   "point": 0.11177884615384616,
+   "lower95": 0.09839131739948989,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71208,
+   "exact": 0.10997596153846154,
+   "point": 0.1104266826923077,
+   "lower95": 0.1015839255725668,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71209,
+   "exact": 0.10997596153846154,
+   "point": 0.10886793870192307,
+   "lower95": 0.1001190818225668,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71210,
+   "exact": 0.10997596153846154,
+   "point": 0.1099384014423077,
+   "lower95": 0.10047590273602834,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71211,
+   "exact": 0.10997596153846154,
+   "point": 0.11016376201923077,
+   "lower95": 0.1006073630725668,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71212,
+   "exact": 0.10997596153846154,
+   "point": 0.10956280048076923,
+   "lower95": 0.09981860105333604,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71213,
+   "exact": 0.10997596153846154,
+   "point": 0.1101825420673077,
+   "lower95": 0.09857911788025911,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71214,
+   "exact": 0.10997596153846154,
+   "point": 0.1105205829326923,
+   "lower95": 0.10010030177448989,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71215,
+   "exact": 0.10997596153846154,
+   "point": 0.10879281850961539,
+   "lower95": 0.0989734988898745,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71216,
+   "exact": 0.10997596153846154,
+   "point": 0.1117412860576923,
+   "lower95": 0.10023176211102834,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71217,
+   "exact": 0.10997596153846154,
+   "point": 0.1099384014423077,
+   "lower95": 0.10072004336102834,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71218,
+   "exact": 0.10997596153846154,
+   "point": 0.1089618389423077,
+   "lower95": 0.10041956259179757,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71219,
+   "exact": 0.10997596153846154,
+   "point": 0.11006986177884616,
+   "lower95": 0.09902983903410527,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71220,
+   "exact": 0.10997596153846154,
+   "point": 0.10967548076923077,
+   "lower95": 0.09925519961102834,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71221,
+   "exact": 0.10997596153846154,
+   "point": 0.11172250600961539,
+   "lower95": 0.0994617801398745,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71222,
+   "exact": 0.10997596153846154,
+   "point": 0.11093374399038461,
+   "lower95": 0.09891715874564373,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71223,
+   "exact": 0.10997596153846154,
+   "point": 0.11005108173076923,
+   "lower95": 0.10188440634179757,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71224,
+   "exact": 0.10997596153846154,
+   "point": 0.11106520432692307,
+   "lower95": 0.09908617917833604,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71225,
+   "exact": 0.10997596153846154,
+   "point": 0.10886793870192307,
+   "lower95": 0.0993866599475668,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71226,
+   "exact": 0.10997596153846154,
+   "point": 0.10916841947115384,
+   "lower95": 0.09777157581295143,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71227,
+   "exact": 0.10997596153846154,
+   "point": 0.11093374399038461,
+   "lower95": 0.09908617917833604,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71228,
+   "exact": 0.10997596153846154,
+   "point": 0.10948768028846154,
+   "lower95": 0.09732085465910527,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71229,
+   "exact": 0.10997596153846154,
+   "point": 0.1106708233173077,
+   "lower95": 0.1003632224475668,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71230,
+   "exact": 0.10997596153846154,
+   "point": 0.11082106370192307,
+   "lower95": 0.10209098687064373,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71231,
+   "exact": 0.10997596153846154,
+   "point": 0.10899939903846154,
+   "lower95": 0.09966836066872066,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71232,
+   "exact": 0.10997596153846154,
+   "point": 0.10811673677884616,
+   "lower95": 0.09812839672641296,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71233,
+   "exact": 0.10997596153846154,
+   "point": 0.1123798076923077,
+   "lower95": 0.10006274167833604,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 2048,
+   "seed": 71234,
+   "exact": 0.10997596153846154,
+   "point": 0.1106708233173077,
+   "lower95": 0.10028810225525911,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71203,
+   "exact": 0.10997596153846154,
+   "point": 0.11032808743990384,
+   "lower95": 0.10528696729349493,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71204,
+   "exact": 0.10997596153846154,
+   "point": 0.11031869741586539,
+   "lower95": 0.104352659901668,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71205,
+   "exact": 0.10997596153846154,
+   "point": 0.1097412109375,
+   "lower95": 0.10383620857955263,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71206,
+   "exact": 0.10997596153846154,
+   "point": 0.1095721905048077,
+   "lower95": 0.1049911815362834,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71207,
+   "exact": 0.10997596153846154,
+   "point": 0.10899939903846154,
+   "lower95": 0.10487380623580263,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71208,
+   "exact": 0.10997596153846154,
+   "point": 0.1098491962139423,
+   "lower95": 0.105024046620418,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71209,
+   "exact": 0.10997596153846154,
+   "point": 0.10947359525240384,
+   "lower95": 0.10433857486561032,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71210,
+   "exact": 0.10997596153846154,
+   "point": 0.11014028695913461,
+   "lower95": 0.10529166230551416,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71211,
+   "exact": 0.10997596153846154,
+   "point": 0.11090087890625,
+   "lower95": 0.10498648652426416,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71212,
+   "exact": 0.10997596153846154,
+   "point": 0.1106426532451923,
+   "lower95": 0.10470478580311032,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71213,
+   "exact": 0.10997596153846154,
+   "point": 0.10936560997596154,
+   "lower95": 0.10405687414445647,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71214,
+   "exact": 0.10997596153846154,
+   "point": 0.11026705228365384,
+   "lower95": 0.10534800244974493,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71215,
+   "exact": 0.10997596153846154,
+   "point": 0.10985858623798077,
+   "lower95": 0.10439021999782186,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71216,
+   "exact": 0.10997596153846154,
+   "point": 0.11068021334134616,
+   "lower95": 0.1050381316564757,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71217,
+   "exact": 0.10997596153846154,
+   "point": 0.11011681189903846,
+   "lower95": 0.10471417582714879,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71218,
+   "exact": 0.10997596153846154,
+   "point": 0.10947359525240384,
+   "lower95": 0.10482216110359109,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71219,
+   "exact": 0.10997596153846154,
+   "point": 0.10983511117788461,
+   "lower95": 0.10420711452907186,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71220,
+   "exact": 0.10997596153846154,
+   "point": 0.11007925180288461,
+   "lower95": 0.10452168033436032,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71221,
+   "exact": 0.10997596153846154,
+   "point": 0.11038912259615384,
+   "lower95": 0.1049301463800334,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71222,
+   "exact": 0.10997596153846154,
+   "point": 0.11069429837740384,
+   "lower95": 0.10467661573099493,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71223,
+   "exact": 0.10997596153846154,
+   "point": 0.10894305889423077,
+   "lower95": 0.10526349223339879,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71224,
+   "exact": 0.10997596153846154,
+   "point": 0.1096942608173077,
+   "lower95": 0.10439961002186032,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71225,
+   "exact": 0.10997596153846154,
+   "point": 0.1104736328125,
+   "lower95": 0.1042446746252257,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71226,
+   "exact": 0.10997596153846154,
+   "point": 0.10983041616586539,
+   "lower95": 0.10447942522618724,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71227,
+   "exact": 0.10997596153846154,
+   "point": 0.10963792067307693,
+   "lower95": 0.10410382426464879,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71228,
+   "exact": 0.10997596153846154,
+   "point": 0.1103515625,
+   "lower95": 0.10379395347137955,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71229,
+   "exact": 0.10997596153846154,
+   "point": 0.1095721905048077,
+   "lower95": 0.10485033117570647,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71230,
+   "exact": 0.10997596153846154,
+   "point": 0.11035625751201923,
+   "lower95": 0.10371413826705263,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71231,
+   "exact": 0.10997596153846154,
+   "point": 0.11003699669471154,
+   "lower95": 0.10476582095936032,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71232,
+   "exact": 0.10997596153846154,
+   "point": 0.10927640474759616,
+   "lower95": 0.10410382426464879,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71233,
+   "exact": 0.10997596153846154,
+   "point": 0.1100604717548077,
+   "lower95": 0.1049301463800334,
+   "covers": true
+  },
+  {
+   "layout": "three",
+   "law": "sampled",
+   "marginal": "183/1664",
+   "samples_per_bank_per_split": 8192,
+   "seed": 71234,
+   "exact": 0.10997596153846154,
+   "point": 0.11101355919471154,
+   "lower95": 0.10448412023820647,
+   "covers": true
+  }
+ ],
+ "enabled_factory_frontier": [
+  {
+   "count": 0,
+   "choices": [
+    {
+     "sites": [],
+     "rates": {
+      "marginals": "0",
+      "banks": "0",
+      "product": "0"
+     }
+    }
+   ],
+   "frontier": {
+    "marginals": "0",
+    "banks": "0",
+    "product": "0"
+   }
+  },
+  {
+   "count": 1,
+   "choices": [
+    {
+     "sites": [
+      0
+     ],
+     "rates": {
+      "marginals": "1/24",
+      "banks": "1/24",
+      "product": "1/24"
+     }
+    },
+    {
+     "sites": [
+      1
+     ],
+     "rates": {
+      "marginals": "1/24",
+      "banks": "1/24",
+      "product": "1/24"
+     }
+    },
+    {
+     "sites": [
+      2
+     ],
+     "rates": {
+      "marginals": "1/24",
+      "banks": "1/24",
+      "product": "1/24"
+     }
+    },
+    {
+     "sites": [
+      3
+     ],
+     "rates": {
+      "marginals": "1/24",
+      "banks": "1/24",
+      "product": "1/24"
+     }
+    },
+    {
+     "sites": [
+      4
+     ],
+     "rates": {
+      "marginals": "1/24",
+      "banks": "1/24",
+      "product": "1/24"
+     }
+    },
+    {
+     "sites": [
+      5
+     ],
+     "rates": {
+      "marginals": "1/24",
+      "banks": "1/24",
+      "product": "1/24"
+     }
+    }
+   ],
+   "frontier": {
+    "marginals": "1/24",
+    "banks": "1/24",
+    "product": "1/24"
+   }
+  },
+  {
+   "count": 2,
+   "choices": [
+    {
+     "sites": [
+      0,
+      1
+     ],
+     "rates": {
+      "marginals": "1/18",
+      "banks": "1/12",
+      "product": "1/12"
+     }
+    },
+    {
+     "sites": [
+      0,
+      2
+     ],
+     "rates": {
+      "marginals": "1/18",
+      "banks": "1/12",
+      "product": "1/12"
+     }
+    },
+    {
+     "sites": [
+      0,
+      3
+     ],
+     "rates": {
+      "marginals": "1/18",
+      "banks": "1/18",
+      "product": "1/12"
+     }
+    },
+    {
+     "sites": [
+      0,
+      4
+     ],
+     "rates": {
+      "marginals": "1/12",
+      "banks": "1/12",
+      "product": "1/12"
+     }
+    },
+    {
+     "sites": [
+      0,
+      5
+     ],
+     "rates": {
+      "marginals": "1/12",
+      "banks": "1/12",
+      "product": "1/12"
+     }
+    },
+    {
+     "sites": [
+      1,
+      2
+     ],
+     "rates": {
+      "marginals": "1/18",
+      "banks": "1/12",
+      "product": "1/12"
+     }
+    },
+    {
+     "sites": [
+      1,
+      3
+     ],
+     "rates": {
+      "marginals": "1/18",
+      "banks": "1/18",
+      "product": "1/12"
+     }
+    },
+    {
+     "sites": [
+      1,
+      4
+     ],
+     "rates": {
+      "marginals": "1/12",
+      "banks": "1/12",
+      "product": "1/12"
+     }
+    },
+    {
+     "sites": [
+      1,
+      5
+     ],
+     "rates": {
+      "marginals": "1/12",
+      "banks": "1/12",
+      "product": "1/12"
+     }
+    },
+    {
+     "sites": [
+      2,
+      3
+     ],
+     "rates": {
+      "marginals": "1/18",
+      "banks": "1/18",
+      "product": "1/12"
+     }
+    },
+    {
+     "sites": [
+      2,
+      4
+     ],
+     "rates": {
+      "marginals": "1/12",
+      "banks": "1/12",
+      "product": "1/12"
+     }
+    },
+    {
+     "sites": [
+      2,
+      5
+     ],
+     "rates": {
+      "marginals": "1/12",
+      "banks": "1/12",
+      "product": "1/12"
+     }
+    },
+    {
+     "sites": [
+      3,
+      4
+     ],
+     "rates": {
+      "marginals": "1/12",
+      "banks": "1/12",
+      "product": "1/12"
+     }
+    },
+    {
+     "sites": [
+      3,
+      5
+     ],
+     "rates": {
+      "marginals": "1/12",
+      "banks": "1/12",
+      "product": "1/12"
+     }
+    },
+    {
+     "sites": [
+      4,
+      5
+     ],
+     "rates": {
+      "marginals": "1/12",
+      "banks": "1/12",
+      "product": "1/12"
+     }
+    }
+   ],
+   "frontier": {
+    "marginals": "1/12",
+    "banks": "1/12",
+    "product": "1/12"
+   }
+  },
+  {
+   "count": 3,
+   "choices": [
+    {
+     "sites": [
+      0,
+      1,
+      2
+     ],
+     "rates": {
+      "marginals": "1/18",
+      "banks": "7/72",
+      "product": "7/72"
+     }
+    },
+    {
+     "sites": [
+      0,
+      1,
+      3
+     ],
+     "rates": {
+      "marginals": "1/18",
+      "banks": "1/12",
+      "product": "7/72"
+     }
+    },
+    {
+     "sites": [
+      0,
+      1,
+      4
+     ],
+     "rates": {
+      "marginals": "1/9",
+      "banks": "1/8",
+      "product": "1/8"
+     }
+    },
+    {
+     "sites": [
+      0,
+      1,
+      5
+     ],
+     "rates": {
+      "marginals": "1/9",
+      "banks": "1/8",
+      "product": "1/8"
+     }
+    },
+    {
+     "sites": [
+      0,
+      2,
+      3
+     ],
+     "rates": {
+      "marginals": "1/18",
+      "banks": "1/12",
+      "product": "7/72"
+     }
+    },
+    {
+     "sites": [
+      0,
+      2,
+      4
+     ],
+     "rates": {
+      "marginals": "1/9",
+      "banks": "1/8",
+      "product": "1/8"
+     }
+    },
+    {
+     "sites": [
+      0,
+      2,
+      5
+     ],
+     "rates": {
+      "marginals": "1/9",
+      "banks": "1/8",
+      "product": "1/8"
+     }
+    },
+    {
+     "sites": [
+      0,
+      3,
+      4
+     ],
+     "rates": {
+      "marginals": "1/9",
+      "banks": "1/9",
+      "product": "1/8"
+     }
+    },
+    {
+     "sites": [
+      0,
+      3,
+      5
+     ],
+     "rates": {
+      "marginals": "1/9",
+      "banks": "1/9",
+      "product": "1/8"
+     }
+    },
+    {
+     "sites": [
+      0,
+      4,
+      5
+     ],
+     "rates": {
+      "marginals": "1/8",
+      "banks": "1/8",
+      "product": "1/8"
+     }
+    },
+    {
+     "sites": [
+      1,
+      2,
+      3
+     ],
+     "rates": {
+      "marginals": "1/18",
+      "banks": "1/12",
+      "product": "7/72"
+     }
+    },
+    {
+     "sites": [
+      1,
+      2,
+      4
+     ],
+     "rates": {
+      "marginals": "1/9",
+      "banks": "1/8",
+      "product": "1/8"
+     }
+    },
+    {
+     "sites": [
+      1,
+      2,
+      5
+     ],
+     "rates": {
+      "marginals": "1/9",
+      "banks": "1/8",
+      "product": "1/8"
+     }
+    },
+    {
+     "sites": [
+      1,
+      3,
+      4
+     ],
+     "rates": {
+      "marginals": "1/9",
+      "banks": "1/9",
+      "product": "1/8"
+     }
+    },
+    {
+     "sites": [
+      1,
+      3,
+      5
+     ],
+     "rates": {
+      "marginals": "1/9",
+      "banks": "1/9",
+      "product": "1/8"
+     }
+    },
+    {
+     "sites": [
+      1,
+      4,
+      5
+     ],
+     "rates": {
+      "marginals": "1/8",
+      "banks": "1/8",
+      "product": "1/8"
+     }
+    },
+    {
+     "sites": [
+      2,
+      3,
+      4
+     ],
+     "rates": {
+      "marginals": "1/9",
+      "banks": "1/9",
+      "product": "1/8"
+     }
+    },
+    {
+     "sites": [
+      2,
+      3,
+      5
+     ],
+     "rates": {
+      "marginals": "1/9",
+      "banks": "1/9",
+      "product": "1/8"
+     }
+    },
+    {
+     "sites": [
+      2,
+      4,
+      5
+     ],
+     "rates": {
+      "marginals": "1/8",
+      "banks": "1/8",
+      "product": "1/8"
+     }
+    },
+    {
+     "sites": [
+      3,
+      4,
+      5
+     ],
+     "rates": {
+      "marginals": "1/8",
+      "banks": "1/8",
+      "product": "1/8"
+     }
+    }
+   ],
+   "frontier": {
+    "marginals": "1/8",
+    "banks": "1/8",
+    "product": "1/8"
+   }
+  },
+  {
+   "count": 4,
+   "choices": [
+    {
+     "sites": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "rates": {
+      "marginals": "1/18",
+      "banks": "7/72",
+      "product": "5/48"
+     }
+    },
+    {
+     "sites": [
+      0,
+      1,
+      2,
+      4
+     ],
+     "rates": {
+      "marginals": "1/9",
+      "banks": "11/72",
+      "product": "11/72"
+     }
+    },
+    {
+     "sites": [
+      0,
+      1,
+      2,
+      5
+     ],
+     "rates": {
+      "marginals": "1/9",
+      "banks": "11/72",
+      "product": "11/72"
+     }
+    },
+    {
+     "sites": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "rates": {
+      "marginals": "1/9",
+      "banks": "5/36",
+      "product": "11/72"
+     }
+    },
+    {
+     "sites": [
+      0,
+      1,
+      3,
+      5
+     ],
+     "rates": {
+      "marginals": "1/9",
+      "banks": "5/36",
+      "product": "11/72"
+     }
+    },
+    {
+     "sites": [
+      0,
+      1,
+      4,
+      5
+     ],
+     "rates": {
+      "marginals": "1/6",
+      "banks": "1/6",
+      "product": "1/6"
+     }
+    },
+    {
+     "sites": [
+      0,
+      2,
+      3,
+      4
+     ],
+     "rates": {
+      "marginals": "1/9",
+      "banks": "5/36",
+      "product": "11/72"
+     }
+    },
+    {
+     "sites": [
+      0,
+      2,
+      3,
+      5
+     ],
+     "rates": {
+      "marginals": "1/9",
+      "banks": "5/36",
+      "product": "11/72"
+     }
+    },
+    {
+     "sites": [
+      0,
+      2,
+      4,
+      5
+     ],
+     "rates": {
+      "marginals": "1/6",
+      "banks": "1/6",
+      "product": "1/6"
+     }
+    },
+    {
+     "sites": [
+      0,
+      3,
+      4,
+      5
+     ],
+     "rates": {
+      "marginals": "1/6",
+      "banks": "1/6",
+      "product": "1/6"
+     }
+    },
+    {
+     "sites": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "rates": {
+      "marginals": "1/9",
+      "banks": "5/36",
+      "product": "11/72"
+     }
+    },
+    {
+     "sites": [
+      1,
+      2,
+      3,
+      5
+     ],
+     "rates": {
+      "marginals": "1/9",
+      "banks": "5/36",
+      "product": "11/72"
+     }
+    },
+    {
+     "sites": [
+      1,
+      2,
+      4,
+      5
+     ],
+     "rates": {
+      "marginals": "1/6",
+      "banks": "1/6",
+      "product": "1/6"
+     }
+    },
+    {
+     "sites": [
+      1,
+      3,
+      4,
+      5
+     ],
+     "rates": {
+      "marginals": "1/6",
+      "banks": "1/6",
+      "product": "1/6"
+     }
+    },
+    {
+     "sites": [
+      2,
+      3,
+      4,
+      5
+     ],
+     "rates": {
+      "marginals": "1/6",
+      "banks": "1/6",
+      "product": "1/6"
+     }
+    }
+   ],
+   "frontier": {
+    "marginals": "1/6",
+    "banks": "1/6",
+    "product": "1/6"
+   }
+  },
+  {
+   "count": 5,
+   "choices": [
+    {
+     "sites": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "rates": {
+      "marginals": "1/9",
+      "banks": "11/72",
+      "product": "23/144"
+     }
+    },
+    {
+     "sites": [
+      0,
+      1,
+      2,
+      3,
+      5
+     ],
+     "rates": {
+      "marginals": "1/9",
+      "banks": "11/72",
+      "product": "23/144"
+     }
+    },
+    {
+     "sites": [
+      0,
+      1,
+      2,
+      4,
+      5
+     ],
+     "rates": {
+      "marginals": "1/6",
+      "banks": "5/24",
+      "product": "5/24"
+     }
+    },
+    {
+     "sites": [
+      0,
+      1,
+      3,
+      4,
+      5
+     ],
+     "rates": {
+      "marginals": "1/6",
+      "banks": "7/36",
+      "product": "5/24"
+     }
+    },
+    {
+     "sites": [
+      0,
+      2,
+      3,
+      4,
+      5
+     ],
+     "rates": {
+      "marginals": "1/6",
+      "banks": "7/36",
+      "product": "5/24"
+     }
+    },
+    {
+     "sites": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "rates": {
+      "marginals": "1/6",
+      "banks": "7/36",
+      "product": "5/24"
+     }
+    }
+   ],
+   "frontier": {
+    "marginals": "1/6",
+    "banks": "5/24",
+    "product": "5/24"
+   }
+  },
+  {
+   "count": 6,
+   "choices": [
+    {
+     "sites": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "rates": {
+      "marginals": "1/6",
+      "banks": "5/24",
+      "product": "31/144"
+     }
+    }
+   ],
+   "frontier": {
+    "marginals": "1/6",
+    "banks": "5/24",
+    "product": "31/144"
+   }
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+  "model": "One frame allows vertex-disjoint chains of routing tiles. A consumed state is delivered to one tenant port. Each port accepts at most one state per frame. A path occupies every tile for the frame regardless of its length.",
+  "seed_base": 170101,
+  "smoke": {"queue_frames": 360, "queue_warmup": 90, "seeds": 2, "pool_sizes": [4, 16, 64], "widths": [1, 2], "capacity_trials": 6, "timing_trials": 5},
+  "full": {"queue_frames": 7000, "queue_warmup": 1500, "seeds": 20, "pool_sizes": [4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048, 4096, 8192], "widths": [0, 1, 2, 3, 4], "capacity_trials": 36, "timing_trials": 80},
+  "traffic_direction": [1, 1, 1, 1, 3, 3, 3, 3],
+  "policies": ["queue_weight", "oldest", "greedy", "round_robin", "static_partition", "bank_partition"],
+  "supply": "Default iid Bernoulli(1/2) at each factory. A no-buffer run expires each unused output at the frame boundary. The buffer experiment holds unconsumed outputs per factory and drops overflow. The common-mode sweep replaces a fraction of spatially independent frames by an all-or-none frame with the same marginal.",
+  "published_yields": {"source": "https://arxiv.org/html/2409.17595#S0.F2", "interpretation": "Rounded end-to-end simulated yields in Fig. 2 of Gidney, Shutty and Jones. Used only as acceptance probabilities per full attempt. An attempt in the model has no assigned duration in seconds or code cycles.", "yield_by_protocol": [{"fault_distance": 3, "physical_error": 0.001, "yield": 0.20}, {"fault_distance": 5, "physical_error": 0.001, "yield": 0.01}, {"fault_distance": 5, "physical_error": 0.0005, "yield": 0.10}]},
+  "memory_exposure": "Count one idle logical program-port epoch for each active program with no injection despite pending demand. Sensitivity 1-(1-h)^epochs is an independent per-epoch exposure model only.",
+  "decision_checks": ["Independent exhaustive reference must match the per-frame scheduler and threshold on small instances.", "Average total supply and single-program bounds must be tested against coalition cut capacity on synthetic layouts.", "For the density reversal compare additions on spare tiles and conversions of routing tiles at the same footprint.", "Quantify the square-root reserve hypothesis under independent and correlated supply and finite transfer capacity.", "Compare the scheduler against a rerouting, age-based policy on quantum circuit traces, using identical arrival/supply seeds. Report neutral and adverse outcomes."]
+}

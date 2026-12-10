@@ -1,0 +1,51 @@
+{
+  "complete": true,
+  "clock": "start-indexed-renewal-v2",
+  "source_manifest": "69a21305b2fee3e3616920d547205a53ec88b015c5a63cbc678b799bbc8f4140",
+  "policies": [
+    "fixed_greedy",
+    "nominal_adaptive",
+    "product_greedy",
+    "bank_greedy",
+    "product_adaptive",
+    "bank_same_site_adaptive",
+    "bank_adaptive",
+    "known_adaptive"
+  ],
+  "campaigns": 12,
+  "repetitions": 8,
+  "rows": [
+    {
+      "circuit": "spin/ising_4_2",
+      "case": 0,
+      "stem": "spin_ising_4_2",
+      "sha256": "e6f2bceacf4c9293db6c6bc347079065bf9d73f71c72d800ccbf5a2d7a6fc174",
+      "audits": 120,
+      "physical": 15
+    },
+    {
+      "circuit": "spin/ising_4_8",
+      "case": 1,
+      "stem": "spin_ising_4_8",
+      "sha256": "b0d0ff79b7115aae663315c6a739d923af01424aae14f708a3c0d2805b5f1bcc",
+      "audits": 120,
+      "physical": 15
+    },
+    {
+      "circuit": "spin/ising_8_2",
+      "case": 2,
+      "stem": "spin_ising_8_2",
+      "sha256": "a383ec57d67868c3636f3f49ed3e790b9b117fd4de03a3bb43bcbd09ca715c45",
+      "audits": 120,
+      "physical": 15
+    },
+    {
+      "circuit": "spin/ising_8_8",
+      "case": 3,
+      "stem": "spin_ising_8_8",
+      "sha256": "2f490b4b9d9a918ac1fc90959f2c2682779d4b26998d4293181001e11b0f685a",
+      "audits": 120,
+      "physical": 15
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "complete": true,
+  "clock": "start-indexed-renewal-v2",
+  "source_manifest": "6a7bf8ee8cc7e38fd524d12a84017a927d43f480f1f7943b75a296f8fe102178",
+  "policies": [
+    "fixed_greedy",
+    "nominal_adaptive",
+    "product_greedy",
+    "bank_greedy",
+    "product_adaptive",
+    "bank_same_site_adaptive",
+    "bank_adaptive",
+    "known_adaptive"
+  ],
+  "campaigns": 12,
+  "repetitions": 8,
+  "rows": [
+    {
+      "circuit": "search/grover3",
+      "case": 0,
+      "stem": "search_grover3",
+      "sha256": "f0d152183092e35d713bfe80020118c12f169e1c79b4e4ced66805c255abc542",
+      "audits": 120,
+      "physical": 15
+    },
+    {
+      "circuit": "search/grover4",
+      "case": 1,
+      "stem": "search_grover4",
+      "sha256": "d0454e01ecfe3ab42353e8f541237c80fc14be97953b1d121d1b5b0385f6a6d0",
+      "audits": 120,
+      "physical": 15
+    },
+    {
+      "circuit": "search/grover5",
+      "case": 2,
+      "stem": "search_grover5",
+      "sha256": "5e4cd425b705a21edd0523ebad82745679223f5cee910ad12614d0b1a27fc2e5",
+      "audits": 120,
+      "physical": 15
+    },
+    {
+      "circuit": "search/grover6",
+      "case": 3,
+      "stem": "search_grover6",
+      "sha256": "7d0b723705b38f1ccfe463a231511f6d70b6a98669dbc284ca1732c9b865bbfa",
+      "audits": 120,
+      "physical": 15
+    }
+  ]
+}

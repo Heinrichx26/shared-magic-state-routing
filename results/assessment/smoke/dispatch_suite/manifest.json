@@ -1,0 +1,51 @@
+{
+  "complete": true,
+  "clock": "start-indexed-renewal-v2",
+  "source_manifest": "52dbfd16113f2701da8fb6548da21ed5f5a61c0c91ab5e0853f1bfa3d71e25c1",
+  "policies": [
+    "fixed_greedy",
+    "nominal_adaptive",
+    "product_greedy",
+    "bank_greedy",
+    "product_adaptive",
+    "bank_same_site_adaptive",
+    "bank_adaptive",
+    "known_adaptive"
+  ],
+  "campaigns": 2,
+  "repetitions": 3,
+  "rows": [
+    {
+      "circuit": "t-factory/t-factory-layer8",
+      "case": 0,
+      "stem": "t-factory_t-factory-layer8",
+      "sha256": "0ad38620fe5c7b3f95ba52214838ce54c62dd1831d6136c89fd02e7e41a3a079",
+      "audits": 120,
+      "physical": 15
+    },
+    {
+      "circuit": "t-factory/t-factory-chain2",
+      "case": 1,
+      "stem": "t-factory_t-factory-chain2",
+      "sha256": "655a6e1dcfec61c219d521a4a2b21debfc20861218537d95ef2f73d1027242b8",
+      "audits": 120,
+      "physical": 15
+    },
+    {
+      "circuit": "arithmetic/ftcb-adder-4q",
+      "case": 2,
+      "stem": "arithmetic_ftcb-adder-4q",
+      "sha256": "5b7c60c017d458567e0e06ad44933700fd413afe3669c5bbabbd1c27afce5fcb",
+      "audits": 120,
+      "physical": 15
+    },
+    {
+      "circuit": "algorithms/ghz8",
+      "case": 3,
+      "stem": "algorithms_ghz8",
+      "sha256": "5667da6942fece241c4a008664ca924894f398f2e9fda56f3d5095ec2cd5a71e",
+      "audits": 120,
+      "physical": 15
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "width": 4,
+    "depth": 2,
+    "centre": 1,
+    "expected_x": 0.42677669529663675,
+    "circuit_x": 0.4267766952966301,
+    "fidelity": 0.9999999999999949,
+    "sha256": "ddac07e366f691120175d9ac5e8c6c2e932c93ef2d3bf5bc22046a57a0236cc4"
+  },
+  {
+    "width": 4,
+    "depth": 8,
+    "centre": 1,
+    "expected_x": 0.26565374731593994,
+    "circuit_x": 0.2656537473159224,
+    "fidelity": 0.9999999999999847,
+    "sha256": "04c03237ab6debff21c784c33de254f300f5c332b29d443c9ac0ba828dd00cb6"
+  },
+  {
+    "width": 8,
+    "depth": 2,
+    "centre": 3,
+    "expected_x": 0.3749999999999999,
+    "circuit_x": 0.37499999999998757,
+    "fidelity": 0.9999999999999905,
+    "sha256": "30e8c897b5a7d17610d790fd2cedcfe2247812ea35b209da5d86f43439533289"
+  },
+  {
+    "width": 8,
+    "depth": 8,
+    "centre": 3,
+    "expected_x": 0.47750127875770465,
+    "circuit_x": 0.4775012787576607,
+    "fidelity": 0.999999999999968,
+    "sha256": "2f7321f85335c77fa7d474c2938151cb9f587bab4a57517d0362a5ab47b1a56a"
+  }
+]

@@ -1,0 +1,6334 @@
+{
+ "complete": true,
+ "commit": "8cd7ecca0850f0714932963af1ed4ef760a0fea6",
+ "frozen": {
+  "adder_n4:bus": {
+   "listed": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "nearest": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "selected": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "transfer": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     6
+    ]
+   ],
+   "cap_listed": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "cap_nearest": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "rotating": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "rotating_list": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "rotating_short": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ]
+  },
+  "adder_n4:shared": {
+   "listed": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "nearest": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "selected": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "transfer": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "cap_listed": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "cap_nearest": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "rotating": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "rotating_list": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "rotating_short": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ]
+  },
+  "bigadder_n18:bus": {
+   "listed": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "nearest": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "selected": [
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     4,
+     7
+    ]
+   ],
+   "transfer": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     6
+    ]
+   ],
+   "cap_listed": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "cap_nearest": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "rotating": [
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     6
+    ]
+   ],
+   "rotating_list": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "rotating_short": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ]
+  },
+  "bigadder_n18:shared": {
+   "listed": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "nearest": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "selected": [
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     6
+    ]
+   ],
+   "transfer": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "cap_listed": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "cap_nearest": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "rotating": [
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     6
+    ]
+   ],
+   "rotating_list": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "rotating_short": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     6
+    ]
+   ]
+  },
+  "mixed_8q:bus": {
+   "listed": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "nearest": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "selected": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "transfer": [
+    [
+     0,
+     6
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "cap_listed": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "cap_nearest": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "rotating": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "rotating_list": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "rotating_short": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ]
+  },
+  "mixed_8q:shared": {
+   "listed": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "nearest": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "selected": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "transfer": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "cap_listed": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "cap_nearest": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "rotating": [
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "rotating_list": [
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "rotating_short": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ]
+  },
+  "multiplier_n15:bus": {
+   "listed": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "nearest": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "selected": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "transfer": [
+    [
+     0,
+     6
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "cap_listed": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "cap_nearest": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "rotating": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "rotating_list": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "rotating_short": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ]
+  },
+  "multiplier_n15:shared": {
+   "listed": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "nearest": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "selected": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "transfer": [
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     6
+    ]
+   ],
+   "cap_listed": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "cap_nearest": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "rotating": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "rotating_list": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "rotating_short": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ]
+  },
+  "multiply_n13:bus": {
+   "listed": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "nearest": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "selected": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "transfer": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "cap_listed": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "cap_nearest": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "rotating": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "rotating_list": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "rotating_short": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ]
+  },
+  "multiply_n13:shared": {
+   "listed": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "nearest": [
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "selected": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     7
+    ]
+   ],
+   "transfer": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "cap_listed": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "cap_nearest": [
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "rotating": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     3,
+     7
+    ]
+   ],
+   "rotating_list": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "rotating_short": [
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     6,
+     7
+    ]
+   ]
+  },
+  "small_4q:bus": {
+   "listed": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "nearest": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "selected": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "transfer": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     6
+    ]
+   ],
+   "cap_listed": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "cap_nearest": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "rotating": [
+    [
+     0,
+     6
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     7
+    ]
+   ],
+   "rotating_list": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "rotating_short": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ]
+  },
+  "small_4q:shared": {
+   "listed": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "nearest": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "selected": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "transfer": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "cap_listed": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "cap_nearest": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "rotating": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "rotating_list": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "rotating_short": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ]
+  },
+  "tiny:bus": {
+   "listed": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "nearest": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "selected": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "transfer": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     6
+    ]
+   ],
+   "cap_listed": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "cap_nearest": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "rotating": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "rotating_list": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "rotating_short": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ]
+  },
+  "tiny:shared": {
+   "listed": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "nearest": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "selected": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "transfer": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "cap_listed": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "cap_nearest": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "rotating": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "rotating_list": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "rotating_short": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ]
+  },
+  "toffoli_n3:bus": {
+   "listed": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "nearest": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "selected": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "transfer": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "cap_listed": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "cap_nearest": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "rotating": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "rotating_list": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "rotating_short": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ]
+  },
+  "toffoli_n3:shared": {
+   "listed": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "nearest": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "selected": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "transfer": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "cap_listed": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "cap_nearest": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "rotating": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "rotating_list": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "rotating_short": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ]
+   ]
+  }
+ },
+ "policies_sha256": "45c62277bc30481caec0d48cd90be2bc0aa00fcbdfba67c481c20c861d99c8c8",
+ "schedules": 192,
+ "cycles": 52666,
+ "totals": {
+  "listed": "61206",
+  "nearest": "61489",
+  "selected": "62765",
+  "transfer": "59936",
+  "cap_listed": "62085",
+  "cap_nearest": "61492",
+  "rotating": "62436",
+  "rotating_list": "62158",
+  "rotating_short": "61492",
+  "individual": "56260",
+  "synchronized": "67549"
+ },
+ "bootstrap_ratio_95": {
+  "selected/nearest": [
+   1.0142119374882028,
+   1.0275221962104184
+  ],
+  "cap_listed/listed": [
+   1.0100627504088835,
+   1.0184866064242448
+  ],
+  "cap_nearest/nearest": [
+   0.999142146259704,
+   1.000916277519928
+  ],
+  "transfer/nearest": [
+   0.967859092298155,
+   0.9814540649733536
+  ],
+  "selected/synchronized": [
+   0.9229201508616541,
+   0.9356768776756327
+  ],
+  "rotating/nearest": [
+   1.0095690598597615,
+   1.0215122725295092
+  ],
+  "rotating/selected": [
+   0.9926754103859132,
+   0.9966154596018009
+  ],
+  "rotating_list/listed": [
+   1.0110976119075241,
+   1.0197559390869202
+  ],
+  "rotating_short/nearest": [
+   0.9991463031098645,
+   1.0008959566701283
+  ]
+ },
+ "rows": [
+  {
+   "circuit": "adder_n4",
+   "mode": "bus",
+   "seed": 1761111,
+   "cycles": 34,
+   "service": {
+    "listed": "20",
+    "nearest": "20",
+    "selected": "20",
+    "transfer": "20",
+    "cap_listed": "20",
+    "cap_nearest": "20",
+    "rotating": "24",
+    "rotating_list": "20",
+    "rotating_short": "20",
+    "individual": "20",
+    "synchronized": "24"
+   }
+  },
+  {
+   "circuit": "adder_n4",
+   "mode": "bus",
+   "seed": 1761112,
+   "cycles": 28,
+   "service": {
+    "listed": "9",
+    "nearest": "9",
+    "selected": "9",
+    "transfer": "9",
+    "cap_listed": "9",
+    "cap_nearest": "9",
+    "rotating": "9",
+    "rotating_list": "9",
+    "rotating_short": "9",
+    "individual": "9",
+    "synchronized": "10"
+   }
+  },
+  {
+   "circuit": "adder_n4",
+   "mode": "bus",
+   "seed": 1761113,
+   "cycles": 33,
+   "service": {
+    "listed": "16",
+    "nearest": "16",
+    "selected": "16",
+    "transfer": "16",
+    "cap_listed": "16",
+    "cap_nearest": "16",
+    "rotating": "16",
+    "rotating_list": "16",
+    "rotating_short": "16",
+    "individual": "16",
+    "synchronized": "17"
+   }
+  },
+  {
+   "circuit": "adder_n4",
+   "mode": "bus",
+   "seed": 1761114,
+   "cycles": 33,
+   "service": {
+    "listed": "18",
+    "nearest": "18",
+    "selected": "18",
+    "transfer": "18",
+    "cap_listed": "18",
+    "cap_nearest": "18",
+    "rotating": "19",
+    "rotating_list": "18",
+    "rotating_short": "18",
+    "individual": "18",
+    "synchronized": "20"
+   }
+  },
+  {
+   "circuit": "adder_n4",
+   "mode": "bus",
+   "seed": 1761115,
+   "cycles": 31,
+   "service": {
+    "listed": "17",
+    "nearest": "17",
+    "selected": "17",
+    "transfer": "17",
+    "cap_listed": "17",
+    "cap_nearest": "17",
+    "rotating": "21",
+    "rotating_list": "17",
+    "rotating_short": "17",
+    "individual": "17",
+    "synchronized": "21"
+   }
+  },
+  {
+   "circuit": "adder_n4",
+   "mode": "bus",
+   "seed": 1761116,
+   "cycles": 31,
+   "service": {
+    "listed": "13",
+    "nearest": "13",
+    "selected": "13",
+    "transfer": "13",
+    "cap_listed": "13",
+    "cap_nearest": "13",
+    "rotating": "13",
+    "rotating_list": "13",
+    "rotating_short": "13",
+    "individual": "13",
+    "synchronized": "14"
+   }
+  },
+  {
+   "circuit": "adder_n4",
+   "mode": "bus",
+   "seed": 1761117,
+   "cycles": 34,
+   "service": {
+    "listed": "18",
+    "nearest": "18",
+    "selected": "18",
+    "transfer": "18",
+    "cap_listed": "18",
+    "cap_nearest": "18",
+    "rotating": "18",
+    "rotating_list": "18",
+    "rotating_short": "18",
+    "individual": "18",
+    "synchronized": "19"
+   }
+  },
+  {
+   "circuit": "adder_n4",
+   "mode": "bus",
+   "seed": 1761118,
+   "cycles": 33,
+   "service": {
+    "listed": "21",
+    "nearest": "21",
+    "selected": "21",
+    "transfer": "21",
+    "cap_listed": "21",
+    "cap_nearest": "21",
+    "rotating": "24",
+    "rotating_list": "21",
+    "rotating_short": "21",
+    "individual": "21",
+    "synchronized": "24"
+   }
+  },
+  {
+   "circuit": "adder_n4",
+   "mode": "bus",
+   "seed": 1761119,
+   "cycles": 31,
+   "service": {
+    "listed": "15",
+    "nearest": "15",
+    "selected": "15",
+    "transfer": "15",
+    "cap_listed": "15",
+    "cap_nearest": "15",
+    "rotating": "18",
+    "rotating_list": "15",
+    "rotating_short": "15",
+    "individual": "15",
+    "synchronized": "18"
+   }
+  },
+  {
+   "circuit": "adder_n4",
+   "mode": "bus",
+   "seed": 1761120,
+   "cycles": 31,
+   "service": {
+    "listed": "10",
+    "nearest": "10",
+    "selected": "10",
+    "transfer": "10",
+    "cap_listed": "10",
+    "cap_nearest": "10",
+    "rotating": "10",
+    "rotating_list": "10",
+    "rotating_short": "10",
+    "individual": "10",
+    "synchronized": "11"
+   }
+  },
+  {
+   "circuit": "adder_n4",
+   "mode": "bus",
+   "seed": 1761121,
+   "cycles": 34,
+   "service": {
+    "listed": "16",
+    "nearest": "16",
+    "selected": "16",
+    "transfer": "16",
+    "cap_listed": "16",
+    "cap_nearest": "16",
+    "rotating": "16",
+    "rotating_list": "16",
+    "rotating_short": "16",
+    "individual": "16",
+    "synchronized": "17"
+   }
+  },
+  {
+   "circuit": "adder_n4",
+   "mode": "bus",
+   "seed": 1761122,
+   "cycles": 33,
+   "service": {
+    "listed": "27",
+    "nearest": "27",
+    "selected": "27",
+    "transfer": "27",
+    "cap_listed": "27",
+    "cap_nearest": "27",
+    "rotating": "30",
+    "rotating_list": "27",
+    "rotating_short": "27",
+    "individual": "27",
+    "synchronized": "30"
+   }
+  },
+  {
+   "circuit": "adder_n4",
+   "mode": "shared",
+   "seed": 1761212,
+   "cycles": 45,
+   "service": {
+    "listed": "3",
+    "nearest": "3",
+    "selected": "3",
+    "transfer": "3",
+    "cap_listed": "3",
+    "cap_nearest": "3",
+    "rotating": "3",
+    "rotating_list": "3",
+    "rotating_short": "3",
+    "individual": "3",
+    "synchronized": "3"
+   }
+  },
+  {
+   "circuit": "adder_n4",
+   "mode": "shared",
+   "seed": 1761213,
+   "cycles": 39,
+   "service": {
+    "listed": "7",
+    "nearest": "7",
+    "selected": "7",
+    "transfer": "7",
+    "cap_listed": "7",
+    "cap_nearest": "7",
+    "rotating": "7",
+    "rotating_list": "7",
+    "rotating_short": "7",
+    "individual": "7",
+    "synchronized": "7"
+   }
+  },
+  {
+   "circuit": "adder_n4",
+   "mode": "shared",
+   "seed": 1761214,
+   "cycles": 36,
+   "service": {
+    "listed": "0",
+    "nearest": "0",
+    "selected": "0",
+    "transfer": "0",
+    "cap_listed": "0",
+    "cap_nearest": "0",
+    "rotating": "0",
+    "rotating_list": "0",
+    "rotating_short": "0",
+    "individual": "0",
+    "synchronized": "0"
+   }
+  },
+  {
+   "circuit": "adder_n4",
+   "mode": "shared",
+   "seed": 1761215,
+   "cycles": 37,
+   "service": {
+    "listed": "1",
+    "nearest": "1",
+    "selected": "1",
+    "transfer": "1",
+    "cap_listed": "1",
+    "cap_nearest": "1",
+    "rotating": "1",
+    "rotating_list": "1",
+    "rotating_short": "1",
+    "individual": "1",
+    "synchronized": "1"
+   }
+  },
+  {
+   "circuit": "adder_n4",
+   "mode": "shared",
+   "seed": 1761216,
+   "cycles": 48,
+   "service": {
+    "listed": "5",
+    "nearest": "5",
+    "selected": "5",
+    "transfer": "5",
+    "cap_listed": "5",
+    "cap_nearest": "5",
+    "rotating": "5",
+    "rotating_list": "5",
+    "rotating_short": "5",
+    "individual": "5",
+    "synchronized": "5"
+   }
+  },
+  {
+   "circuit": "adder_n4",
+   "mode": "shared",
+   "seed": 1761217,
+   "cycles": 35,
+   "service": {
+    "listed": "4",
+    "nearest": "4",
+    "selected": "4",
+    "transfer": "4",
+    "cap_listed": "4",
+    "cap_nearest": "4",
+    "rotating": "4",
+    "rotating_list": "4",
+    "rotating_short": "4",
+    "individual": "4",
+    "synchronized": "4"
+   }
+  },
+  {
+   "circuit": "adder_n4",
+   "mode": "shared",
+   "seed": 1761218,
+   "cycles": 40,
+   "service": {
+    "listed": "4",
+    "nearest": "4",
+    "selected": "4",
+    "transfer": "4",
+    "cap_listed": "4",
+    "cap_nearest": "4",
+    "rotating": "4",
+    "rotating_list": "4",
+    "rotating_short": "4",
+    "individual": "4",
+    "synchronized": "4"
+   }
+  },
+  {
+   "circuit": "adder_n4",
+   "mode": "shared",
+   "seed": 1761219,
+   "cycles": 49,
+   "service": {
+    "listed": "4",
+    "nearest": "4",
+    "selected": "4",
+    "transfer": "4",
+    "cap_listed": "4",
+    "cap_nearest": "4",
+    "rotating": "4",
+    "rotating_list": "4",
+    "rotating_short": "4",
+    "individual": "4",
+    "synchronized": "4"
+   }
+  },
+  {
+   "circuit": "adder_n4",
+   "mode": "shared",
+   "seed": 1761220,
+   "cycles": 50,
+   "service": {
+    "listed": "0",
+    "nearest": "0",
+    "selected": "0",
+    "transfer": "0",
+    "cap_listed": "0",
+    "cap_nearest": "0",
+    "rotating": "0",
+    "rotating_list": "0",
+    "rotating_short": "0",
+    "individual": "0",
+    "synchronized": "0"
+   }
+  },
+  {
+   "circuit": "adder_n4",
+   "mode": "shared",
+   "seed": 1761221,
+   "cycles": 36,
+   "service": {
+    "listed": "4",
+    "nearest": "4",
+    "selected": "4",
+    "transfer": "4",
+    "cap_listed": "4",
+    "cap_nearest": "4",
+    "rotating": "4",
+    "rotating_list": "4",
+    "rotating_short": "4",
+    "individual": "4",
+    "synchronized": "4"
+   }
+  },
+  {
+   "circuit": "adder_n4",
+   "mode": "shared",
+   "seed": 1761222,
+   "cycles": 41,
+   "service": {
+    "listed": "12",
+    "nearest": "12",
+    "selected": "12",
+    "transfer": "12",
+    "cap_listed": "12",
+    "cap_nearest": "12",
+    "rotating": "12",
+    "rotating_list": "12",
+    "rotating_short": "12",
+    "individual": "12",
+    "synchronized": "12"
+   }
+  },
+  {
+   "circuit": "adder_n4",
+   "mode": "shared",
+   "seed": 1761223,
+   "cycles": 44,
+   "service": {
+    "listed": "0",
+    "nearest": "0",
+    "selected": "0",
+    "transfer": "0",
+    "cap_listed": "0",
+    "cap_nearest": "0",
+    "rotating": "0",
+    "rotating_list": "0",
+    "rotating_short": "0",
+    "individual": "0",
+    "synchronized": "0"
+   }
+  },
+  {
+   "circuit": "bigadder_n18",
+   "mode": "bus",
+   "seed": 1761313,
+   "cycles": 478,
+   "service": {
+    "listed": "889",
+    "nearest": "898",
+    "selected": "887",
+    "transfer": "891",
+    "cap_listed": "889",
+    "cap_nearest": "898",
+    "rotating": "879",
+    "rotating_list": "898",
+    "rotating_short": "898",
+    "individual": "821",
+    "synchronized": "904"
+   }
+  },
+  {
+   "circuit": "bigadder_n18",
+   "mode": "bus",
+   "seed": 1761314,
+   "cycles": 470,
+   "service": {
+    "listed": "876",
+    "nearest": "883",
+    "selected": "889",
+    "transfer": "891",
+    "cap_listed": "876",
+    "cap_nearest": "883",
+    "rotating": "885",
+    "rotating_list": "883",
+    "rotating_short": "883",
+    "individual": "803",
+    "synchronized": "904"
+   }
+  },
+  {
+   "circuit": "bigadder_n18",
+   "mode": "bus",
+   "seed": 1761315,
+   "cycles": 503,
+   "service": {
+    "listed": "921",
+    "nearest": "955",
+    "selected": "961",
+    "transfer": "953",
+    "cap_listed": "921",
+    "cap_nearest": "955",
+    "rotating": "946",
+    "rotating_list": "955",
+    "rotating_short": "955",
+    "individual": "898",
+    "synchronized": "961"
+   }
+  },
+  {
+   "circuit": "bigadder_n18",
+   "mode": "bus",
+   "seed": 1761316,
+   "cycles": 485,
+   "service": {
+    "listed": "916",
+    "nearest": "928",
+    "selected": "917",
+    "transfer": "916",
+    "cap_listed": "916",
+    "cap_nearest": "928",
+    "rotating": "898",
+    "rotating_list": "928",
+    "rotating_short": "928",
+    "individual": "889",
+    "synchronized": "934"
+   }
+  },
+  {
+   "circuit": "bigadder_n18",
+   "mode": "bus",
+   "seed": 1761317,
+   "cycles": 485,
+   "service": {
+    "listed": "919",
+    "nearest": "928",
+    "selected": "884",
+    "transfer": "920",
+    "cap_listed": "919",
+    "cap_nearest": "928",
+    "rotating": "885",
+    "rotating_list": "928",
+    "rotating_short": "928",
+    "individual": "879",
+    "synchronized": "932"
+   }
+  },
+  {
+   "circuit": "bigadder_n18",
+   "mode": "bus",
+   "seed": 1761318,
+   "cycles": 488,
+   "service": {
+    "listed": "903",
+    "nearest": "916",
+    "selected": "923",
+    "transfer": "907",
+    "cap_listed": "903",
+    "cap_nearest": "916",
+    "rotating": "910",
+    "rotating_list": "916",
+    "rotating_short": "916",
+    "individual": "877",
+    "synchronized": "941"
+   }
+  },
+  {
+   "circuit": "bigadder_n18",
+   "mode": "bus",
+   "seed": 1761319,
+   "cycles": 497,
+   "service": {
+    "listed": "939",
+    "nearest": "947",
+    "selected": "933",
+    "transfer": "932",
+    "cap_listed": "939",
+    "cap_nearest": "947",
+    "rotating": "934",
+    "rotating_list": "947",
+    "rotating_short": "947",
+    "individual": "917",
+    "synchronized": "955"
+   }
+  },
+  {
+   "circuit": "bigadder_n18",
+   "mode": "bus",
+   "seed": 1761320,
+   "cycles": 478,
+   "service": {
+    "listed": "890",
+    "nearest": "915",
+    "selected": "915",
+    "transfer": "899",
+    "cap_listed": "890",
+    "cap_nearest": "915",
+    "rotating": "906",
+    "rotating_list": "915",
+    "rotating_short": "915",
+    "individual": "856",
+    "synchronized": "915"
+   }
+  },
+  {
+   "circuit": "bigadder_n18",
+   "mode": "bus",
+   "seed": 1761321,
+   "cycles": 467,
+   "service": {
+    "listed": "885",
+    "nearest": "895",
+    "selected": "887",
+    "transfer": "869",
+    "cap_listed": "885",
+    "cap_nearest": "895",
+    "rotating": "881",
+    "rotating_list": "895",
+    "rotating_short": "895",
+    "individual": "850",
+    "synchronized": "895"
+   }
+  },
+  {
+   "circuit": "bigadder_n18",
+   "mode": "bus",
+   "seed": 1761322,
+   "cycles": 478,
+   "service": {
+    "listed": "895",
+    "nearest": "913",
+    "selected": "921",
+    "transfer": "895",
+    "cap_listed": "895",
+    "cap_nearest": "913",
+    "rotating": "921",
+    "rotating_list": "913",
+    "rotating_short": "913",
+    "individual": "861",
+    "synchronized": "924"
+   }
+  },
+  {
+   "circuit": "bigadder_n18",
+   "mode": "bus",
+   "seed": 1761323,
+   "cycles": 470,
+   "service": {
+    "listed": "873",
+    "nearest": "895",
+    "selected": "896",
+    "transfer": "890",
+    "cap_listed": "873",
+    "cap_nearest": "895",
+    "rotating": "893",
+    "rotating_list": "895",
+    "rotating_short": "895",
+    "individual": "830",
+    "synchronized": "897"
+   }
+  },
+  {
+   "circuit": "bigadder_n18",
+   "mode": "bus",
+   "seed": 1761324,
+   "cycles": 484,
+   "service": {
+    "listed": "885",
+    "nearest": "891",
+    "selected": "890",
+    "transfer": "847",
+    "cap_listed": "885",
+    "cap_nearest": "891",
+    "rotating": "886",
+    "rotating_list": "891",
+    "rotating_short": "891",
+    "individual": "816",
+    "synchronized": "916"
+   }
+  },
+  {
+   "circuit": "bigadder_n18",
+   "mode": "shared",
+   "seed": 1761414,
+   "cycles": 468,
+   "service": {
+    "listed": "749",
+    "nearest": "783",
+    "selected": "789",
+    "transfer": "749",
+    "cap_listed": "783",
+    "cap_nearest": "783",
+    "rotating": "789",
+    "rotating_list": "783",
+    "rotating_short": "783",
+    "individual": "749",
+    "synchronized": "799"
+   }
+  },
+  {
+   "circuit": "bigadder_n18",
+   "mode": "shared",
+   "seed": 1761415,
+   "cycles": 483,
+   "service": {
+    "listed": "819",
+    "nearest": "832",
+    "selected": "852",
+    "transfer": "830",
+    "cap_listed": "832",
+    "cap_nearest": "832",
+    "rotating": "852",
+    "rotating_list": "832",
+    "rotating_short": "832",
+    "individual": "818",
+    "synchronized": "868"
+   }
+  },
+  {
+   "circuit": "bigadder_n18",
+   "mode": "shared",
+   "seed": 1761416,
+   "cycles": 477,
+   "service": {
+    "listed": "787",
+    "nearest": "804",
+    "selected": "832",
+    "transfer": "788",
+    "cap_listed": "805",
+    "cap_nearest": "804",
+    "rotating": "832",
+    "rotating_list": "805",
+    "rotating_short": "804",
+    "individual": "787",
+    "synchronized": "857"
+   }
+  },
+  {
+   "circuit": "bigadder_n18",
+   "mode": "shared",
+   "seed": 1761417,
+   "cycles": 487,
+   "service": {
+    "listed": "837",
+    "nearest": "837",
+    "selected": "869",
+    "transfer": "837",
+    "cap_listed": "838",
+    "cap_nearest": "837",
+    "rotating": "869",
+    "rotating_list": "838",
+    "rotating_short": "837",
+    "individual": "835",
+    "synchronized": "881"
+   }
+  },
+  {
+   "circuit": "bigadder_n18",
+   "mode": "shared",
+   "seed": 1761418,
+   "cycles": 483,
+   "service": {
+    "listed": "810",
+    "nearest": "815",
+    "selected": "820",
+    "transfer": "845",
+    "cap_listed": "845",
+    "cap_nearest": "815",
+    "rotating": "820",
+    "rotating_list": "845",
+    "rotating_short": "815",
+    "individual": "810",
+    "synchronized": "885"
+   }
+  },
+  {
+   "circuit": "bigadder_n18",
+   "mode": "shared",
+   "seed": 1761419,
+   "cycles": 478,
+   "service": {
+    "listed": "831",
+    "nearest": "837",
+    "selected": "860",
+    "transfer": "831",
+    "cap_listed": "837",
+    "cap_nearest": "837",
+    "rotating": "860",
+    "rotating_list": "837",
+    "rotating_short": "837",
+    "individual": "831",
+    "synchronized": "860"
+   }
+  },
+  {
+   "circuit": "bigadder_n18",
+   "mode": "shared",
+   "seed": 1761420,
+   "cycles": 494,
+   "service": {
+    "listed": "840",
+    "nearest": "842",
+    "selected": "872",
+    "transfer": "840",
+    "cap_listed": "843",
+    "cap_nearest": "842",
+    "rotating": "872",
+    "rotating_list": "843",
+    "rotating_short": "842",
+    "individual": "839",
+    "synchronized": "888"
+   }
+  },
+  {
+   "circuit": "bigadder_n18",
+   "mode": "shared",
+   "seed": 1761421,
+   "cycles": 510,
+   "service": {
+    "listed": "878",
+    "nearest": "915",
+    "selected": "922",
+    "transfer": "875",
+    "cap_listed": "913",
+    "cap_nearest": "915",
+    "rotating": "922",
+    "rotating_list": "913",
+    "rotating_short": "915",
+    "individual": "874",
+    "synchronized": "944"
+   }
+  },
+  {
+   "circuit": "bigadder_n18",
+   "mode": "shared",
+   "seed": 1761422,
+   "cycles": 486,
+   "service": {
+    "listed": "845",
+    "nearest": "861",
+    "selected": "879",
+    "transfer": "845",
+    "cap_listed": "881",
+    "cap_nearest": "861",
+    "rotating": "879",
+    "rotating_list": "881",
+    "rotating_short": "861",
+    "individual": "844",
+    "synchronized": "911"
+   }
+  },
+  {
+   "circuit": "bigadder_n18",
+   "mode": "shared",
+   "seed": 1761423,
+   "cycles": 471,
+   "service": {
+    "listed": "787",
+    "nearest": "788",
+    "selected": "802",
+    "transfer": "791",
+    "cap_listed": "802",
+    "cap_nearest": "788",
+    "rotating": "802",
+    "rotating_list": "802",
+    "rotating_short": "788",
+    "individual": "766",
+    "synchronized": "860"
+   }
+  },
+  {
+   "circuit": "bigadder_n18",
+   "mode": "shared",
+   "seed": 1761424,
+   "cycles": 477,
+   "service": {
+    "listed": "781",
+    "nearest": "794",
+    "selected": "846",
+    "transfer": "761",
+    "cap_listed": "787",
+    "cap_nearest": "794",
+    "rotating": "846",
+    "rotating_list": "787",
+    "rotating_short": "794",
+    "individual": "761",
+    "synchronized": "857"
+   }
+  },
+  {
+   "circuit": "bigadder_n18",
+   "mode": "shared",
+   "seed": 1761425,
+   "cycles": 485,
+   "service": {
+    "listed": "759",
+    "nearest": "748",
+    "selected": "846",
+    "transfer": "781",
+    "cap_listed": "748",
+    "cap_nearest": "748",
+    "rotating": "846",
+    "rotating_list": "748",
+    "rotating_short": "748",
+    "individual": "743",
+    "synchronized": "867"
+   }
+  },
+  {
+   "circuit": "mixed_8q",
+   "mode": "bus",
+   "seed": 1761515,
+   "cycles": 645,
+   "service": {
+    "listed": "725",
+    "nearest": "727",
+    "selected": "716",
+    "transfer": "725",
+    "cap_listed": "670",
+    "cap_nearest": "727",
+    "rotating": "716",
+    "rotating_list": "670",
+    "rotating_short": "727",
+    "individual": "535",
+    "synchronized": "883"
+   }
+  },
+  {
+   "circuit": "mixed_8q",
+   "mode": "bus",
+   "seed": 1761516,
+   "cycles": 593,
+   "service": {
+    "listed": "609",
+    "nearest": "592",
+    "selected": "591",
+    "transfer": "612",
+    "cap_listed": "588",
+    "cap_nearest": "592",
+    "rotating": "591",
+    "rotating_list": "588",
+    "rotating_short": "592",
+    "individual": "471",
+    "synchronized": "762"
+   }
+  },
+  {
+   "circuit": "mixed_8q",
+   "mode": "bus",
+   "seed": 1761517,
+   "cycles": 625,
+   "service": {
+    "listed": "735",
+    "nearest": "737",
+    "selected": "725",
+    "transfer": "742",
+    "cap_listed": "750",
+    "cap_nearest": "737",
+    "rotating": "725",
+    "rotating_list": "750",
+    "rotating_short": "737",
+    "individual": "610",
+    "synchronized": "886"
+   }
+  },
+  {
+   "circuit": "mixed_8q",
+   "mode": "bus",
+   "seed": 1761518,
+   "cycles": 632,
+   "service": {
+    "listed": "776",
+    "nearest": "776",
+    "selected": "784",
+    "transfer": "823",
+    "cap_listed": "800",
+    "cap_nearest": "776",
+    "rotating": "784",
+    "rotating_list": "800",
+    "rotating_short": "776",
+    "individual": "707",
+    "synchronized": "934"
+   }
+  },
+  {
+   "circuit": "mixed_8q",
+   "mode": "bus",
+   "seed": 1761519,
+   "cycles": 598,
+   "service": {
+    "listed": "678",
+    "nearest": "681",
+    "selected": "737",
+    "transfer": "700",
+    "cap_listed": "694",
+    "cap_nearest": "681",
+    "rotating": "737",
+    "rotating_list": "694",
+    "rotating_short": "681",
+    "individual": "598",
+    "synchronized": "829"
+   }
+  },
+  {
+   "circuit": "mixed_8q",
+   "mode": "bus",
+   "seed": 1761520,
+   "cycles": 591,
+   "service": {
+    "listed": "587",
+    "nearest": "563",
+    "selected": "560",
+    "transfer": "570",
+    "cap_listed": "559",
+    "cap_nearest": "563",
+    "rotating": "560",
+    "rotating_list": "559",
+    "rotating_short": "563",
+    "individual": "470",
+    "synchronized": "743"
+   }
+  },
+  {
+   "circuit": "mixed_8q",
+   "mode": "bus",
+   "seed": 1761521,
+   "cycles": 563,
+   "service": {
+    "listed": "564",
+    "nearest": "568",
+    "selected": "585",
+    "transfer": "528",
+    "cap_listed": "581",
+    "cap_nearest": "568",
+    "rotating": "585",
+    "rotating_list": "581",
+    "rotating_short": "568",
+    "individual": "424",
+    "synchronized": "760"
+   }
+  },
+  {
+   "circuit": "mixed_8q",
+   "mode": "bus",
+   "seed": 1761522,
+   "cycles": 617,
+   "service": {
+    "listed": "715",
+    "nearest": "717",
+    "selected": "711",
+    "transfer": "759",
+    "cap_listed": "736",
+    "cap_nearest": "717",
+    "rotating": "711",
+    "rotating_list": "736",
+    "rotating_short": "717",
+    "individual": "641",
+    "synchronized": "847"
+   }
+  },
+  {
+   "circuit": "mixed_8q",
+   "mode": "bus",
+   "seed": 1761523,
+   "cycles": 541,
+   "service": {
+    "listed": "507",
+    "nearest": "506",
+    "selected": "504",
+    "transfer": "513",
+    "cap_listed": "536",
+    "cap_nearest": "506",
+    "rotating": "504",
+    "rotating_list": "536",
+    "rotating_short": "506",
+    "individual": "391",
+    "synchronized": "624"
+   }
+  },
+  {
+   "circuit": "mixed_8q",
+   "mode": "bus",
+   "seed": 1761524,
+   "cycles": 644,
+   "service": {
+    "listed": "777",
+    "nearest": "746",
+    "selected": "756",
+    "transfer": "785",
+    "cap_listed": "761",
+    "cap_nearest": "746",
+    "rotating": "756",
+    "rotating_list": "761",
+    "rotating_short": "746",
+    "individual": "669",
+    "synchronized": "906"
+   }
+  },
+  {
+   "circuit": "mixed_8q",
+   "mode": "bus",
+   "seed": 1761525,
+   "cycles": 662,
+   "service": {
+    "listed": "705",
+    "nearest": "726",
+    "selected": "768",
+    "transfer": "755",
+    "cap_listed": "750",
+    "cap_nearest": "726",
+    "rotating": "768",
+    "rotating_list": "750",
+    "rotating_short": "726",
+    "individual": "625",
+    "synchronized": "915"
+   }
+  },
+  {
+   "circuit": "mixed_8q",
+   "mode": "bus",
+   "seed": 1761526,
+   "cycles": 618,
+   "service": {
+    "listed": "702",
+    "nearest": "701",
+    "selected": "665",
+    "transfer": "652",
+    "cap_listed": "697",
+    "cap_nearest": "701",
+    "rotating": "665",
+    "rotating_list": "697",
+    "rotating_short": "701",
+    "individual": "517",
+    "synchronized": "858"
+   }
+  },
+  {
+   "circuit": "mixed_8q",
+   "mode": "shared",
+   "seed": 1761616,
+   "cycles": 734,
+   "service": {
+    "listed": "124",
+    "nearest": "124",
+    "selected": "124",
+    "transfer": "87",
+    "cap_listed": "124",
+    "cap_nearest": "124",
+    "rotating": "124",
+    "rotating_list": "124",
+    "rotating_short": "124",
+    "individual": "87",
+    "synchronized": "124"
+   }
+  },
+  {
+   "circuit": "mixed_8q",
+   "mode": "shared",
+   "seed": 1761617,
+   "cycles": 724,
+   "service": {
+    "listed": "192",
+    "nearest": "192",
+    "selected": "192",
+    "transfer": "158",
+    "cap_listed": "192",
+    "cap_nearest": "192",
+    "rotating": "192",
+    "rotating_list": "192",
+    "rotating_short": "192",
+    "individual": "158",
+    "synchronized": "192"
+   }
+  },
+  {
+   "circuit": "mixed_8q",
+   "mode": "shared",
+   "seed": 1761618,
+   "cycles": 750,
+   "service": {
+    "listed": "214",
+    "nearest": "214",
+    "selected": "214",
+    "transfer": "171",
+    "cap_listed": "214",
+    "cap_nearest": "214",
+    "rotating": "214",
+    "rotating_list": "214",
+    "rotating_short": "214",
+    "individual": "171",
+    "synchronized": "214"
+   }
+  },
+  {
+   "circuit": "mixed_8q",
+   "mode": "shared",
+   "seed": 1761619,
+   "cycles": 745,
+   "service": {
+    "listed": "175",
+    "nearest": "175",
+    "selected": "175",
+    "transfer": "134",
+    "cap_listed": "175",
+    "cap_nearest": "175",
+    "rotating": "175",
+    "rotating_list": "175",
+    "rotating_short": "175",
+    "individual": "134",
+    "synchronized": "175"
+   }
+  },
+  {
+   "circuit": "mixed_8q",
+   "mode": "shared",
+   "seed": 1761620,
+   "cycles": 758,
+   "service": {
+    "listed": "189",
+    "nearest": "189",
+    "selected": "189",
+    "transfer": "134",
+    "cap_listed": "189",
+    "cap_nearest": "189",
+    "rotating": "189",
+    "rotating_list": "189",
+    "rotating_short": "189",
+    "individual": "134",
+    "synchronized": "189"
+   }
+  },
+  {
+   "circuit": "mixed_8q",
+   "mode": "shared",
+   "seed": 1761621,
+   "cycles": 789,
+   "service": {
+    "listed": "149",
+    "nearest": "149",
+    "selected": "149",
+    "transfer": "109",
+    "cap_listed": "149",
+    "cap_nearest": "149",
+    "rotating": "149",
+    "rotating_list": "149",
+    "rotating_short": "149",
+    "individual": "109",
+    "synchronized": "149"
+   }
+  },
+  {
+   "circuit": "mixed_8q",
+   "mode": "shared",
+   "seed": 1761622,
+   "cycles": 744,
+   "service": {
+    "listed": "115",
+    "nearest": "115",
+    "selected": "115",
+    "transfer": "96",
+    "cap_listed": "115",
+    "cap_nearest": "115",
+    "rotating": "115",
+    "rotating_list": "115",
+    "rotating_short": "115",
+    "individual": "96",
+    "synchronized": "115"
+   }
+  },
+  {
+   "circuit": "mixed_8q",
+   "mode": "shared",
+   "seed": 1761623,
+   "cycles": 727,
+   "service": {
+    "listed": "189",
+    "nearest": "189",
+    "selected": "189",
+    "transfer": "147",
+    "cap_listed": "189",
+    "cap_nearest": "189",
+    "rotating": "189",
+    "rotating_list": "189",
+    "rotating_short": "189",
+    "individual": "147",
+    "synchronized": "189"
+   }
+  },
+  {
+   "circuit": "mixed_8q",
+   "mode": "shared",
+   "seed": 1761624,
+   "cycles": 763,
+   "service": {
+    "listed": "126",
+    "nearest": "126",
+    "selected": "126",
+    "transfer": "100",
+    "cap_listed": "126",
+    "cap_nearest": "126",
+    "rotating": "126",
+    "rotating_list": "126",
+    "rotating_short": "126",
+    "individual": "100",
+    "synchronized": "126"
+   }
+  },
+  {
+   "circuit": "mixed_8q",
+   "mode": "shared",
+   "seed": 1761625,
+   "cycles": 711,
+   "service": {
+    "listed": "122",
+    "nearest": "122",
+    "selected": "122",
+    "transfer": "103",
+    "cap_listed": "122",
+    "cap_nearest": "122",
+    "rotating": "122",
+    "rotating_list": "122",
+    "rotating_short": "122",
+    "individual": "103",
+    "synchronized": "122"
+   }
+  },
+  {
+   "circuit": "mixed_8q",
+   "mode": "shared",
+   "seed": 1761626,
+   "cycles": 711,
+   "service": {
+    "listed": "116",
+    "nearest": "116",
+    "selected": "116",
+    "transfer": "81",
+    "cap_listed": "116",
+    "cap_nearest": "116",
+    "rotating": "116",
+    "rotating_list": "116",
+    "rotating_short": "116",
+    "individual": "81",
+    "synchronized": "116"
+   }
+  },
+  {
+   "circuit": "mixed_8q",
+   "mode": "shared",
+   "seed": 1761627,
+   "cycles": 810,
+   "service": {
+    "listed": "158",
+    "nearest": "158",
+    "selected": "158",
+    "transfer": "117",
+    "cap_listed": "158",
+    "cap_nearest": "158",
+    "rotating": "158",
+    "rotating_list": "158",
+    "rotating_short": "158",
+    "individual": "117",
+    "synchronized": "158"
+   }
+  },
+  {
+   "circuit": "multiplier_n15",
+   "mode": "bus",
+   "seed": 1761717,
+   "cycles": 771,
+   "service": {
+    "listed": "1416",
+    "nearest": "1416",
+    "selected": "1398",
+    "transfer": "1351",
+    "cap_listed": "1416",
+    "cap_nearest": "1416",
+    "rotating": "1407",
+    "rotating_list": "1416",
+    "rotating_short": "1416",
+    "individual": "1290",
+    "synchronized": "1470"
+   }
+  },
+  {
+   "circuit": "multiplier_n15",
+   "mode": "bus",
+   "seed": 1761718,
+   "cycles": 751,
+   "service": {
+    "listed": "1380",
+    "nearest": "1380",
+    "selected": "1344",
+    "transfer": "1402",
+    "cap_listed": "1380",
+    "cap_nearest": "1380",
+    "rotating": "1344",
+    "rotating_list": "1380",
+    "rotating_short": "1380",
+    "individual": "1295",
+    "synchronized": "1435"
+   }
+  },
+  {
+   "circuit": "multiplier_n15",
+   "mode": "bus",
+   "seed": 1761719,
+   "cycles": 756,
+   "service": {
+    "listed": "1325",
+    "nearest": "1325",
+    "selected": "1331",
+    "transfer": "1337",
+    "cap_listed": "1325",
+    "cap_nearest": "1325",
+    "rotating": "1321",
+    "rotating_list": "1325",
+    "rotating_short": "1325",
+    "individual": "1296",
+    "synchronized": "1394"
+   }
+  },
+  {
+   "circuit": "multiplier_n15",
+   "mode": "bus",
+   "seed": 1761720,
+   "cycles": 759,
+   "service": {
+    "listed": "1329",
+    "nearest": "1329",
+    "selected": "1379",
+    "transfer": "1364",
+    "cap_listed": "1329",
+    "cap_nearest": "1329",
+    "rotating": "1368",
+    "rotating_list": "1329",
+    "rotating_short": "1329",
+    "individual": "1244",
+    "synchronized": "1408"
+   }
+  },
+  {
+   "circuit": "multiplier_n15",
+   "mode": "bus",
+   "seed": 1761721,
+   "cycles": 754,
+   "service": {
+    "listed": "1313",
+    "nearest": "1313",
+    "selected": "1307",
+    "transfer": "1302",
+    "cap_listed": "1313",
+    "cap_nearest": "1313",
+    "rotating": "1308",
+    "rotating_list": "1313",
+    "rotating_short": "1313",
+    "individual": "1278",
+    "synchronized": "1385"
+   }
+  },
+  {
+   "circuit": "multiplier_n15",
+   "mode": "bus",
+   "seed": 1761722,
+   "cycles": 772,
+   "service": {
+    "listed": "1382",
+    "nearest": "1382",
+    "selected": "1380",
+    "transfer": "1383",
+    "cap_listed": "1382",
+    "cap_nearest": "1382",
+    "rotating": "1380",
+    "rotating_list": "1382",
+    "rotating_short": "1382",
+    "individual": "1284",
+    "synchronized": "1456"
+   }
+  },
+  {
+   "circuit": "multiplier_n15",
+   "mode": "bus",
+   "seed": 1761723,
+   "cycles": 728,
+   "service": {
+    "listed": "1194",
+    "nearest": "1194",
+    "selected": "1265",
+    "transfer": "1225",
+    "cap_listed": "1194",
+    "cap_nearest": "1194",
+    "rotating": "1260",
+    "rotating_list": "1194",
+    "rotating_short": "1194",
+    "individual": "1075",
+    "synchronized": "1315"
+   }
+  },
+  {
+   "circuit": "multiplier_n15",
+   "mode": "bus",
+   "seed": 1761724,
+   "cycles": 710,
+   "service": {
+    "listed": "1194",
+    "nearest": "1194",
+    "selected": "1258",
+    "transfer": "1246",
+    "cap_listed": "1194",
+    "cap_nearest": "1194",
+    "rotating": "1212",
+    "rotating_list": "1194",
+    "rotating_short": "1194",
+    "individual": "1098",
+    "synchronized": "1318"
+   }
+  },
+  {
+   "circuit": "multiplier_n15",
+   "mode": "bus",
+   "seed": 1761725,
+   "cycles": 734,
+   "service": {
+    "listed": "1332",
+    "nearest": "1332",
+    "selected": "1360",
+    "transfer": "1332",
+    "cap_listed": "1332",
+    "cap_nearest": "1332",
+    "rotating": "1344",
+    "rotating_list": "1332",
+    "rotating_short": "1332",
+    "individual": "1241",
+    "synchronized": "1368"
+   }
+  },
+  {
+   "circuit": "multiplier_n15",
+   "mode": "bus",
+   "seed": 1761726,
+   "cycles": 727,
+   "service": {
+    "listed": "1259",
+    "nearest": "1259",
+    "selected": "1300",
+    "transfer": "1255",
+    "cap_listed": "1259",
+    "cap_nearest": "1259",
+    "rotating": "1276",
+    "rotating_list": "1259",
+    "rotating_short": "1259",
+    "individual": "1174",
+    "synchronized": "1352"
+   }
+  },
+  {
+   "circuit": "multiplier_n15",
+   "mode": "bus",
+   "seed": 1761727,
+   "cycles": 757,
+   "service": {
+    "listed": "1316",
+    "nearest": "1316",
+    "selected": "1317",
+    "transfer": "1298",
+    "cap_listed": "1316",
+    "cap_nearest": "1316",
+    "rotating": "1319",
+    "rotating_list": "1316",
+    "rotating_short": "1316",
+    "individual": "1224",
+    "synchronized": "1409"
+   }
+  },
+  {
+   "circuit": "multiplier_n15",
+   "mode": "bus",
+   "seed": 1761728,
+   "cycles": 753,
+   "service": {
+    "listed": "1349",
+    "nearest": "1349",
+    "selected": "1327",
+    "transfer": "1265",
+    "cap_listed": "1349",
+    "cap_nearest": "1349",
+    "rotating": "1328",
+    "rotating_list": "1349",
+    "rotating_short": "1349",
+    "individual": "1244",
+    "synchronized": "1386"
+   }
+  },
+  {
+   "circuit": "multiplier_n15",
+   "mode": "shared",
+   "seed": 1761818,
+   "cycles": 732,
+   "service": {
+    "listed": "964",
+    "nearest": "964",
+    "selected": "1012",
+    "transfer": "850",
+    "cap_listed": "993",
+    "cap_nearest": "964",
+    "rotating": "1012",
+    "rotating_list": "993",
+    "rotating_short": "964",
+    "individual": "842",
+    "synchronized": "1063"
+   }
+  },
+  {
+   "circuit": "multiplier_n15",
+   "mode": "shared",
+   "seed": 1761819,
+   "cycles": 740,
+   "service": {
+    "listed": "931",
+    "nearest": "933",
+    "selected": "1032",
+    "transfer": "843",
+    "cap_listed": "998",
+    "cap_nearest": "933",
+    "rotating": "1032",
+    "rotating_list": "998",
+    "rotating_short": "933",
+    "individual": "842",
+    "synchronized": "1074"
+   }
+  },
+  {
+   "circuit": "multiplier_n15",
+   "mode": "shared",
+   "seed": 1761820,
+   "cycles": 744,
+   "service": {
+    "listed": "893",
+    "nearest": "899",
+    "selected": "948",
+    "transfer": "854",
+    "cap_listed": "929",
+    "cap_nearest": "899",
+    "rotating": "948",
+    "rotating_list": "929",
+    "rotating_short": "899",
+    "individual": "766",
+    "synchronized": "1087"
+   }
+  },
+  {
+   "circuit": "multiplier_n15",
+   "mode": "shared",
+   "seed": 1761821,
+   "cycles": 720,
+   "service": {
+    "listed": "794",
+    "nearest": "797",
+    "selected": "848",
+    "transfer": "769",
+    "cap_listed": "854",
+    "cap_nearest": "797",
+    "rotating": "848",
+    "rotating_list": "854",
+    "rotating_short": "797",
+    "individual": "761",
+    "synchronized": "946"
+   }
+  },
+  {
+   "circuit": "multiplier_n15",
+   "mode": "shared",
+   "seed": 1761822,
+   "cycles": 792,
+   "service": {
+    "listed": "1017",
+    "nearest": "1018",
+    "selected": "1120",
+    "transfer": "968",
+    "cap_listed": "1096",
+    "cap_nearest": "1018",
+    "rotating": "1120",
+    "rotating_list": "1096",
+    "rotating_short": "1018",
+    "individual": "967",
+    "synchronized": "1154"
+   }
+  },
+  {
+   "circuit": "multiplier_n15",
+   "mode": "shared",
+   "seed": 1761823,
+   "cycles": 735,
+   "service": {
+    "listed": "883",
+    "nearest": "885",
+    "selected": "955",
+    "transfer": "821",
+    "cap_listed": "956",
+    "cap_nearest": "885",
+    "rotating": "955",
+    "rotating_list": "956",
+    "rotating_short": "885",
+    "individual": "780",
+    "synchronized": "1087"
+   }
+  },
+  {
+   "circuit": "multiplier_n15",
+   "mode": "shared",
+   "seed": 1761824,
+   "cycles": 775,
+   "service": {
+    "listed": "837",
+    "nearest": "846",
+    "selected": "841",
+    "transfer": "785",
+    "cap_listed": "848",
+    "cap_nearest": "846",
+    "rotating": "841",
+    "rotating_list": "848",
+    "rotating_short": "846",
+    "individual": "708",
+    "synchronized": "1010"
+   }
+  },
+  {
+   "circuit": "multiplier_n15",
+   "mode": "shared",
+   "seed": 1761825,
+   "cycles": 766,
+   "service": {
+    "listed": "892",
+    "nearest": "938",
+    "selected": "970",
+    "transfer": "837",
+    "cap_listed": "957",
+    "cap_nearest": "938",
+    "rotating": "970",
+    "rotating_list": "957",
+    "rotating_short": "938",
+    "individual": "762",
+    "synchronized": "1106"
+   }
+  },
+  {
+   "circuit": "multiplier_n15",
+   "mode": "shared",
+   "seed": 1761826,
+   "cycles": 761,
+   "service": {
+    "listed": "990",
+    "nearest": "992",
+    "selected": "1012",
+    "transfer": "872",
+    "cap_listed": "1039",
+    "cap_nearest": "992",
+    "rotating": "1012",
+    "rotating_list": "1039",
+    "rotating_short": "992",
+    "individual": "833",
+    "synchronized": "1175"
+   }
+  },
+  {
+   "circuit": "multiplier_n15",
+   "mode": "shared",
+   "seed": 1761827,
+   "cycles": 755,
+   "service": {
+    "listed": "938",
+    "nearest": "942",
+    "selected": "1003",
+    "transfer": "841",
+    "cap_listed": "986",
+    "cap_nearest": "942",
+    "rotating": "1003",
+    "rotating_list": "986",
+    "rotating_short": "942",
+    "individual": "822",
+    "synchronized": "1137"
+   }
+  },
+  {
+   "circuit": "multiplier_n15",
+   "mode": "shared",
+   "seed": 1761828,
+   "cycles": 767,
+   "service": {
+    "listed": "980",
+    "nearest": "982",
+    "selected": "1010",
+    "transfer": "869",
+    "cap_listed": "1038",
+    "cap_nearest": "982",
+    "rotating": "1010",
+    "rotating_list": "1038",
+    "rotating_short": "982",
+    "individual": "854",
+    "synchronized": "1141"
+   }
+  },
+  {
+   "circuit": "multiplier_n15",
+   "mode": "shared",
+   "seed": 1761829,
+   "cycles": 772,
+   "service": {
+    "listed": "891",
+    "nearest": "894",
+    "selected": "939",
+    "transfer": "790",
+    "cap_listed": "920",
+    "cap_nearest": "894",
+    "rotating": "939",
+    "rotating_list": "920",
+    "rotating_short": "894",
+    "individual": "788",
+    "synchronized": "1014"
+   }
+  },
+  {
+   "circuit": "multiply_n13",
+   "mode": "bus",
+   "seed": 1761919,
+   "cycles": 133,
+   "service": {
+    "listed": "213",
+    "nearest": "213",
+    "selected": "219",
+    "transfer": "213",
+    "cap_listed": "219",
+    "cap_nearest": "219",
+    "rotating": "213",
+    "rotating_list": "219",
+    "rotating_short": "219",
+    "individual": "213",
+    "synchronized": "225"
+   }
+  },
+  {
+   "circuit": "multiply_n13",
+   "mode": "bus",
+   "seed": 1761920,
+   "cycles": 120,
+   "service": {
+    "listed": "166",
+    "nearest": "166",
+    "selected": "162",
+    "transfer": "163",
+    "cap_listed": "162",
+    "cap_nearest": "162",
+    "rotating": "166",
+    "rotating_list": "162",
+    "rotating_short": "162",
+    "individual": "154",
+    "synchronized": "189"
+   }
+  },
+  {
+   "circuit": "multiply_n13",
+   "mode": "bus",
+   "seed": 1761921,
+   "cycles": 117,
+   "service": {
+    "listed": "125",
+    "nearest": "125",
+    "selected": "133",
+    "transfer": "123",
+    "cap_listed": "133",
+    "cap_nearest": "133",
+    "rotating": "122",
+    "rotating_list": "133",
+    "rotating_short": "133",
+    "individual": "107",
+    "synchronized": "166"
+   }
+  },
+  {
+   "circuit": "multiply_n13",
+   "mode": "bus",
+   "seed": 1761922,
+   "cycles": 120,
+   "service": {
+    "listed": "157",
+    "nearest": "157",
+    "selected": "175",
+    "transfer": "158",
+    "cap_listed": "167",
+    "cap_nearest": "167",
+    "rotating": "168",
+    "rotating_list": "167",
+    "rotating_short": "167",
+    "individual": "157",
+    "synchronized": "190"
+   }
+  },
+  {
+   "circuit": "multiply_n13",
+   "mode": "bus",
+   "seed": 1761923,
+   "cycles": 114,
+   "service": {
+    "listed": "155",
+    "nearest": "155",
+    "selected": "160",
+    "transfer": "152",
+    "cap_listed": "155",
+    "cap_nearest": "155",
+    "rotating": "151",
+    "rotating_list": "155",
+    "rotating_short": "155",
+    "individual": "144",
+    "synchronized": "174"
+   }
+  },
+  {
+   "circuit": "multiply_n13",
+   "mode": "bus",
+   "seed": 1761924,
+   "cycles": 110,
+   "service": {
+    "listed": "133",
+    "nearest": "133",
+    "selected": "140",
+    "transfer": "127",
+    "cap_listed": "138",
+    "cap_nearest": "138",
+    "rotating": "135",
+    "rotating_list": "138",
+    "rotating_short": "138",
+    "individual": "122",
+    "synchronized": "168"
+   }
+  },
+  {
+   "circuit": "multiply_n13",
+   "mode": "bus",
+   "seed": 1761925,
+   "cycles": 113,
+   "service": {
+    "listed": "159",
+    "nearest": "159",
+    "selected": "171",
+    "transfer": "168",
+    "cap_listed": "171",
+    "cap_nearest": "171",
+    "rotating": "159",
+    "rotating_list": "171",
+    "rotating_short": "171",
+    "individual": "147",
+    "synchronized": "186"
+   }
+  },
+  {
+   "circuit": "multiply_n13",
+   "mode": "bus",
+   "seed": 1761926,
+   "cycles": 115,
+   "service": {
+    "listed": "157",
+    "nearest": "157",
+    "selected": "152",
+    "transfer": "165",
+    "cap_listed": "153",
+    "cap_nearest": "153",
+    "rotating": "152",
+    "rotating_list": "153",
+    "rotating_short": "153",
+    "individual": "152",
+    "synchronized": "179"
+   }
+  },
+  {
+   "circuit": "multiply_n13",
+   "mode": "bus",
+   "seed": 1761927,
+   "cycles": 115,
+   "service": {
+    "listed": "152",
+    "nearest": "152",
+    "selected": "151",
+    "transfer": "152",
+    "cap_listed": "151",
+    "cap_nearest": "151",
+    "rotating": "153",
+    "rotating_list": "151",
+    "rotating_short": "151",
+    "individual": "151",
+    "synchronized": "175"
+   }
+  },
+  {
+   "circuit": "multiply_n13",
+   "mode": "bus",
+   "seed": 1761928,
+   "cycles": 117,
+   "service": {
+    "listed": "187",
+    "nearest": "187",
+    "selected": "175",
+    "transfer": "187",
+    "cap_listed": "171",
+    "cap_nearest": "171",
+    "rotating": "177",
+    "rotating_list": "171",
+    "rotating_short": "171",
+    "individual": "171",
+    "synchronized": "200"
+   }
+  },
+  {
+   "circuit": "multiply_n13",
+   "mode": "bus",
+   "seed": 1761929,
+   "cycles": 123,
+   "service": {
+    "listed": "179",
+    "nearest": "179",
+    "selected": "176",
+    "transfer": "179",
+    "cap_listed": "169",
+    "cap_nearest": "169",
+    "rotating": "175",
+    "rotating_list": "169",
+    "rotating_short": "169",
+    "individual": "165",
+    "synchronized": "197"
+   }
+  },
+  {
+   "circuit": "multiply_n13",
+   "mode": "bus",
+   "seed": 1761930,
+   "cycles": 112,
+   "service": {
+    "listed": "164",
+    "nearest": "164",
+    "selected": "161",
+    "transfer": "164",
+    "cap_listed": "161",
+    "cap_nearest": "161",
+    "rotating": "153",
+    "rotating_list": "161",
+    "rotating_short": "161",
+    "individual": "150",
+    "synchronized": "187"
+   }
+  },
+  {
+   "circuit": "multiply_n13",
+   "mode": "shared",
+   "seed": 1762020,
+   "cycles": 126,
+   "service": {
+    "listed": "95",
+    "nearest": "92",
+    "selected": "101",
+    "transfer": "92",
+    "cap_listed": "92",
+    "cap_nearest": "92",
+    "rotating": "92",
+    "rotating_list": "92",
+    "rotating_short": "92",
+    "individual": "92",
+    "synchronized": "107"
+   }
+  },
+  {
+   "circuit": "multiply_n13",
+   "mode": "shared",
+   "seed": 1762021,
+   "cycles": 117,
+   "service": {
+    "listed": "77",
+    "nearest": "78",
+    "selected": "83",
+    "transfer": "77",
+    "cap_listed": "79",
+    "cap_nearest": "78",
+    "rotating": "81",
+    "rotating_list": "78",
+    "rotating_short": "78",
+    "individual": "77",
+    "synchronized": "87"
+   }
+  },
+  {
+   "circuit": "multiply_n13",
+   "mode": "shared",
+   "seed": 1762022,
+   "cycles": 122,
+   "service": {
+    "listed": "115",
+    "nearest": "108",
+    "selected": "119",
+    "transfer": "109",
+    "cap_listed": "116",
+    "cap_nearest": "108",
+    "rotating": "109",
+    "rotating_list": "108",
+    "rotating_short": "108",
+    "individual": "108",
+    "synchronized": "122"
+   }
+  },
+  {
+   "circuit": "multiply_n13",
+   "mode": "shared",
+   "seed": 1762023,
+   "cycles": 101,
+   "service": {
+    "listed": "70",
+    "nearest": "68",
+    "selected": "70",
+    "transfer": "68",
+    "cap_listed": "68",
+    "cap_nearest": "68",
+    "rotating": "68",
+    "rotating_list": "68",
+    "rotating_short": "68",
+    "individual": "68",
+    "synchronized": "71"
+   }
+  },
+  {
+   "circuit": "multiply_n13",
+   "mode": "shared",
+   "seed": 1762024,
+   "cycles": 114,
+   "service": {
+    "listed": "95",
+    "nearest": "94",
+    "selected": "97",
+    "transfer": "94",
+    "cap_listed": "94",
+    "cap_nearest": "94",
+    "rotating": "95",
+    "rotating_list": "94",
+    "rotating_short": "94",
+    "individual": "94",
+    "synchronized": "97"
+   }
+  },
+  {
+   "circuit": "multiply_n13",
+   "mode": "shared",
+   "seed": 1762025,
+   "cycles": 112,
+   "service": {
+    "listed": "89",
+    "nearest": "85",
+    "selected": "97",
+    "transfer": "85",
+    "cap_listed": "89",
+    "cap_nearest": "85",
+    "rotating": "85",
+    "rotating_list": "85",
+    "rotating_short": "85",
+    "individual": "85",
+    "synchronized": "98"
+   }
+  },
+  {
+   "circuit": "multiply_n13",
+   "mode": "shared",
+   "seed": 1762026,
+   "cycles": 124,
+   "service": {
+    "listed": "79",
+    "nearest": "70",
+    "selected": "75",
+    "transfer": "68",
+    "cap_listed": "85",
+    "cap_nearest": "70",
+    "rotating": "68",
+    "rotating_list": "70",
+    "rotating_short": "70",
+    "individual": "68",
+    "synchronized": "99"
+   }
+  },
+  {
+   "circuit": "multiply_n13",
+   "mode": "shared",
+   "seed": 1762027,
+   "cycles": 108,
+   "service": {
+    "listed": "78",
+    "nearest": "70",
+    "selected": "86",
+    "transfer": "70",
+    "cap_listed": "90",
+    "cap_nearest": "70",
+    "rotating": "68",
+    "rotating_list": "71",
+    "rotating_short": "70",
+    "individual": "68",
+    "synchronized": "101"
+   }
+  },
+  {
+   "circuit": "multiply_n13",
+   "mode": "shared",
+   "seed": 1762028,
+   "cycles": 112,
+   "service": {
+    "listed": "56",
+    "nearest": "51",
+    "selected": "64",
+    "transfer": "51",
+    "cap_listed": "70",
+    "cap_nearest": "51",
+    "rotating": "54",
+    "rotating_list": "51",
+    "rotating_short": "51",
+    "individual": "51",
+    "synchronized": "70"
+   }
+  },
+  {
+   "circuit": "multiply_n13",
+   "mode": "shared",
+   "seed": 1762029,
+   "cycles": 111,
+   "service": {
+    "listed": "67",
+    "nearest": "63",
+    "selected": "68",
+    "transfer": "66",
+    "cap_listed": "63",
+    "cap_nearest": "63",
+    "rotating": "66",
+    "rotating_list": "63",
+    "rotating_short": "63",
+    "individual": "62",
+    "synchronized": "74"
+   }
+  },
+  {
+   "circuit": "multiply_n13",
+   "mode": "shared",
+   "seed": 1762030,
+   "cycles": 126,
+   "service": {
+    "listed": "113",
+    "nearest": "96",
+    "selected": "132",
+    "transfer": "96",
+    "cap_listed": "125",
+    "cap_nearest": "96",
+    "rotating": "105",
+    "rotating_list": "97",
+    "rotating_short": "96",
+    "individual": "96",
+    "synchronized": "135"
+   }
+  },
+  {
+   "circuit": "multiply_n13",
+   "mode": "shared",
+   "seed": 1762031,
+   "cycles": 117,
+   "service": {
+    "listed": "83",
+    "nearest": "79",
+    "selected": "97",
+    "transfer": "77",
+    "cap_listed": "85",
+    "cap_nearest": "79",
+    "rotating": "78",
+    "rotating_list": "79",
+    "rotating_short": "79",
+    "individual": "75",
+    "synchronized": "100"
+   }
+  },
+  {
+   "circuit": "small_4q",
+   "mode": "bus",
+   "seed": 1762121,
+   "cycles": 63,
+   "service": {
+    "listed": "31",
+    "nearest": "31",
+    "selected": "30",
+    "transfer": "30",
+    "cap_listed": "31",
+    "cap_nearest": "31",
+    "rotating": "30",
+    "rotating_list": "31",
+    "rotating_short": "31",
+    "individual": "29",
+    "synchronized": "33"
+   }
+  },
+  {
+   "circuit": "small_4q",
+   "mode": "bus",
+   "seed": 1762122,
+   "cycles": 68,
+   "service": {
+    "listed": "23",
+    "nearest": "23",
+    "selected": "24",
+    "transfer": "24",
+    "cap_listed": "23",
+    "cap_nearest": "23",
+    "rotating": "23",
+    "rotating_list": "23",
+    "rotating_short": "23",
+    "individual": "21",
+    "synchronized": "28"
+   }
+  },
+  {
+   "circuit": "small_4q",
+   "mode": "bus",
+   "seed": 1762123,
+   "cycles": 65,
+   "service": {
+    "listed": "17",
+    "nearest": "17",
+    "selected": "16",
+    "transfer": "17",
+    "cap_listed": "17",
+    "cap_nearest": "17",
+    "rotating": "19",
+    "rotating_list": "17",
+    "rotating_short": "17",
+    "individual": "16",
+    "synchronized": "23"
+   }
+  },
+  {
+   "circuit": "small_4q",
+   "mode": "bus",
+   "seed": 1762124,
+   "cycles": 70,
+   "service": {
+    "listed": "41",
+    "nearest": "41",
+    "selected": "42",
+    "transfer": "42",
+    "cap_listed": "41",
+    "cap_nearest": "41",
+    "rotating": "42",
+    "rotating_list": "41",
+    "rotating_short": "41",
+    "individual": "41",
+    "synchronized": "47"
+   }
+  },
+  {
+   "circuit": "small_4q",
+   "mode": "bus",
+   "seed": 1762125,
+   "cycles": 66,
+   "service": {
+    "listed": "38",
+    "nearest": "38",
+    "selected": "38",
+    "transfer": "41",
+    "cap_listed": "38",
+    "cap_nearest": "38",
+    "rotating": "38",
+    "rotating_list": "38",
+    "rotating_short": "38",
+    "individual": "37",
+    "synchronized": "43"
+   }
+  },
+  {
+   "circuit": "small_4q",
+   "mode": "bus",
+   "seed": 1762126,
+   "cycles": 74,
+   "service": {
+    "listed": "28",
+    "nearest": "28",
+    "selected": "27",
+    "transfer": "29",
+    "cap_listed": "28",
+    "cap_nearest": "28",
+    "rotating": "25",
+    "rotating_list": "28",
+    "rotating_short": "28",
+    "individual": "25",
+    "synchronized": "33"
+   }
+  },
+  {
+   "circuit": "small_4q",
+   "mode": "bus",
+   "seed": 1762127,
+   "cycles": 74,
+   "service": {
+    "listed": "30",
+    "nearest": "30",
+    "selected": "30",
+    "transfer": "29",
+    "cap_listed": "30",
+    "cap_nearest": "30",
+    "rotating": "30",
+    "rotating_list": "30",
+    "rotating_short": "30",
+    "individual": "28",
+    "synchronized": "33"
+   }
+  },
+  {
+   "circuit": "small_4q",
+   "mode": "bus",
+   "seed": 1762128,
+   "cycles": 75,
+   "service": {
+    "listed": "36",
+    "nearest": "36",
+    "selected": "36",
+    "transfer": "38",
+    "cap_listed": "36",
+    "cap_nearest": "36",
+    "rotating": "37",
+    "rotating_list": "36",
+    "rotating_short": "36",
+    "individual": "35",
+    "synchronized": "41"
+   }
+  },
+  {
+   "circuit": "small_4q",
+   "mode": "bus",
+   "seed": 1762129,
+   "cycles": 69,
+   "service": {
+    "listed": "36",
+    "nearest": "36",
+    "selected": "37",
+    "transfer": "37",
+    "cap_listed": "36",
+    "cap_nearest": "36",
+    "rotating": "37",
+    "rotating_list": "36",
+    "rotating_short": "36",
+    "individual": "36",
+    "synchronized": "41"
+   }
+  },
+  {
+   "circuit": "small_4q",
+   "mode": "bus",
+   "seed": 1762130,
+   "cycles": 74,
+   "service": {
+    "listed": "50",
+    "nearest": "50",
+    "selected": "50",
+    "transfer": "50",
+    "cap_listed": "50",
+    "cap_nearest": "50",
+    "rotating": "49",
+    "rotating_list": "50",
+    "rotating_short": "50",
+    "individual": "48",
+    "synchronized": "54"
+   }
+  },
+  {
+   "circuit": "small_4q",
+   "mode": "bus",
+   "seed": 1762131,
+   "cycles": 71,
+   "service": {
+    "listed": "26",
+    "nearest": "26",
+    "selected": "26",
+    "transfer": "27",
+    "cap_listed": "26",
+    "cap_nearest": "26",
+    "rotating": "29",
+    "rotating_list": "26",
+    "rotating_short": "26",
+    "individual": "26",
+    "synchronized": "34"
+   }
+  },
+  {
+   "circuit": "small_4q",
+   "mode": "bus",
+   "seed": 1762132,
+   "cycles": 65,
+   "service": {
+    "listed": "29",
+    "nearest": "29",
+    "selected": "31",
+    "transfer": "30",
+    "cap_listed": "29",
+    "cap_nearest": "29",
+    "rotating": "30",
+    "rotating_list": "29",
+    "rotating_short": "29",
+    "individual": "29",
+    "synchronized": "35"
+   }
+  },
+  {
+   "circuit": "small_4q",
+   "mode": "shared",
+   "seed": 1762222,
+   "cycles": 67,
+   "service": {
+    "listed": "2",
+    "nearest": "2",
+    "selected": "2",
+    "transfer": "2",
+    "cap_listed": "2",
+    "cap_nearest": "2",
+    "rotating": "2",
+    "rotating_list": "2",
+    "rotating_short": "2",
+    "individual": "2",
+    "synchronized": "2"
+   }
+  },
+  {
+   "circuit": "small_4q",
+   "mode": "shared",
+   "seed": 1762223,
+   "cycles": 85,
+   "service": {
+    "listed": "6",
+    "nearest": "6",
+    "selected": "6",
+    "transfer": "6",
+    "cap_listed": "6",
+    "cap_nearest": "6",
+    "rotating": "6",
+    "rotating_list": "6",
+    "rotating_short": "6",
+    "individual": "6",
+    "synchronized": "6"
+   }
+  },
+  {
+   "circuit": "small_4q",
+   "mode": "shared",
+   "seed": 1762224,
+   "cycles": 104,
+   "service": {
+    "listed": "2",
+    "nearest": "2",
+    "selected": "2",
+    "transfer": "2",
+    "cap_listed": "2",
+    "cap_nearest": "2",
+    "rotating": "2",
+    "rotating_list": "2",
+    "rotating_short": "2",
+    "individual": "2",
+    "synchronized": "2"
+   }
+  },
+  {
+   "circuit": "small_4q",
+   "mode": "shared",
+   "seed": 1762225,
+   "cycles": 111,
+   "service": {
+    "listed": "11",
+    "nearest": "11",
+    "selected": "11",
+    "transfer": "11",
+    "cap_listed": "11",
+    "cap_nearest": "11",
+    "rotating": "11",
+    "rotating_list": "11",
+    "rotating_short": "11",
+    "individual": "11",
+    "synchronized": "11"
+   }
+  },
+  {
+   "circuit": "small_4q",
+   "mode": "shared",
+   "seed": 1762226,
+   "cycles": 80,
+   "service": {
+    "listed": "31",
+    "nearest": "31",
+    "selected": "31",
+    "transfer": "31",
+    "cap_listed": "31",
+    "cap_nearest": "31",
+    "rotating": "31",
+    "rotating_list": "31",
+    "rotating_short": "31",
+    "individual": "31",
+    "synchronized": "31"
+   }
+  },
+  {
+   "circuit": "small_4q",
+   "mode": "shared",
+   "seed": 1762227,
+   "cycles": 83,
+   "service": {
+    "listed": "4",
+    "nearest": "4",
+    "selected": "4",
+    "transfer": "4",
+    "cap_listed": "4",
+    "cap_nearest": "4",
+    "rotating": "4",
+    "rotating_list": "4",
+    "rotating_short": "4",
+    "individual": "4",
+    "synchronized": "4"
+   }
+  },
+  {
+   "circuit": "small_4q",
+   "mode": "shared",
+   "seed": 1762228,
+   "cycles": 86,
+   "service": {
+    "listed": "17",
+    "nearest": "17",
+    "selected": "17",
+    "transfer": "17",
+    "cap_listed": "17",
+    "cap_nearest": "17",
+    "rotating": "17",
+    "rotating_list": "17",
+    "rotating_short": "17",
+    "individual": "17",
+    "synchronized": "17"
+   }
+  },
+  {
+   "circuit": "small_4q",
+   "mode": "shared",
+   "seed": 1762229,
+   "cycles": 105,
+   "service": {
+    "listed": "2",
+    "nearest": "2",
+    "selected": "2",
+    "transfer": "2",
+    "cap_listed": "2",
+    "cap_nearest": "2",
+    "rotating": "2",
+    "rotating_list": "2",
+    "rotating_short": "2",
+    "individual": "2",
+    "synchronized": "2"
+   }
+  },
+  {
+   "circuit": "small_4q",
+   "mode": "shared",
+   "seed": 1762230,
+   "cycles": 81,
+   "service": {
+    "listed": "1",
+    "nearest": "1",
+    "selected": "1",
+    "transfer": "1",
+    "cap_listed": "1",
+    "cap_nearest": "1",
+    "rotating": "1",
+    "rotating_list": "1",
+    "rotating_short": "1",
+    "individual": "1",
+    "synchronized": "1"
+   }
+  },
+  {
+   "circuit": "small_4q",
+   "mode": "shared",
+   "seed": 1762231,
+   "cycles": 102,
+   "service": {
+    "listed": "13",
+    "nearest": "13",
+    "selected": "13",
+    "transfer": "13",
+    "cap_listed": "13",
+    "cap_nearest": "13",
+    "rotating": "13",
+    "rotating_list": "13",
+    "rotating_short": "13",
+    "individual": "13",
+    "synchronized": "13"
+   }
+  },
+  {
+   "circuit": "small_4q",
+   "mode": "shared",
+   "seed": 1762232,
+   "cycles": 78,
+   "service": {
+    "listed": "2",
+    "nearest": "2",
+    "selected": "2",
+    "transfer": "2",
+    "cap_listed": "2",
+    "cap_nearest": "2",
+    "rotating": "2",
+    "rotating_list": "2",
+    "rotating_short": "2",
+    "individual": "2",
+    "synchronized": "2"
+   }
+  },
+  {
+   "circuit": "small_4q",
+   "mode": "shared",
+   "seed": 1762233,
+   "cycles": 88,
+   "service": {
+    "listed": "12",
+    "nearest": "12",
+    "selected": "12",
+    "transfer": "12",
+    "cap_listed": "12",
+    "cap_nearest": "12",
+    "rotating": "12",
+    "rotating_list": "12",
+    "rotating_short": "12",
+    "individual": "12",
+    "synchronized": "12"
+   }
+  },
+  {
+   "circuit": "tiny",
+   "mode": "bus",
+   "seed": 1762323,
+   "cycles": 10,
+   "service": {
+    "listed": "2",
+    "nearest": "2",
+    "selected": "2",
+    "transfer": "2",
+    "cap_listed": "2",
+    "cap_nearest": "2",
+    "rotating": "2",
+    "rotating_list": "2",
+    "rotating_short": "2",
+    "individual": "2",
+    "synchronized": "2"
+   }
+  },
+  {
+   "circuit": "tiny",
+   "mode": "bus",
+   "seed": 1762324,
+   "cycles": 15,
+   "service": {
+    "listed": "1",
+    "nearest": "1",
+    "selected": "1",
+    "transfer": "1",
+    "cap_listed": "1",
+    "cap_nearest": "1",
+    "rotating": "1",
+    "rotating_list": "1",
+    "rotating_short": "1",
+    "individual": "1",
+    "synchronized": "1"
+   }
+  },
+  {
+   "circuit": "tiny",
+   "mode": "bus",
+   "seed": 1762325,
+   "cycles": 15,
+   "service": {
+    "listed": "1",
+    "nearest": "1",
+    "selected": "1",
+    "transfer": "1",
+    "cap_listed": "1",
+    "cap_nearest": "1",
+    "rotating": "1",
+    "rotating_list": "1",
+    "rotating_short": "1",
+    "individual": "1",
+    "synchronized": "1"
+   }
+  },
+  {
+   "circuit": "tiny",
+   "mode": "bus",
+   "seed": 1762326,
+   "cycles": 15,
+   "service": {
+    "listed": "1",
+    "nearest": "1",
+    "selected": "1",
+    "transfer": "1",
+    "cap_listed": "1",
+    "cap_nearest": "1",
+    "rotating": "1",
+    "rotating_list": "1",
+    "rotating_short": "1",
+    "individual": "1",
+    "synchronized": "1"
+   }
+  },
+  {
+   "circuit": "tiny",
+   "mode": "bus",
+   "seed": 1762327,
+   "cycles": 15,
+   "service": {
+    "listed": "1",
+    "nearest": "1",
+    "selected": "1",
+    "transfer": "1",
+    "cap_listed": "1",
+    "cap_nearest": "1",
+    "rotating": "1",
+    "rotating_list": "1",
+    "rotating_short": "1",
+    "individual": "1",
+    "synchronized": "1"
+   }
+  },
+  {
+   "circuit": "tiny",
+   "mode": "bus",
+   "seed": 1762328,
+   "cycles": 14,
+   "service": {
+    "listed": "1",
+    "nearest": "1",
+    "selected": "1",
+    "transfer": "1",
+    "cap_listed": "1",
+    "cap_nearest": "1",
+    "rotating": "1",
+    "rotating_list": "1",
+    "rotating_short": "1",
+    "individual": "1",
+    "synchronized": "1"
+   }
+  },
+  {
+   "circuit": "tiny",
+   "mode": "bus",
+   "seed": 1762329,
+   "cycles": 15,
+   "service": {
+    "listed": "1",
+    "nearest": "1",
+    "selected": "1",
+    "transfer": "1",
+    "cap_listed": "1",
+    "cap_nearest": "1",
+    "rotating": "1",
+    "rotating_list": "1",
+    "rotating_short": "1",
+    "individual": "1",
+    "synchronized": "1"
+   }
+  },
+  {
+   "circuit": "tiny",
+   "mode": "bus",
+   "seed": 1762330,
+   "cycles": 15,
+   "service": {
+    "listed": "1",
+    "nearest": "1",
+    "selected": "1",
+    "transfer": "1",
+    "cap_listed": "1",
+    "cap_nearest": "1",
+    "rotating": "1",
+    "rotating_list": "1",
+    "rotating_short": "1",
+    "individual": "1",
+    "synchronized": "1"
+   }
+  },
+  {
+   "circuit": "tiny",
+   "mode": "bus",
+   "seed": 1762331,
+   "cycles": 15,
+   "service": {
+    "listed": "3",
+    "nearest": "3",
+    "selected": "3",
+    "transfer": "3",
+    "cap_listed": "3",
+    "cap_nearest": "3",
+    "rotating": "3",
+    "rotating_list": "3",
+    "rotating_short": "3",
+    "individual": "3",
+    "synchronized": "3"
+   }
+  },
+  {
+   "circuit": "tiny",
+   "mode": "bus",
+   "seed": 1762332,
+   "cycles": 11,
+   "service": {
+    "listed": "2",
+    "nearest": "2",
+    "selected": "2",
+    "transfer": "2",
+    "cap_listed": "2",
+    "cap_nearest": "2",
+    "rotating": "2",
+    "rotating_list": "2",
+    "rotating_short": "2",
+    "individual": "2",
+    "synchronized": "2"
+   }
+  },
+  {
+   "circuit": "tiny",
+   "mode": "bus",
+   "seed": 1762333,
+   "cycles": 13,
+   "service": {
+    "listed": "1",
+    "nearest": "1",
+    "selected": "1",
+    "transfer": "1",
+    "cap_listed": "1",
+    "cap_nearest": "1",
+    "rotating": "1",
+    "rotating_list": "1",
+    "rotating_short": "1",
+    "individual": "1",
+    "synchronized": "1"
+   }
+  },
+  {
+   "circuit": "tiny",
+   "mode": "bus",
+   "seed": 1762334,
+   "cycles": 15,
+   "service": {
+    "listed": "1",
+    "nearest": "1",
+    "selected": "1",
+    "transfer": "1",
+    "cap_listed": "1",
+    "cap_nearest": "1",
+    "rotating": "1",
+    "rotating_list": "1",
+    "rotating_short": "1",
+    "individual": "1",
+    "synchronized": "1"
+   }
+  },
+  {
+   "circuit": "tiny",
+   "mode": "shared",
+   "seed": 1762424,
+   "cycles": 16,
+   "service": {
+    "listed": "1",
+    "nearest": "1",
+    "selected": "1",
+    "transfer": "1",
+    "cap_listed": "1",
+    "cap_nearest": "1",
+    "rotating": "1",
+    "rotating_list": "1",
+    "rotating_short": "1",
+    "individual": "1",
+    "synchronized": "1"
+   }
+  },
+  {
+   "circuit": "tiny",
+   "mode": "shared",
+   "seed": 1762425,
+   "cycles": 18,
+   "service": {
+    "listed": "1",
+    "nearest": "1",
+    "selected": "1",
+    "transfer": "1",
+    "cap_listed": "1",
+    "cap_nearest": "1",
+    "rotating": "1",
+    "rotating_list": "1",
+    "rotating_short": "1",
+    "individual": "1",
+    "synchronized": "1"
+   }
+  },
+  {
+   "circuit": "tiny",
+   "mode": "shared",
+   "seed": 1762426,
+   "cycles": 15,
+   "service": {
+    "listed": "1",
+    "nearest": "1",
+    "selected": "1",
+    "transfer": "1",
+    "cap_listed": "1",
+    "cap_nearest": "1",
+    "rotating": "1",
+    "rotating_list": "1",
+    "rotating_short": "1",
+    "individual": "1",
+    "synchronized": "1"
+   }
+  },
+  {
+   "circuit": "tiny",
+   "mode": "shared",
+   "seed": 1762427,
+   "cycles": 20,
+   "service": {
+    "listed": "1",
+    "nearest": "1",
+    "selected": "1",
+    "transfer": "1",
+    "cap_listed": "1",
+    "cap_nearest": "1",
+    "rotating": "1",
+    "rotating_list": "1",
+    "rotating_short": "1",
+    "individual": "1",
+    "synchronized": "1"
+   }
+  },
+  {
+   "circuit": "tiny",
+   "mode": "shared",
+   "seed": 1762428,
+   "cycles": 20,
+   "service": {
+    "listed": "1",
+    "nearest": "1",
+    "selected": "1",
+    "transfer": "1",
+    "cap_listed": "1",
+    "cap_nearest": "1",
+    "rotating": "1",
+    "rotating_list": "1",
+    "rotating_short": "1",
+    "individual": "1",
+    "synchronized": "1"
+   }
+  },
+  {
+   "circuit": "tiny",
+   "mode": "shared",
+   "seed": 1762429,
+   "cycles": 17,
+   "service": {
+    "listed": "1",
+    "nearest": "1",
+    "selected": "1",
+    "transfer": "1",
+    "cap_listed": "1",
+    "cap_nearest": "1",
+    "rotating": "1",
+    "rotating_list": "1",
+    "rotating_short": "1",
+    "individual": "1",
+    "synchronized": "1"
+   }
+  },
+  {
+   "circuit": "tiny",
+   "mode": "shared",
+   "seed": 1762430,
+   "cycles": 16,
+   "service": {
+    "listed": "1",
+    "nearest": "1",
+    "selected": "1",
+    "transfer": "1",
+    "cap_listed": "1",
+    "cap_nearest": "1",
+    "rotating": "1",
+    "rotating_list": "1",
+    "rotating_short": "1",
+    "individual": "1",
+    "synchronized": "1"
+   }
+  },
+  {
+   "circuit": "tiny",
+   "mode": "shared",
+   "seed": 1762431,
+   "cycles": 16,
+   "service": {
+    "listed": "1",
+    "nearest": "1",
+    "selected": "1",
+    "transfer": "1",
+    "cap_listed": "1",
+    "cap_nearest": "1",
+    "rotating": "1",
+    "rotating_list": "1",
+    "rotating_short": "1",
+    "individual": "1",
+    "synchronized": "1"
+   }
+  },
+  {
+   "circuit": "tiny",
+   "mode": "shared",
+   "seed": 1762432,
+   "cycles": 19,
+   "service": {
+    "listed": "1",
+    "nearest": "1",
+    "selected": "1",
+    "transfer": "1",
+    "cap_listed": "1",
+    "cap_nearest": "1",
+    "rotating": "1",
+    "rotating_list": "1",
+    "rotating_short": "1",
+    "individual": "1",
+    "synchronized": "1"
+   }
+  },
+  {
+   "circuit": "tiny",
+   "mode": "shared",
+   "seed": 1762433,
+   "cycles": 20,
+   "service": {
+    "listed": "1",
+    "nearest": "1",
+    "selected": "1",
+    "transfer": "1",
+    "cap_listed": "1",
+    "cap_nearest": "1",
+    "rotating": "1",
+    "rotating_list": "1",
+    "rotating_short": "1",
+    "individual": "1",
+    "synchronized": "1"
+   }
+  },
+  {
+   "circuit": "tiny",
+   "mode": "shared",
+   "seed": 1762434,
+   "cycles": 20,
+   "service": {
+    "listed": "1",
+    "nearest": "1",
+    "selected": "1",
+    "transfer": "1",
+    "cap_listed": "1",
+    "cap_nearest": "1",
+    "rotating": "1",
+    "rotating_list": "1",
+    "rotating_short": "1",
+    "individual": "1",
+    "synchronized": "1"
+   }
+  },
+  {
+   "circuit": "tiny",
+   "mode": "shared",
+   "seed": 1762435,
+   "cycles": 16,
+   "service": {
+    "listed": "1",
+    "nearest": "1",
+    "selected": "1",
+    "transfer": "1",
+    "cap_listed": "1",
+    "cap_nearest": "1",
+    "rotating": "1",
+    "rotating_list": "1",
+    "rotating_short": "1",
+    "individual": "1",
+    "synchronized": "1"
+   }
+  },
+  {
+   "circuit": "toffoli_n3",
+   "mode": "bus",
+   "seed": 1762525,
+   "cycles": 31,
+   "service": {
+    "listed": "14",
+    "nearest": "14",
+    "selected": "14",
+    "transfer": "14",
+    "cap_listed": "14",
+    "cap_nearest": "14",
+    "rotating": "14",
+    "rotating_list": "14",
+    "rotating_short": "14",
+    "individual": "14",
+    "synchronized": "17"
+   }
+  },
+  {
+   "circuit": "toffoli_n3",
+   "mode": "bus",
+   "seed": 1762526,
+   "cycles": 31,
+   "service": {
+    "listed": "14",
+    "nearest": "14",
+    "selected": "14",
+    "transfer": "14",
+    "cap_listed": "14",
+    "cap_nearest": "14",
+    "rotating": "14",
+    "rotating_list": "14",
+    "rotating_short": "14",
+    "individual": "14",
+    "synchronized": "17"
+   }
+  },
+  {
+   "circuit": "toffoli_n3",
+   "mode": "bus",
+   "seed": 1762527,
+   "cycles": 31,
+   "service": {
+    "listed": "17",
+    "nearest": "17",
+    "selected": "17",
+    "transfer": "17",
+    "cap_listed": "17",
+    "cap_nearest": "17",
+    "rotating": "17",
+    "rotating_list": "17",
+    "rotating_short": "17",
+    "individual": "17",
+    "synchronized": "19"
+   }
+  },
+  {
+   "circuit": "toffoli_n3",
+   "mode": "bus",
+   "seed": 1762528,
+   "cycles": 31,
+   "service": {
+    "listed": "22",
+    "nearest": "22",
+    "selected": "22",
+    "transfer": "22",
+    "cap_listed": "22",
+    "cap_nearest": "22",
+    "rotating": "22",
+    "rotating_list": "22",
+    "rotating_short": "22",
+    "individual": "22",
+    "synchronized": "22"
+   }
+  },
+  {
+   "circuit": "toffoli_n3",
+   "mode": "bus",
+   "seed": 1762529,
+   "cycles": 31,
+   "service": {
+    "listed": "18",
+    "nearest": "18",
+    "selected": "18",
+    "transfer": "18",
+    "cap_listed": "18",
+    "cap_nearest": "18",
+    "rotating": "18",
+    "rotating_list": "18",
+    "rotating_short": "18",
+    "individual": "18",
+    "synchronized": "20"
+   }
+  },
+  {
+   "circuit": "toffoli_n3",
+   "mode": "bus",
+   "seed": 1762530,
+   "cycles": 31,
+   "service": {
+    "listed": "16",
+    "nearest": "16",
+    "selected": "16",
+    "transfer": "16",
+    "cap_listed": "16",
+    "cap_nearest": "16",
+    "rotating": "16",
+    "rotating_list": "16",
+    "rotating_short": "16",
+    "individual": "16",
+    "synchronized": "19"
+   }
+  },
+  {
+   "circuit": "toffoli_n3",
+   "mode": "bus",
+   "seed": 1762531,
+   "cycles": 31,
+   "service": {
+    "listed": "17",
+    "nearest": "17",
+    "selected": "17",
+    "transfer": "17",
+    "cap_listed": "17",
+    "cap_nearest": "17",
+    "rotating": "17",
+    "rotating_list": "17",
+    "rotating_short": "17",
+    "individual": "17",
+    "synchronized": "19"
+   }
+  },
+  {
+   "circuit": "toffoli_n3",
+   "mode": "bus",
+   "seed": 1762532,
+   "cycles": 34,
+   "service": {
+    "listed": "19",
+    "nearest": "19",
+    "selected": "19",
+    "transfer": "19",
+    "cap_listed": "19",
+    "cap_nearest": "19",
+    "rotating": "19",
+    "rotating_list": "19",
+    "rotating_short": "19",
+    "individual": "19",
+    "synchronized": "25"
+   }
+  },
+  {
+   "circuit": "toffoli_n3",
+   "mode": "bus",
+   "seed": 1762533,
+   "cycles": 25,
+   "service": {
+    "listed": "13",
+    "nearest": "13",
+    "selected": "13",
+    "transfer": "13",
+    "cap_listed": "13",
+    "cap_nearest": "13",
+    "rotating": "13",
+    "rotating_list": "13",
+    "rotating_short": "13",
+    "individual": "13",
+    "synchronized": "13"
+   }
+  },
+  {
+   "circuit": "toffoli_n3",
+   "mode": "bus",
+   "seed": 1762534,
+   "cycles": 28,
+   "service": {
+    "listed": "13",
+    "nearest": "13",
+    "selected": "13",
+    "transfer": "13",
+    "cap_listed": "13",
+    "cap_nearest": "13",
+    "rotating": "13",
+    "rotating_list": "13",
+    "rotating_short": "13",
+    "individual": "13",
+    "synchronized": "13"
+   }
+  },
+  {
+   "circuit": "toffoli_n3",
+   "mode": "bus",
+   "seed": 1762535,
+   "cycles": 34,
+   "service": {
+    "listed": "26",
+    "nearest": "26",
+    "selected": "26",
+    "transfer": "26",
+    "cap_listed": "26",
+    "cap_nearest": "26",
+    "rotating": "26",
+    "rotating_list": "26",
+    "rotating_short": "26",
+    "individual": "26",
+    "synchronized": "31"
+   }
+  },
+  {
+   "circuit": "toffoli_n3",
+   "mode": "bus",
+   "seed": 1762536,
+   "cycles": 28,
+   "service": {
+    "listed": "16",
+    "nearest": "16",
+    "selected": "16",
+    "transfer": "16",
+    "cap_listed": "16",
+    "cap_nearest": "16",
+    "rotating": "16",
+    "rotating_list": "16",
+    "rotating_short": "16",
+    "individual": "16",
+    "synchronized": "16"
+   }
+  },
+  {
+   "circuit": "toffoli_n3",
+   "mode": "shared",
+   "seed": 1762626,
+   "cycles": 39,
+   "service": {
+    "listed": "0",
+    "nearest": "0",
+    "selected": "0",
+    "transfer": "0",
+    "cap_listed": "0",
+    "cap_nearest": "0",
+    "rotating": "0",
+    "rotating_list": "0",
+    "rotating_short": "0",
+    "individual": "0",
+    "synchronized": "0"
+   }
+  },
+  {
+   "circuit": "toffoli_n3",
+   "mode": "shared",
+   "seed": 1762627,
+   "cycles": 40,
+   "service": {
+    "listed": "8",
+    "nearest": "8",
+    "selected": "8",
+    "transfer": "8",
+    "cap_listed": "8",
+    "cap_nearest": "8",
+    "rotating": "8",
+    "rotating_list": "8",
+    "rotating_short": "8",
+    "individual": "8",
+    "synchronized": "8"
+   }
+  },
+  {
+   "circuit": "toffoli_n3",
+   "mode": "shared",
+   "seed": 1762628,
+   "cycles": 35,
+   "service": {
+    "listed": "1",
+    "nearest": "1",
+    "selected": "1",
+    "transfer": "1",
+    "cap_listed": "1",
+    "cap_nearest": "1",
+    "rotating": "1",
+    "rotating_list": "1",
+    "rotating_short": "1",
+    "individual": "1",
+    "synchronized": "1"
+   }
+  },
+  {
+   "circuit": "toffoli_n3",
+   "mode": "shared",
+   "seed": 1762629,
+   "cycles": 37,
+   "service": {
+    "listed": "0",
+    "nearest": "0",
+    "selected": "0",
+    "transfer": "0",
+    "cap_listed": "0",
+    "cap_nearest": "0",
+    "rotating": "0",
+    "rotating_list": "0",
+    "rotating_short": "0",
+    "individual": "0",
+    "synchronized": "0"
+   }
+  },
+  {
+   "circuit": "toffoli_n3",
+   "mode": "shared",
+   "seed": 1762630,
+   "cycles": 36,
+   "service": {
+    "listed": "3",
+    "nearest": "3",
+    "selected": "3",
+    "transfer": "3",
+    "cap_listed": "3",
+    "cap_nearest": "3",
+    "rotating": "3",
+    "rotating_list": "3",
+    "rotating_short": "3",
+    "individual": "3",
+    "synchronized": "3"
+   }
+  },
+  {
+   "circuit": "toffoli_n3",
+   "mode": "shared",
+   "seed": 1762631,
+   "cycles": 36,
+   "service": {
+    "listed": "1",
+    "nearest": "1",
+    "selected": "1",
+    "transfer": "1",
+    "cap_listed": "1",
+    "cap_nearest": "1",
+    "rotating": "1",
+    "rotating_list": "1",
+    "rotating_short": "1",
+    "individual": "1",
+    "synchronized": "1"
+   }
+  },
+  {
+   "circuit": "toffoli_n3",
+   "mode": "shared",
+   "seed": 1762632,
+   "cycles": 28,
+   "service": {
+    "listed": "0",
+    "nearest": "0",
+    "selected": "0",
+    "transfer": "0",
+    "cap_listed": "0",
+    "cap_nearest": "0",
+    "rotating": "0",
+    "rotating_list": "0",
+    "rotating_short": "0",
+    "individual": "0",
+    "synchronized": "0"
+   }
+  },
+  {
+   "circuit": "toffoli_n3",
+   "mode": "shared",
+   "seed": 1762633,
+   "cycles": 30,
+   "service": {
+    "listed": "0",
+    "nearest": "0",
+    "selected": "0",
+    "transfer": "0",
+    "cap_listed": "0",
+    "cap_nearest": "0",
+    "rotating": "0",
+    "rotating_list": "0",
+    "rotating_short": "0",
+    "individual": "0",
+    "synchronized": "0"
+   }
+  },
+  {
+   "circuit": "toffoli_n3",
+   "mode": "shared",
+   "seed": 1762634,
+   "cycles": 32,
+   "service": {
+    "listed": "1",
+    "nearest": "1",
+    "selected": "1",
+    "transfer": "1",
+    "cap_listed": "1",
+    "cap_nearest": "1",
+    "rotating": "1",
+    "rotating_list": "1",
+    "rotating_short": "1",
+    "individual": "1",
+    "synchronized": "1"
+   }
+  },
+  {
+   "circuit": "toffoli_n3",
+   "mode": "shared",
+   "seed": 1762635,
+   "cycles": 39,
+   "service": {
+    "listed": "1",
+    "nearest": "1",
+    "selected": "1",
+    "transfer": "1",
+    "cap_listed": "1",
+    "cap_nearest": "1",
+    "rotating": "1",
+    "rotating_list": "1",
+    "rotating_short": "1",
+    "individual": "1",
+    "synchronized": "1"
+   }
+  },
+  {
+   "circuit": "toffoli_n3",
+   "mode": "shared",
+   "seed": 1762636,
+   "cycles": 34,
+   "service": {
+    "listed": "0",
+    "nearest": "0",
+    "selected": "0",
+    "transfer": "0",
+    "cap_listed": "0",
+    "cap_nearest": "0",
+    "rotating": "0",
+    "rotating_list": "0",
+    "rotating_short": "0",
+    "individual": "0",
+    "synchronized": "0"
+   }
+  },
+  {
+   "circuit": "toffoli_n3",
+   "mode": "shared",
+   "seed": 1762637,
+   "cycles": 36,
+   "service": {
+    "listed": "0",
+    "nearest": "0",
+    "selected": "0",
+    "transfer": "0",
+    "cap_listed": "0",
+    "cap_nearest": "0",
+    "rotating": "0",
+    "rotating_list": "0",
+    "rotating_short": "0",
+    "individual": "0",
+    "synchronized": "0"
+   }
+  }
+ ]
+}

@@ -1,0 +1,2961 @@
+{
+ "bravyi": {
+  "title": "Universal quantum computation with ideal Clifford gates and noisy ancillas",
+  "authors": [
+   "Bravyi, Sergey",
+   "Kitaev, Alexei"
+  ],
+  "year": 2005,
+  "dates": {
+   "published": [
+    2005,
+    2,
+    22
+   ],
+   "published-online": [
+    2005,
+    2,
+    22
+   ],
+   "issued": [
+    2005,
+    2,
+    22
+   ]
+  },
+  "venue": "Physical Review A",
+  "volume": "71",
+  "pages": "022316",
+  "kind": "journal-article",
+  "identifier": "10.1103/PhysRevA.71.022316",
+  "url": "https://doi.org/10.1103/PhysRevA.71.022316",
+  "abstract": ""
+ },
+ "horsman": {
+  "title": "Surface code quantum computing by lattice surgery",
+  "authors": [
+   "Horsman, Dominic",
+   "Fowler, Austin G",
+   "Devitt, Simon",
+   "Meter, Rodney Van"
+  ],
+  "year": 2012,
+  "dates": {
+   "published": [
+    2012,
+    12,
+    1
+   ],
+   "published-online": [
+    2012,
+    12,
+    7
+   ],
+   "published-print": [
+    2012,
+    12,
+    1
+   ],
+   "issued": [
+    2012,
+    12,
+    1
+   ]
+  },
+  "venue": "New Journal of Physics",
+  "volume": "14",
+  "pages": "123011",
+  "kind": "journal-article",
+  "identifier": "10.1088/1367-2630/14/12/123011",
+  "url": "https://doi.org/10.1088/1367-2630/14/12/123011",
+  "abstract": "Abstract In recent years, surface codes have become a leading method for quantum error correction in theoretical large-scale computational and communications architecture designs. Their comparatively high fault-tolerant thresholds and their natural two-dimensional nearest-neighbour (2DNN) structure make them an obvious choice for large scale designs in experimentally realistic systems. While fundamentally based on the toric code of Kitaev, there are many variants, two of which are the planar- and defect-based codes. Planar codes require fewer qubits to implement (for the same strength of error correction), but are restricted to encoding a single qubit of information. Interactions between encoded qubits are achieved via transversal operations, thus destroying the inherent 2DNN nature of the code. In this paper we introduce a new technique enabling the coupling of two planar codes without transversal operations, maintaining the 2DNN of the encoded computer. Our lattice surgery technique comprises splitting and merging planar code surfaces, and enables us to perform universal quantum computation (including magic state injection) while removing the need for braided logic in a strictly 2DNN design, and hence reduces the overall qubit resources for logic operations. Those resources are further reduced by the use of a rotated lattice for the planar encoding. We show how lattice surgery allows us to distribute encoded GHZ states in a more direct (and overhead friendly) manner, and how a demonstration of an encoded CNOT between two distance-3 logical states is possible with 53 physical qubits, half of that required in any other known construction in 2D."
+ },
+ "distdemo": {
+  "title": "Experimental demonstration of logical magic state distillation",
+  "authors": [
+   "Sales Rodriguez, Pedro",
+   "Robinson, John M.",
+   "Jepsen, Paul Niklas",
+   "He, Zhiyang",
+   "Duckering, Casey",
+   "Zhao, Chen",
+   "Wu, Kai-Hsin",
+   "Campo, Joseph",
+   "Bagnall, Kevin",
+   "Kwon, Minho",
+   "Karolyshyn, Thomas",
+   "Weinberg, Phillip",
+   "Cain, Madelyn",
+   "Evered, Simon J.",
+   "Geim, Alexandra A.",
+   "Kalinowski, Marcin",
+   "Li, Sophie H.",
+   "Manovitz, Tom",
+   "Amato-Grill, Jesse",
+   "Basham, James I.",
+   "Bernstein, Liane",
+   "Braverman, Boris",
+   "Bylinskii, Alexei",
+   "Choukri, Adam",
+   "DeAngelo, Robert J.",
+   "Fang, Fang",
+   "Fieweger, Connor",
+   "Frederick, Paige",
+   "Haines, David",
+   "Hamdan, Majd",
+   "Hammett, Julian",
+   "Hsu, Ning",
+   "Hu, Ming-Guang",
+   "Huber, Florian",
+   "Jia, Ningyuan",
+   "Kedar, Dhruv",
+   "Kornjača, Milan",
+   "Liu, Fangli",
+   "Long, John",
+   "Lopatin, Jonathan",
+   "Lopes, Pedro L. S.",
+   "Luo, Xiu-Zhe",
+   "Macrì, Tommaso",
+   "Marković, Ognjen",
+   "Martínez-Martínez, Luis A.",
+   "Meng, Xianmei",
+   "Ostermann, Stefan",
+   "Ostroumov, Evgeny",
+   "Paquette, David",
+   "Qiang, Zexuan",
+   "Shofman, Vadim",
+   "Singh, Anshuman",
+   "Singh, Manuj",
+   "Sinha, Nandan",
+   "Thoreen, Henry",
+   "Wan, Noel",
+   "Wang, Yiping",
+   "Waxman-Lenz, Daniel",
+   "Wong, Tak",
+   "Wurtz, Jonathan",
+   "Zhdanov, Andrii",
+   "Zheng, Laurent",
+   "Greiner, Markus",
+   "Keesling, Alexander",
+   "Gemelke, Nathan",
+   "Vuletić, Vladan",
+   "Kitagawa, Takuya",
+   "Wang, Sheng-Tao",
+   "Bluvstein, Dolev",
+   "Lukin, Mikhail D.",
+   "Lukin, Alexander",
+   "Zhou, Hengyun",
+   "Cantú, Sergio H."
+  ],
+  "year": 2025,
+  "dates": {
+   "published": [
+    2025,
+    7,
+    14
+   ],
+   "published-online": [
+    2025,
+    7,
+    14
+   ],
+   "published-print": [
+    2025,
+    9,
+    18
+   ],
+   "issued": [
+    2025,
+    7,
+    14
+   ]
+  },
+  "venue": "Nature",
+  "volume": "645",
+  "pages": "620-625",
+  "kind": "journal-article",
+  "identifier": "10.1038/s41586-025-09367-3",
+  "url": "https://doi.org/10.1038/s41586-025-09367-3",
+  "abstract": ""
+ },
+ "cultdemo": {
+  "title": "Magic state cultivation on a superconducting quantum processor",
+  "authors": [
+   "Rosenfeld, E.",
+   "Gidney, C.",
+   "Roberts, G.",
+   "Morvan, A.",
+   "Lacroix, N.",
+   "Kafri, D.",
+   "Marshall, J.",
+   "Li, M.",
+   "Sivak, V.",
+   "Abanin, D.",
+   "Abbas, A.",
+   "Acharya, R.",
+   "Aghababaie Beni, L.",
+   "Aigeldinger, G.",
+   "Alcaraz, R.",
+   "Alcaraz, S.",
+   "Andersen, T. I.",
+   "Ansmann, M.",
+   "Arute, F.",
+   "Arya, K.",
+   "Askew, W.",
+   "Astrakhantsev, N.",
+   "Atalaya, J.",
+   "Babbush, R.",
+   "Ballard, B.",
+   "Bardin, J. C.",
+   "Bates, H.",
+   "Bengtsson, A.",
+   "Bigdeli Karimi, M.",
+   "Bilmes, A.",
+   "Bilodeau, S.",
+   "Borjans, F.",
+   "Bovaird, J.",
+   "Bowers, D.",
+   "Brill, L.",
+   "Brooks, P.",
+   "Broughton, M.",
+   "Browne, D. A.",
+   "Buchea, B.",
+   "Buckley, B. B.",
+   "Burger, T.",
+   "Burkett, B.",
+   "Bushnell, N.",
+   "Busnaina, J.",
+   "Cabrera, A.",
+   "Campero, J.",
+   "Chang, H.-S.",
+   "Chen, S.",
+   "Chen, Z.",
+   "Chiaro, B.",
+   "Chih, L.-Y.",
+   "Cleland, A. Y.",
+   "Cochrane, B.",
+   "Cockrell, M.",
+   "Cogan, J.",
+   "Conner, P.",
+   "Cook, H.",
+   "Cortiñas, R. G.",
+   "Courtney, W.",
+   "Crook, A. L.",
+   "Curtin, B.",
+   "Damyanov, M.",
+   "Das, S.",
+   "Debroy, D. M.",
+   "Demura, S.",
+   "Donohoe, P.",
+   "Drozdov, I.",
+   "Dunsworth, A.",
+   "Ehimhen, V.",
+   "Eickbusch, A.",
+   "Elbag, A. Moshe",
+   "Ella, L.",
+   "Elzouka, M.",
+   "Enriquez, D.",
+   "Erickson, C.",
+   "Faoro, L.",
+   "Ferreira, V. S.",
+   "Flores, M.",
+   "Flores Burgos, L.",
+   "Fontes, S.",
+   "Forati, E.",
+   "Ford, J.",
+   "Foxen, B.",
+   "Fukami, M.",
+   "Fung, A. Wing Lun",
+   "Fuste, L.",
+   "Ganjam, S.",
+   "Garcia, G.",
+   "Garrick, C.",
+   "Gasca, R.",
+   "Gehring, H.",
+   "Geiger, R.",
+   "Genois, É.",
+   "Giang, W.",
+   "Gilboa, D.",
+   "Goeders, J. E.",
+   "Gonzales, E. C.",
+   "Gosula, R.",
+   "de Graaf, S. J.",
+   "Grajales Dau, A.",
+   "Graumann, D.",
+   "Grebel, J.",
+   "Greene, A.",
+   "Gross, J. A.",
+   "Guerrero, J.",
+   "Le Guevel, L.",
+   "Ha, T.",
+   "Habegger, S.",
+   "Hadick, T.",
+   "Hadjikhani, A.",
+   "Hamilton, M. C.",
+   "Hansen, M.",
+   "Harrigan, M. P.",
+   "Harrington, S. D.",
+   "Hartshorn, J.",
+   "Heslin, S.",
+   "Heu, P.",
+   "Higgott, O.",
+   "Hiltermann, R.",
+   "Hilton, J.",
+   "Huang, H.-Y.",
+   "Hucka, M.",
+   "Hudspeth, C.",
+   "Huff, A.",
+   "Huggins, W. J.",
+   "Ioffe, L. B.",
+   "Jeffrey, E.",
+   "Jevons, S.",
+   "Jiang, Z.",
+   "Jin, X.",
+   "Joshi, C.",
+   "Juhas, P.",
+   "Kabel, A.",
+   "Kang, H.",
+   "Kang, K.",
+   "Karamlou, A. H.",
+   "Kaufman, R.",
+   "Kechedzhi, K.",
+   "Khattar, T.",
+   "Khezri, M.",
+   "Kim, S.",
+   "Klimov, P. V.",
+   "Knaut, C. M.",
+   "Kobrin, B.",
+   "Korotkov, A. N.",
+   "Kostritsa, F.",
+   "Kreikebaum, J. M.",
+   "Kudo, R.",
+   "Kueffler, B.",
+   "Kumar, A.",
+   "Kurilovich, V. D.",
+   "Kutsko, V.",
+   "Lange-Dei, T.",
+   "Langley, B. W.",
+   "Laptev, P.",
+   "Lau, K.-M.",
+   "Leavell, E.",
+   "Ledford, J.",
+   "Lee, J.",
+   "Lee, K.",
+   "Lester, B. J.",
+   "Leung, W.",
+   "Li, L.",
+   "Li, W. Yan",
+   "Lill, A. T.",
+   "Livingston, W. P.",
+   "Lloyd, M. T.",
+   "Locharla, A.",
+   "De Lorenzo, L.",
+   "Lucero, E.",
+   "Lundahl, D.",
+   "Lunt, A.",
+   "Madhuk, S.",
+   "Maiti, A.",
+   "Maloney, A.",
+   "Mandrà, S.",
+   "Martin, L. S.",
+   "Martin, O.",
+   "Mascot, E.",
+   "Masih Das, P.",
+   "Maslov, D.",
+   "Mathews, M.",
+   "Maxfield, C.",
+   "McClean, J. R.",
+   "McEwen, M.",
+   "Meeks, S.",
+   "Megrant, A.",
+   "Miao, K. C.",
+   "Minev, Z. K.",
+   "Molavi, R.",
+   "Molina, S.",
+   "Montazeri, S.",
+   "Neill, C.",
+   "Newman, M.",
+   "Nguyen, A.",
+   "Nguyen, M.",
+   "Ni, C.-H.",
+   "Niu, M. Yuezhen",
+   "Noll, N.",
+   "Oas, L.",
+   "Oliver, W. D.",
+   "Orosco, R.",
+   "Ottosson, K.",
+   "Pagano, A.",
+   "Di Paolo, A.",
+   "Peek, S.",
+   "Peterson, D.",
+   "Pizzuto, A.",
+   "Portoles, E.",
+   "Potter, R.",
+   "Pritchard, O.",
+   "Pryadko, L.",
+   "Qian, M.",
+   "Quintana, C.",
+   "Ramachandran, G.",
+   "Ranadive, A.",
+   "Reagor, M. J.",
+   "Resnick, R.",
+   "Rhodes, D. M.",
+   "Riley, D.",
+   "Rodriguez, R.",
+   "Ropes, E.",
+   "De Rose, L. B.",
+   "Rosenberg, E.",
+   "Rosenstock, D.",
+   "Rossi, E.",
+   "Roushan, P.",
+   "Rower, D. A.",
+   "Salazar, R.",
+   "Sankaragomathi, K.",
+   "Sarihan, M. Can",
+   "Schaefer, M.",
+   "Schroeder, S.",
+   "Schurkus, H. F.",
+   "Shahingohar, A.",
+   "Shearn, M. J.",
+   "Shorter, A.",
+   "Shutty, N.",
+   "Shvarts, V.",
+   "Small, S.",
+   "Smith, W. C.",
+   "Sobel, D. A.",
+   "Spells, B.",
+   "Springer, S.",
+   "Sterling, G.",
+   "Suchard, J.",
+   "Szasz, A.",
+   "Sztein, A.",
+   "Taylor, M.",
+   "Thiruraman, J. Priyanka",
+   "Thor, D.",
+   "Timucin, D.",
+   "Tomita, E.",
+   "Torres, A.",
+   "Torunbalci, M. M.",
+   "Tran, H.",
+   "Vaishnav, A.",
+   "Vargas, J.",
+   "Vdovichev, S.",
+   "Vidal, G.",
+   "Villalonga, B.",
+   "Vollgraff Heidweiller, C.",
+   "Voorhees, M.",
+   "Waltman, S.",
+   "Waltz, J.",
+   "Wang, S. X.",
+   "Wang, D.",
+   "Ware, B.",
+   "Watson, J. D.",
+   "Wei, Y.",
+   "Weidel, T.",
+   "White, T.",
+   "Wong, K.",
+   "Woo, B. W. K.",
+   "Wood, C. J.",
+   "Woodson, M.",
+   "Xing, C.",
+   "Yao, Z. J.",
+   "Yeh, P.",
+   "Ying, B.",
+   "Yoo, J.",
+   "Yosri, N.",
+   "Young, E.",
+   "Young, G.",
+   "Zalcman, A.",
+   "Zhang, R.",
+   "Zhang, Y.",
+   "Zhu, N.",
+   "Zobrist, N.",
+   "Zou, Z.",
+   "Neven, H.",
+   "Boixo, S.",
+   "Jones, C.",
+   "Kelly, J.",
+   "Bourassa, A.",
+   "Satzinger, K. J."
+  ],
+  "year": 2026,
+  "dates": {
+   "published": [
+    2026,
+    11,
+    26
+   ],
+   "published-print": [
+    2026,
+    11,
+    26
+   ],
+   "issued": [
+    2026,
+    11,
+    26
+   ]
+  },
+  "venue": "Science",
+  "volume": "394",
+  "pages": "1007-1012",
+  "kind": "journal-article",
+  "identifier": "10.1126/science.aee7961",
+  "url": "https://doi.org/10.1126/science.aee7961",
+  "abstract": "Fault-tolerant quantum computing requires a universal gate set, but the necessary non-Clifford gates represent a significant resource cost for most quantum error correction architectures. Magic state cultivation offers an efficient alternative to resource-intensive distillation protocols; however, testing the proposal’s assumptions represents a challenging departure from quantum memory experiments. We present an experimental study of magic state cultivation on a superconducting quantum processor. We implement cultivation, including code-switching into a surface code, and develop a fault-tolerant measurement protocol to bound the magic state fidelity. Cultivation reduces the error by a factor of 40, with a state fidelity of at least 0.9999(1) (retaining 8% of attempts). Our results experimentally establish magic state cultivation as a viable solution to one of quantum computing’s most important challenges."
+ },
+ "fullstack": {
+  "title": "Opportunities in full-stack design of low-overhead fault-tolerant quantum computation",
+  "authors": [
+   "Zhou, Hengyun",
+   "Cain, Madelyn",
+   "Lukin, Mikhail D."
+  ],
+  "year": 2025,
+  "dates": {
+   "published": [
+    2025,
+    12,
+    22
+   ],
+   "published-online": [
+    2025,
+    12,
+    22
+   ],
+   "issued": [
+    2025,
+    12,
+    22
+   ]
+  },
+  "venue": "Nature Computational Science",
+  "volume": "5",
+  "pages": "1110-1119",
+  "kind": "journal-article",
+  "identifier": "10.1038/s43588-025-00895-6",
+  "url": "https://doi.org/10.1038/s43588-025-00895-6",
+  "abstract": ""
+ },
+ "sun": {
+  "title": "Space and time cost of continuous rotations in surface codes",
+  "authors": [
+   "Sun, Zhu",
+   "Koczor, Bálint"
+  ],
+  "year": 2026,
+  "dates": {
+   "published": [
+    2026,
+    5,
+    5
+   ],
+   "published-online": [
+    2026,
+    5,
+    5
+   ],
+   "published-print": [
+    2026,
+    6,
+    1
+   ],
+   "issued": [
+    2026,
+    5,
+    5
+   ]
+  },
+  "venue": "Quantum Science and Technology",
+  "volume": "11",
+  "pages": "025046",
+  "kind": "journal-article",
+  "identifier": "10.1088/2058-9565/ae636b",
+  "url": "https://doi.org/10.1088/2058-9565/ae636b",
+  "abstract": "Abstract While Clifford operations are relatively easy to implement in fault-tolerant quantum computers, continuous rotation gates remain a significant bottleneck in typical quantum algorithms. In this work, we ask the question: ‘What is the most efficient approach for implementing continuous rotations in a surface code architecture?’ Several techniques have been developed to reduce the T-count or T-depth of rotations, such as Hamming weight phasing and catalyst towers. However, these methods often require additional a number of ancilla qubits, and thus the ultimate cost function one needs to optimise against should rather be the total runtime or the total space required for performing a rotation. We explicitly construct surface code layouts for catalyst towers in two practical application examples in the context of option pricing: (a) implementing a phase oracle circuit, which is a ubiquitous subroutine in many quantum algorithms, and (b) state preparation using a variational quantum circuit. Our analysis shows that, at small and medium code distances, catalyst towers not only reduce the runtime but can also decrease the total spacetime volume of rotations. However, at large code distances, conventional Clifford+T synthesis may prove more efficient. Additionally, we note that our conclusions are sensitive to specific application scenarios and the choices of various parameters. Nevertheless, catalyst towers may be particularly advantageous for early fault-tolerant quantum applications, where low and medium code distances are assumed and a spacetime tradeoff is needed to reduce the runtime of individual circuit runs, such as in scenarios involving high circuit repetition counts."
+ },
+ "luthra": {
+  "title": "Unlocking early fault-tolerant quantum computing with mitigated magic dilution",
+  "authors": [
+   "Luthra, Surabhi",
+   "Moylett, Alexandra E",
+   "Browne, Dan E",
+   "Campbell, Earl T"
+  ],
+  "year": 2025,
+  "dates": {
+   "published": [
+    2025,
+    10,
+    17
+   ],
+   "published-online": [
+    2025,
+    10,
+    17
+   ],
+   "published-print": [
+    2025,
+    12,
+    1
+   ],
+   "issued": [
+    2025,
+    10,
+    17
+   ]
+  },
+  "venue": "Quantum Science and Technology",
+  "volume": "10",
+  "pages": "045066",
+  "kind": "journal-article",
+  "identifier": "10.1088/2058-9565/ae0aef",
+  "url": "https://doi.org/10.1088/2058-9565/ae0aef",
+  "abstract": "Abstract As quantum computing progresses towards the early fault-tolerant regime, quantum error correction will play a crucial role in protecting qubits and enabling logical Clifford operations. However, the number of logical qubits will initially remain limited, posing challenges for resource-intensive tasks like magic state distillation. It is therefore essential to develop efficient methods for implementing non-Clifford operations, such as small-angle rotations, to maximise the computational capabilities of devices within these constraints. In this work, we introduce mitigated magic dilution (MMD) as an approach to synthesise small-angle rotations by employing quantum error mitigation techniques to sample logical Clifford circuits given noisy encoded magic states. We explore the utility of our approach for the simulation of the 2D Fermi–Hubbard model. We identify evolution time regimes where MMD outperforms state-of-the-art synthesis techniques in the number of noisy encoded magic states required for square lattices up to size 8 × 8 . Moreover, we demonstrate that our method can provide a practical advantage that is quantified by a better-than-quadratic improvement in the resource requirements for small-angle rotations over classical simulators. This work paves the way for early fault-tolerant demonstrations on devices supporting millions of quantum operations, the so-called MegaQuOp regime."
+ },
+ "bus": {
+  "title": "Space‐Efficient Logical Qubit Architecture with a Bus for Magic State Consumption",
+  "authors": [
+   "Kang, Yujin",
+   "Chung, Youshin",
+   "Heo, Jun"
+  ],
+  "year": 2026,
+  "dates": {
+   "published": [
+    2025,
+    12,
+    12
+   ],
+   "published-online": [
+    2025,
+    12,
+    12
+   ],
+   "published-print": [
+    2026,
+    4
+   ],
+   "issued": [
+    2025,
+    12,
+    12
+   ]
+  },
+  "venue": "Advanced Quantum Technologies",
+  "volume": "9",
+  "pages": "e00505",
+  "kind": "journal-article",
+  "identifier": "10.1002/qute.202500505",
+  "url": "https://doi.org/10.1002/qute.202500505",
+  "abstract": "ABSTRACT We propose a logical qubit architecture for quantum computing systems with quantum error correction codes, considering the consumption of magic states. The path to the magic state is represented as a bus, and two types of architecture using a single‐line bus, which uses physical qubits encoded with a repetition code, are presented. The architecture with the single‐line bus minimizes the number of physical qubits, which refers to the space cost. In addition, the increase in the time cost owing to the single‐line bus is mitigated by introducing scheduling and routing algorithms. Using simulations of benchmarks, we compared the costs of the proposed architecture with those of a full‐patch architecture, which uses only ancilla patches. The space cost is significantly reduced, offsetting the increase in the time cost and decreasing the space–time cost of some benchmarks. We also estimate the logical error rate of each architecture, and the proposed architecture achieves at least 10 times higher logical error rate than the full‐patch architecture at the same distance. However, the proposed architecture can improve the error rate by using higher distances with a slightly increased physical qubit budget. Therefore, it is feasible for near‐term quantum computers with approximately 10000–40000 qubits."
+ },
+ "liu": {
+  "title": "Magic state distillation and cost analysis in fault-tolerant universal quantum computation",
+  "authors": [
+   "Liu, Yiting",
+   "Ma, Zhi",
+   "Luo, Lan",
+   "Du, Chao",
+   "Fei, Yangyang",
+   "Wang, Hong",
+   "Duan, Qianheng",
+   "Yang, Jing"
+  ],
+  "year": 2023,
+  "dates": {
+   "published": [
+    2023,
+    8,
+    3
+   ],
+   "published-online": [
+    2023,
+    8,
+    3
+   ],
+   "published-print": [
+    2023,
+    10,
+    1
+   ],
+   "issued": [
+    2023,
+    8,
+    3
+   ]
+  },
+  "venue": "Quantum Science and Technology",
+  "volume": "8",
+  "pages": "043001",
+  "kind": "journal-article",
+  "identifier": "10.1088/2058-9565/ace6ca",
+  "url": "https://doi.org/10.1088/2058-9565/ace6ca",
+  "abstract": "Abstract Magic states have been widely studied in recent years as resource states that help quantum computers achieve fault-tolerant universal quantum computing. The fault-tolerant quantum computing requires fault-tolerant implementation of a set of universal logical gates. Stabilizer code, as a commonly used error correcting code with good properties, can apply the Clifford gates transversally which is fault tolerant. But only Clifford gates cannot realize universal computation. Magic states are introduced to construct non-Clifford gates that combine with Clifford operations to achieve universal quantum computing. Since the preparation of quantum states is inevitably accompanied by noise, preparing the magic state with high fidelity and low overhead is the crucial problem to realizing universal quantum computation. In this paper, we survey the related literature in the past 20 years and introduce the common types of magic states, the protocols to obtain high-fidelity magic states, and overhead analysis for these protocols. Finally, we discuss the future directions of this field."
+ },
+ "constdist": {
+  "title": "Constant-overhead magic state distillation",
+  "authors": [
+   "Wills, Adam",
+   "Hsieh, Min-Hsiu",
+   "Yamasaki, Hayata"
+  ],
+  "year": 2025,
+  "dates": {
+   "published": [
+    2025,
+    9,
+    16
+   ],
+   "published-online": [
+    2025,
+    9,
+    16
+   ],
+   "published-print": [
+    2025,
+    11
+   ],
+   "issued": [
+    2025,
+    9,
+    16
+   ]
+  },
+  "venue": "Nature Physics",
+  "volume": "21",
+  "pages": "1842-1846",
+  "kind": "journal-article",
+  "identifier": "10.1038/s41567-025-03026-0",
+  "url": "https://doi.org/10.1038/s41567-025-03026-0",
+  "abstract": ""
+ },
+ "zerolevel": {
+  "title": "Efficient Magic State Distillation by Zero-Level Distillation",
+  "authors": [
+   "Itogawa, Tomohiro",
+   "Takada, Yugo",
+   "Hirano, Yutaka",
+   "Fujii, Keisuke"
+  ],
+  "year": 2025,
+  "dates": {
+   "published": [
+    2025,
+    6,
+    20
+   ],
+   "published-online": [
+    2025,
+    6,
+    20
+   ],
+   "issued": [
+    2025,
+    6,
+    20
+   ]
+  },
+  "venue": "PRX Quantum",
+  "volume": "6",
+  "pages": "020356",
+  "kind": "journal-article",
+  "identifier": "10.1103/thxx-njr6",
+  "url": "https://doi.org/10.1103/thxx-njr6",
+  "abstract": "Magic state distillation (MSD) is an essential element for universal fault-tolerant quantum computing, which distills a high-fidelity magic state from noisy magic states using ideal (error-corrected) Clifford operations. For ideal Clifford operations, it needs to be performed on the logical qubits and hence incurs a large spatiotemporal overhead, which is one of the major bottlenecks for the realization of fault-tolerant quantum computers (FTQCs). Here we propose zero-level distillation, which prepares a high-fidelity logical magic state at the physical level, namely , using physical qubits and nearest-neighbor two-qubit gates on a square lattice. We develop a zero-level distillation circuit and show that distillation can be made even more efficient than the conventional sophisticated approaches with logical level distillations. The key idea involves the Knill -type distillation using the Steane code and its careful mapping to the square-lattice architecture with error detection. The distilled magic state on the Steane-code state is then teleported or converted to surface codes. We numerically find that the error rate of the logical magic state scales as approximately 100 × p 2 in terms of the physical error rate p . For example, with a physical error rate of p = 10 − 4 ( 10 − 3 ), the logical error rate is reduced to p L = 10 − 6 ( 10 − 4 ), resulting in an improvement of 2 (1) orders of magnitude. This contributes to reducing both space and time overhead for early FTQC as well as full-fledged FTQC combined with conventional multilevel distillation protocols."
+ },
+ "threshold": {
+  "title": "High-threshold magic state distillation with quantum quadratic residue codes",
+  "authors": [
+   "Zurel, Michael",
+   "Jana, Santanil",
+   "Silva, Nadish de"
+  ],
+  "year": 2026,
+  "dates": {
+   "published": [
+    2026,
+    9,
+    25
+   ],
+   "published-online": [
+    2026,
+    9,
+    25
+   ],
+   "published-print": [
+    2026,
+    12,
+    1
+   ],
+   "issued": [
+    2026,
+    9,
+    25
+   ]
+  },
+  "venue": "Quantum Science and Technology",
+  "volume": "11",
+  "pages": "045052",
+  "kind": "journal-article",
+  "identifier": "10.1088/2058-9565/aea362",
+  "url": "https://doi.org/10.1088/2058-9565/aea362",
+  "abstract": "Abstract We present applications of quantum quadratic residue (QR) codes in magic state distillation. This includes showing that existing codes which are known to distill magic states, like the 5 -qubit perfect code, the 7 -qubit Steane code, and the 11 -qutrit and 23 -qubit Golay codes, are equivalent to certain quantum QR codes. We also present new examples of quantum QR codes that distill qubit T states and qutrit Strange states with high thresholds, and we show that there are infinitely many quantum QR codes that distill T states with a non-trivial threshold. All of these codes, including the codes with the highest currently known thresholds for T state and Strange state distillation, are unified under the umbrella of quantum QR codes."
+ },
+ "faultmeasure": {
+  "title": "Fragility of Magic State Distillation under Imperfect Measurements",
+  "authors": [
+   "Zheng, Yunzhe",
+   "Zhao, Yuanchen",
+   "Liu, Dong E."
+  ],
+  "year": 2026,
+  "dates": {
+   "published": [
+    2026,
+    9,
+    22
+   ],
+   "published-online": [
+    2026,
+    9,
+    22
+   ],
+   "issued": [
+    2026,
+    9,
+    22
+   ]
+  },
+  "venue": "npj Quantum Information",
+  "volume": "",
+  "pages": "",
+  "kind": "journal-article",
+  "identifier": "10.1038/s41534-026-01373-1",
+  "url": "https://doi.org/10.1038/s41534-026-01373-1",
+  "abstract": ""
+ },
+ "fold": {
+  "title": "Fold-transversal surface code cultivation",
+  "authors": [
+   "Sahay, Kaavya",
+   "Tsai, Pei-Kai",
+   "Chang, Kathleen (Katie)",
+   "Su, Qile",
+   "Smith, Thomas B.",
+   "Singh, Shraddha",
+   "Puri, Shruti"
+  ],
+  "year": 2026,
+  "dates": {
+   "published": [
+    2026,
+    7,
+    7
+   ],
+   "published-online": [
+    2026,
+    7,
+    7
+   ],
+   "issued": [
+    2026,
+    7,
+    7
+   ]
+  },
+  "venue": "PRX Quantum",
+  "volume": "7",
+  "pages": "033006",
+  "kind": "journal-article",
+  "identifier": "10.1103/gpvl-lg4c",
+  "url": "https://doi.org/10.1103/gpvl-lg4c",
+  "abstract": "Magic state cultivation is a state-of-the-art protocol to prepare ultra-high fidelity non-Clifford resource states for universal quantum computation. It offers a significant reduction in spacetime overhead compared to traditional magic state distillation techniques. Cultivation protocols involve measuring a transversal logical Clifford operator on an initial small-distance code and then rapidly growing to a larger-distance code. In this work, we present a new cultivation scheme in which we measure the fold-transversal Hadamard of the unrotated surface code, and leverage unitary techniques to grow within the surface code family. Using both stabilizer and state vector simulations we find that this approach achieves the lowest known spacetime overhead for magic state cultivation. Practical implementation of our protocol is best suited to architectures with nonlocal connectivity, showing the strength of architectures where such connectivity is readily available."
+ },
+ "gidney": {
+  "title": "Magic state cultivation: growing T states as cheap as CNOT gates",
+  "authors": [
+   "Gidney, Craig",
+   "Shutty, Noah",
+   "Jones, Cody"
+  ],
+  "year": 2024,
+  "dates": [
+   "2024/09/26"
+  ],
+  "venue": "arXiv",
+  "publication_doi": [],
+  "kind": "preprint",
+  "identifier": "arXiv:2409.17595",
+  "url": "https://arxiv.org/abs/2409.17595",
+  "abstract": "Abstract: We refine ideas from Knill 1996, Jones 2016, Chamberland 2020, Gidney 2023+2024, Bombin 2024, and Hirano 2024 to efficiently prepare good $|T\\rangle$ states. We call our construction \"magic state cultivation\" because it gradually grows the size and reliability of one state. Cultivation fits inside a surface code patch and uses roughly the same number of physical gates as a lattice surgery CNOT gate of equivalent reliability. We estimate the infidelity of cultivation (from injection to idling at distance 15) using a mix of state vector simulation, stabilizer simulation, error enumeration, and Monte Carlo sampling. Compared to prior work, cultivation uses an order of magnitude fewer qubit-rounds to reach logical error rates as low as $2 \\cdot 10^{-9}$ when subjected to $10^{-3}$ uniform depolarizing circuit noise. Halving the circuit noise to $5 \\cdot 10^{-4}$ improves the achievable logical error rate to $4 \\cdot 10^{-11}$. Cultivation's efficiency and strong response to improvements in physical noise suggest that further magic state distillation may never be needed in practice."
+ },
+ "cultdepth": {
+  "title": "Constant-Depth Magic State Cultivation with Clifford Measurements by Gauging",
+  "authors": [
+   "Hetényi, Bence",
+   "Brown, Benjamin J.",
+   "Williamson, Dominic J."
+  ],
+  "year": 2026,
+  "dates": {
+   "published": [
+    2026,
+    9,
+    29
+   ],
+   "published-online": [
+    2026,
+    9,
+    29
+   ],
+   "issued": [
+    2026,
+    9,
+    29
+   ]
+  },
+  "venue": "Physical Review Letters",
+  "volume": "137",
+  "pages": "140601",
+  "kind": "journal-article",
+  "identifier": "10.1103/f7fz-6zsy",
+  "url": "https://doi.org/10.1103/f7fz-6zsy",
+  "abstract": ""
+ },
+ "vaknin": {
+  "title": "High Rate Magic State Cultivation on the Surface Code",
+  "authors": [
+   "Vaknin, Yotam",
+   "Jacoby, Shoham",
+   "Grimsmo, Arne",
+   "Retzker, Alex"
+  ],
+  "year": 2026,
+  "dates": {
+   "published": [
+    2026,
+    3,
+    16
+   ],
+   "published-online": [
+    2026,
+    3,
+    16
+   ],
+   "issued": [
+    2026,
+    3,
+    16
+   ]
+  },
+  "venue": "PRX Quantum",
+  "volume": "7",
+  "pages": "010353",
+  "kind": "journal-article",
+  "identifier": "10.1103/p8tw-6kq9",
+  "url": "https://doi.org/10.1103/p8tw-6kq9",
+  "abstract": "Magic state cultivation is a leading approach for generating the resource states required for fault-tolerant quantum computation. Here we present a cultivation protocol that increases the success probability of magic state generation in platforms with flexible and nonlocal connectivity. Our method implements cultivation directly on the surface code, avoiding the detour through alternative, less efficient error-correcting codes used in prior approaches. This both improves the acceptance rate and preserves compatibility with the geometry of the code and the hardware. Numerical simulations show that our protocols improve success probabilities and reduce output error rates compared with protocols tailored to locally connected platforms. Under realistic noise models for cold-atom and trapped-ion systems, we improve the rate of magic state generation by more than a factor of 20. Finally, we study qubit loss and erasure and show that very low error rates can be achieved with minimal overhead, reaching below 10 − 6 infidelity using only nine physical erasure qubits."
+ },
+ "simulate": {
+  "title": "Simulating magic state cultivation with few Clifford terms",
+  "authors": [
+   "Wan, Kwok Ho",
+   "Zhong, Zhenghao",
+   "Zapirain, Ainhoa"
+  ],
+  "year": 2026,
+  "dates": {
+   "published": [
+    2026,
+    6,
+    12
+   ],
+   "published-online": [
+    2026,
+    6,
+    12
+   ],
+   "issued": [
+    2026,
+    6,
+    12
+   ]
+  },
+  "venue": "Quantum",
+  "volume": "10",
+  "pages": "2134",
+  "kind": "journal-article",
+  "identifier": "10.22331/q-2026-06-12-2134",
+  "url": "https://doi.org/10.22331/q-2026-06-12-2134",
+  "abstract": "Building upon Wan, Zhong (2025) \\cite{wan2025cuttingstabiliserdecompositionsmagic} we present a few methods on how to simulate the non-Clifford d = 5 magic state cultivation circuits\\cite{gidney2024magicstatecultivationgrowing} with a sum of ≈ 8 Clifford ZX-diagrams on average, at 0.1 % noise. Compared to a magic cat state stabiliser decomposition of all 53 non-Clifford spiders ( 6,377,292 terms required), this is more than 7 × 10 5 times reduction in the number of terms. Our stabiliser decomposition has the advantage of representing the final non-Clifford state (in light of circuit errors) as a sum of Clifford ZX-diagrams. This will be useful in simulating the escape stage of magic state cultivation, where one needs to port the resultant state of cultivation into a larger Clifford circuit with many more qubits. Still, it's necessary to only track ≈ 8 Clifford terms. Our result sheds light on the simulability of operationally relevant, high T -count quantum circuits with some internal structure.Finally, we provide numerical results for full non-Clifford stabiliser rank simulation based on t s i m along with optimisations using our cutting decompositions. Nearly 4 × 10 6 shots per second can be obtained on a laptop for the smaller d = 3 circuits at uniform circuit level noise p = 0.0005 , making it only ∼ 1.1 times slower than its (circuit-unspecific and un-optimised) fully Clifford proxy simulation via s t i m using S gates."
+ },
+ "inject": {
+  "title": "Magic State Injection with Erasure Qubits",
+  "authors": [
+   "Jacoby, Shoham",
+   "Vaknin, Yotam",
+   "Retzker, Alex",
+   "Grimsmo, Arne L."
+  ],
+  "year": 2025,
+  "dates": {
+   "published": [
+    2025,
+    11,
+    4
+   ],
+   "published-online": [
+    2025,
+    11,
+    4
+   ],
+   "issued": [
+    2025,
+    11,
+    4
+   ]
+  },
+  "venue": "PRX Quantum",
+  "volume": "6",
+  "pages": "040323",
+  "kind": "journal-article",
+  "identifier": "10.1103/5q1v-ry3y",
+  "url": "https://doi.org/10.1103/5q1v-ry3y",
+  "abstract": "Erasure qubits constitute a promising approach for tackling the daunting resources required for fault-tolerant quantum computing. By heralding of erasure errors, both the error-correction threshold and the sub-threshold scaling of the logical error rate are significantly improved. While previous research has focused primarily on fault-tolerant quantum memories, we extend this investigation to magic state injection—a critical yet resource-intensive component of fault-tolerant quantum computation. We show that, after postselection on erasures, the logical error rate of the injected magic state is set by the residual Pauli error, while the space-time overhead is only marginally increased as compared with the case of non-erasure qubits with a similar noise strength. These conclusions hold both for injection into the surface code and for injection and cultivation on the color code. For the former, we show that most of the gains can be achieved by the use of just three strategically placed erasure qubits in the surface code patch, independent of the patch size. For the latter, in contrast, it is beneficial to have all the qubits in the cultivation patch be erasure qubits. Our results for cultivation suggest that algorithmically relevant logical error rates may be within reach magic state distillation for erasure rates ≲ 4 × 10 − 3 and residual Pauli error rates of ∼ 10 − 4 ."
+ },
+ "logicalbench": {
+  "title": "Efficient Benchmarking of Logical Magic State",
+  "authors": [
+   "Lee, Su-un",
+   "Yuan, Ming",
+   "Chen, Senrui",
+   "Tsubouchi, Kento",
+   "Jiang, Liang"
+  ],
+  "year": 2026,
+  "dates": {
+   "published": [
+    2026,
+    2,
+    4
+   ],
+   "published-online": [
+    2026,
+    2,
+    4
+   ],
+   "issued": [
+    2026,
+    2,
+    4
+   ]
+  },
+  "venue": "Physical Review Letters",
+  "volume": "136",
+  "pages": "050602",
+  "kind": "journal-article",
+  "identifier": "10.1103/fwjt-mw2c",
+  "url": "https://doi.org/10.1103/fwjt-mw2c",
+  "abstract": ""
+ },
+ "tricycles": {
+  "title": "Magic Tricycles: Efficient Magic-State Generation with Finite Block-Length Quantum LDPC Codes",
+  "authors": [
+   "Menon, Varun",
+   "Bonilla Ataides, J. Pablo",
+   "Mehta, Rohan",
+   "Gu, Andi",
+   "Tan, Daniel Bochen",
+   "Lukin, Mikhail D."
+  ],
+  "year": 2026,
+  "dates": {
+   "published": [
+    2026,
+    4,
+    15
+   ],
+   "published-online": [
+    2026,
+    4,
+    15
+   ],
+   "issued": [
+    2026,
+    4,
+    15
+   ]
+  },
+  "venue": "Physical Review X",
+  "volume": "16",
+  "pages": "021014",
+  "kind": "journal-article",
+  "identifier": "10.1103/ghhp-cytl",
+  "url": "https://doi.org/10.1103/ghhp-cytl",
+  "abstract": "The preparation of high-fidelity non-Clifford (magic) states is an essential subroutine for universal quantum computation but imposes substantial space-time overhead. Magic-state factories based on high-rate and -distance quantum low-density parity-check (LDPC) codes equipped with transversal non-Clifford gates can potentially reduce these overheads significantly, by circumventing the need for multiple rounds of distillation and by producing a large number of magic states in a single code block. As a step toward realizing efficient, fault-tolerant magic-state production, we introduce a class of finite block-length quantum LDPC codes which we name tricycle codes, generalizing the well-known bicycle codes to three homological dimensions. These codes can support constant-depth physical circuits that implement logical C C Z gates between three code blocks. To construct these constant-depth C C Z circuits, we develop analytical and numerical techniques that apply to a broad class of three-dimensional homological and balanced-product codes. We further show that tricycle codes enable single-shot state preparation and error correction, leading to a highly efficient magic-state generation protocol. Numerical simulations of specific codes confirm robust performance under circuit-level noise, demonstrating a high circuit-noise threshold of > 0.5 % . With modest postselection, certain tricycle codes of block lengths of only approximately 50–100 qubits are shown to produce | C C Z ¯ ⟩ magic states with logical error rates ranging from 2 × 10 − 8 to below 3 × 10 − 11 . Finally, we construct optimal depth syndrome extraction circuits for tricycle codes and present a protocol for implementing them efficiently on a reconfigurable neutral-atom platform."
+ },
+ "colorfactory": {
+  "title": "Low-Overhead Magic State Distillation with Color Codes",
+  "authors": [
+   "Lee, Seok-Hyung",
+   "Thomsen, Felix",
+   "Fazio, Nicholas",
+   "Brown, Benjamin J.",
+   "Bartlett, Stephen D."
+  ],
+  "year": 2025,
+  "dates": {
+   "published": [
+    2025,
+    7,
+    30
+   ],
+   "published-online": [
+    2025,
+    7,
+    30
+   ],
+   "issued": [
+    2025,
+    7,
+    30
+   ]
+  },
+  "venue": "PRX Quantum",
+  "volume": "6",
+  "pages": "030317",
+  "kind": "journal-article",
+  "identifier": "10.1103/ch5r-cnfq",
+  "url": "https://doi.org/10.1103/ch5r-cnfq",
+  "abstract": "Fault-tolerant implementation of non-Clifford gates is a major challenge for achieving universal fault-tolerant quantum computing with quantum error-correcting codes. Magic state distillation is the most well-studied method for this but requires significant resources. Hence, it is crucial to tailor and optimize magic state distillation for specific codes from both logical- and physical-level perspectives. In this work, we perform such optimization for two-dimensional color codes, which are promising due to their higher encoding rates compared to surface codes, transversal implementation of Clifford gates, and efficient lattice surgery. We propose two carefully designed distillation schemes based on the 15-to-1 distillation circuit and lattice surgery, differing in their methods for handling faulty rotations. Our first scheme employs faulty T measurement, achieving infidelities of O ( p 3 ) for physical noise strength p . To achieve lower infidelities, our second scheme integrates distillation with “cultivation” (a distillation-free approach to fault tolerantly prepare magic states through transversal Clifford measurements). Our second scheme achieves significantly lower infidelities (e.g., approximately 2 × 10 − 16 at p = 10 − 3 ), surpassing the capabilities of both cultivation and single-level distillation. Notably, to reach a given target infidelity, our schemes require approximately 2 orders of magnitude fewer resources than the previous best magic-state-distillation schemes for color codes."
+ },
+ "unfolded": {
+  "title": "Unfolded distillation: very low-cost magic state preparation for biased-noise qubits",
+  "authors": [
+   "Ruiz, Diego",
+   "Guillaud, Jérémie",
+   "Vuillot, Christophe",
+   "Mirrahimi, Mazyar"
+  ],
+  "year": 2026,
+  "dates": {
+   "published": [
+    2026,
+    2,
+    20
+   ],
+   "published-online": [
+    2026,
+    2,
+    20
+   ],
+   "issued": [
+    2026,
+    2,
+    20
+   ]
+  },
+  "venue": "npj Quantum Information",
+  "volume": "12",
+  "pages": "53",
+  "kind": "journal-article",
+  "identifier": "10.1038/s41534-026-01197-z",
+  "url": "https://doi.org/10.1038/s41534-026-01197-z",
+  "abstract": ""
+ },
+ "distcontinuous": {
+  "title": "Magic state distillation without measurements and post-selection",
+  "authors": [
+   "Heußen, Sascha"
+  ],
+  "year": 2025,
+  "dates": {
+   "published": [
+    2025,
+    12,
+    1
+   ],
+   "published-online": [
+    2025,
+    12,
+    8
+   ],
+   "published-print": [
+    2025,
+    12,
+    1
+   ],
+   "issued": [
+    2025,
+    12,
+    1
+   ]
+  },
+  "venue": "APL Quantum",
+  "volume": "2",
+  "pages": "046113",
+  "kind": "journal-article",
+  "identifier": "10.1063/5.0280551",
+  "url": "https://doi.org/10.1063/5.0280551",
+  "abstract": "Magic state distillation (MSD) is a quantum algorithm that enables performing logical non-Clifford gates with, in principle, arbitrarily low noise levels. It is typically assumed herein that logical Clifford gates can be executed without noise. Therefore, MSD is a standard subroutine used to obtain a fault-tolerant universal set of quantum gate operations on error-corrected logical qubits. Well-known schemes conventionally rely on performing operator measurements and post-selection based on the measurement result, which makes distillation protocols non-deterministic in the presence of noise. In this work, we adapt the 15-to-1 MSD protocol such that it deterministically suppresses noise by using a coherent feedback network on the output states without the need to perform individual-qubit measurements. These advantages over textbook MSD come at the price of reducing the noise suppression per round from O(p3) to O(p2). Our technique can be applied to any MSD protocol with an acceptance rate of 1 in the absence of noise. It may be desirable to use our scheme if the coherent feedback network can be executed faster and more reliably than the measurements, and/or if logical clock cycles in the quantum processor should be kept synchronous at all times. Our result broadens the path of potential experimental realizations of MSD in near-term devices and advances the development of fault-tolerant quantum computers with practical use."
+ },
+ "codeswitch": {
+  "title": "Experimental Demonstration of High-Fidelity Logical Magic States from Code Switching",
+  "authors": [
+   "Daguerre, Lucas",
+   "Blume-Kohout, Robin",
+   "Brown, Natalie C.",
+   "Hayes, David",
+   "Kim, Isaac H."
+  ],
+  "year": 2025,
+  "dates": {
+   "published": [
+    2025,
+    10,
+    14
+   ],
+   "published-online": [
+    2025,
+    10,
+    14
+   ],
+   "issued": [
+    2025,
+    10,
+    14
+   ]
+  },
+  "venue": "Physical Review X",
+  "volume": "15",
+  "pages": "041008",
+  "kind": "journal-article",
+  "identifier": "10.1103/dck4-x9c2",
+  "url": "https://doi.org/10.1103/dck4-x9c2",
+  "abstract": "Preparation of high-fidelity logical magic states has remained as a necessary but daunting step towards building a large-scale fault-tolerant quantum computer. One approach is to fault-tolerantly prepare a magic state in one code and then switch to another, a method known as code switching. We experimentally demonstrate this protocol on an ion-trap quantum processor, yielding a logical magic state encoded in an error-correcting code with state-of-the-art logical fidelity. Our experiment is based on the first demonstration of code switching between color codes, from the fifteen-qubit quantum Reed-Muller code to the seven-qubit Steane code. We prepare an encoded magic state in the Steane code with 82.58% probability, with an infidelity of at most 5.1 ( 2.7 ) × 10 − 4 . The reported infidelity is lower than the leading infidelity of the physical operations utilized in the protocol by a factor of at least 2.7, indicating the quantum processor is below the pseudothreshold. Furthermore, we create two copies of the magic state in the same quantum processor and perform a logical Bell basis measurement for a sample-efficient certification of the encoded magic state. The high-fidelity magic state can be combined with the already-demonstrated fault-tolerant Clifford gates, state preparation, and measurement of the 2D color code, completing a universal set of fault-tolerant computational primitives with logical error rates equal or better than the physical two-qubit error rate."
+ },
+ "lao": {
+  "title": "Mapping of lattice surgery-based quantum circuits on surface code architectures",
+  "authors": [
+   "Lao, L",
+   "Wee, B van",
+   "Ashraf, I",
+   "Someren, J van",
+   "Khammassi, N",
+   "Bertels, K",
+   "Almudever, C G"
+  ],
+  "year": 2019,
+  "dates": {
+   "published": [
+    2018,
+    9,
+    12
+   ],
+   "published-online": [
+    2018,
+    9,
+    12
+   ],
+   "published-print": [
+    2019,
+    1,
+    1
+   ],
+   "issued": [
+    2018,
+    9,
+    12
+   ]
+  },
+  "venue": "Quantum Science and Technology",
+  "volume": "4",
+  "pages": "015005",
+  "kind": "journal-article",
+  "identifier": "10.1088/2058-9565/aadd1a",
+  "url": "https://doi.org/10.1088/2058-9565/aadd1a",
+  "abstract": "Abstract Quantum error correction (QEC) and fault-tolerant (FT) mechanisms are essential for reliable quantum computing. However, QEC considerably increases the computation size up to four orders of magnitude. Moreover, FT implementation has specific requirements on qubit layouts, causing both resource and time overhead. Reducing spatial-temporal costs becomes critical since it is beneficial to decrease the failure rate of quantum computation. To this purpose, scalable qubit plane architectures and efficient mapping passes including placement and routing of qubits as well as scheduling of operations are needed. This paper proposes a full mapping process to execute lattice surgery-based quantum circuits on two surface code architectures, namely a checkerboard and a tile-based one. We show that the checkerboard architecture is 2x qubit-efficient but the tile-based one requires lower communication overhead in terms of both operation overhead (up to ∼86%) and latency overhead (up to ∼79%)."
+ },
+ "alloc": {
+  "title": "A graph-based reinforcement-learning framework for logical qubit allocation in fault-tolerant quantum architectures",
+  "authors": [
+   "Li, Tian",
+   "Li, Tan",
+   "Bao, Wansu"
+  ],
+  "year": 2026,
+  "dates": {
+   "published": [
+    2026,
+    9,
+    18
+   ],
+   "published-online": [
+    2026,
+    9,
+    18
+   ],
+   "published-print": [
+    2026,
+    12,
+    1
+   ],
+   "issued": [
+    2026,
+    9,
+    18
+   ]
+  },
+  "venue": "Quantum Science and Technology",
+  "volume": "11",
+  "pages": "045049",
+  "kind": "journal-article",
+  "identifier": "10.1088/2058-9565/aea441",
+  "url": "https://doi.org/10.1088/2058-9565/aea441",
+  "abstract": "Abstract Logical-qubit allocation is a central compilation problem for fault-tolerant quantum architectures, where circuit qubits must be assigned to feasible chip tiles while minimizing the ancilla-qubit cost (the number of extra workspace qubits consumed by the routing corridors required to execute the circuit) and preserving efficient access to magic-state resources. This hard combinatorial problem has resisted full automation: existing allocators struggle to jointly capture global circuit interactions, tile-level routing feasibility, and generalization across circuit families. We propose a graph-based reinforcement-learning framework in which a graph neural network is first pretrained to predict the ancilla-qubit cost of circuit-allocation pairs from allocation-aware circuit graphs (graphs that combine circuit structure with the current placement of each qubit), and the resulting encoder is transferred to a reinforcement learning agent that assigns tiles one at a time. As a result, the agent learns to utilize past experience to produce higher-quality solutions to new instances of the allocation problem. Evaluated on MQTBench circuits compiled to lattice-surgery instructions under leave-one-family-out cross-validation, our allocator reduces average ancilla-qubit cost by 36.7% compared to the state-of-the-art ECMAS+ baseline and achieves lower cost in 57 out of 64 qubit-size bins. The method further exhibits family-dependent scale extrapolation and responsive few-shot adaptation, establishing learned logical-qubit allocation as a scalable and transferable paradigm that outperforms ECMAS+ under the evaluated fixed-chip setting."
+ },
+ "geometry": {
+  "title": "Quantum Resource Comparison for Two Leading Surface Code Lattice Surgery Approaches",
+  "authors": [
+   "LeBlond, Tyler",
+   "Bennink, Ryan S."
+  ],
+  "year": 2026,
+  "dates": {
+   "published": [
+    2026,
+    8,
+    10
+   ],
+   "published-online": [
+    2026,
+    8,
+    10
+   ],
+   "issued": [
+    2026,
+    8,
+    10
+   ]
+  },
+  "venue": "Quantum",
+  "volume": "10",
+  "pages": "2187",
+  "kind": "journal-article",
+  "identifier": "10.22331/q-2026-08-10-2187",
+  "url": "https://doi.org/10.22331/q-2026-08-10-2187",
+  "abstract": "Hamiltonian simulation is one of the most promising candidates for the demonstration of quantum advantage within the next ten years, and several studies have proposed end-to-end resource estimates for executing such algorithms on fault-tolerant quantum processors. Usually, these resource estimates are based upon the assumption that quantum error correction is implemented using the surface code, and that the best surface code compilation scheme involves serializing input circuits by eliminating all Clifford gates. This transformation is thought to make best use of the native multi-body measurement (lattice surgery) instruction set available to surface codes. Some work, however, has suggested that direct compilation from Clifford+T to lattice surgery operations may be beneficial for circuits that have high degrees of logical parallelism. In this study, we analyze the resource costs for implementing Hamiltonian simulation using example approaches from each of these leading surface code compilation families. The Hamiltonians whose dynamics we consider are those of the transverse-field Ising model in several geometries, the Kitaev honeycomb model, and the α − R u C l 3 complex under a time-varying magnetic field. We show, among other things, that the optimal scheme depends on whether Hamiltonian simulation is implemented using the quantum signal processing or Trotter-Suzuki algorithms, with Trotterization benefiting by orders of magnitude from direct Clifford+T compilation for these applications. Our results suggest that surface code quantum computers should not have a one-size-fits-all compilation scheme, but that smart compilers should predict the optimal scheme based upon high-level quantities from logical circuits such as average circuit density, numbers of logical qubits, and T fraction."
+ },
+ "dascot": {
+  "title": "Dependency-Aware Compilation for Surface Code Quantum Architectures",
+  "authors": [
+   "Molavi, Abtin",
+   "Xu, Amanda",
+   "Tannu, Swamit",
+   "Albarghouthi, Aws"
+  ],
+  "year": 2025,
+  "dates": {
+   "published": [
+    2025,
+    4,
+    9
+   ],
+   "published-online": [
+    2025,
+    4,
+    9
+   ],
+   "published-print": [
+    2025,
+    4,
+    9
+   ],
+   "issued": [
+    2025,
+    4,
+    9
+   ]
+  },
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "volume": "9",
+  "pages": "57-84",
+  "kind": "journal-article",
+  "identifier": "10.1145/3720416",
+  "url": "https://doi.org/10.1145/3720416",
+  "abstract": "Practical applications of quantum computing depend on fault-tolerant devices with error correction. Today, the most promising approach is a class of error-correcting codes called surface codes. We study the problem of compiling quantum circuits for quantum computers implementing surface codes. Optimal or near-optimal compilation is critical for both efficiency and correctness. The compilation problem requires (1) mapping circuit qubits to the device qubits and (2) routing execution paths between interacting qubits. We solve this problem efficiently and near-optimally with a novel algorithm that exploits the dependency structure of circuit operations to formulate discrete optimization problems that can be approximated via simulated annealing, a classic and simple algorithm. Our extensive evaluation shows that our approach is powerful and flexible for compiling realistic workloads."
+ },
+ "hamada": {
+  "title": "Efficient and high-performance routing of lattice-surgery paths on three-dimensional lattice",
+  "authors": [
+   "Hamada, Kou",
+   "Suzuki, Yasunari",
+   "Tokunaga, Yuuki"
+  ],
+  "year": 2026,
+  "dates": {
+   "published": [
+    2026,
+    4,
+    13
+   ],
+   "published-online": [
+    2026,
+    4,
+    13
+   ],
+   "issued": [
+    2026,
+    4,
+    13
+   ]
+  },
+  "venue": "Quantum",
+  "volume": "10",
+  "pages": "2061",
+  "kind": "journal-article",
+  "identifier": "10.22331/q-2026-04-13-2061",
+  "url": "https://doi.org/10.22331/q-2026-04-13-2061",
+  "abstract": "Encoding logical qubits with surface codes and performing multi-qubit logical operations with lattice surgery is one of the most promising approaches to demonstrate fault-tolerant quantum computing. Thus, a method to efficiently schedule a sequence of lattice-surgery operations is vital for high-performance fault-tolerant quantum computing. A possible strategy to improve the throughput of lattice-surgery operations is splitting a large instruction into several small instructions, such as Bell state preparation and measurements, and executing a part of them in advance. However, scheduling methods to fully utilize this idea have yet to be explored. In this paper, we propose a fast and high-performance scheduling algorithm for lattice-surgery instructions leveraging this strategy. We achieved this by converting the scheduling problem of lattice-surgery instructions to a graph problem of embedding 3D paths into a 3D lattice, which enables us to explore efficient scheduling by solving path search problems in the 3D lattice. Based on this reduction, we propose a method to solve the path-finding problems, the look-ahead Dijkstra projection. We numerically show that this method reduced the execution time of benchmark programs generated from quantum phase estimation algorithms by 3.8 times compared with a naive method based on greedy algorithms. Our study establishes the relation between the lattice-surgery scheduling and graph search problems, which leads to further theoretical analysis on compiler optimization of fault-tolerant quantum computing."
+ },
+ "defect": {
+  "title": "Defect-adaptive lattice surgery on irregular boundary surface-code patches",
+  "authors": [
+   "Min, Gunsik",
+   "Chung, Youshin",
+   "Kang, Yujin",
+   "Heo, Jun"
+  ],
+  "year": 2026,
+  "dates": {
+   "published": [
+    2026,
+    10,
+    19
+   ],
+   "published-online": [
+    2026,
+    10,
+    19
+   ],
+   "issued": [
+    2026,
+    10,
+    19
+   ]
+  },
+  "venue": "Physical Review A",
+  "volume": "114",
+  "pages": "042444",
+  "kind": "journal-article",
+  "identifier": "10.1103/6hyc-6rwl",
+  "url": "https://doi.org/10.1103/6hyc-6rwl",
+  "abstract": ""
+ },
+ "parallel": {
+  "title": "Spatially parallel decoding for multi-qubit lattice surgery",
+  "authors": [
+   "Fuhui Lin, Sophia",
+   "Peterson, Eric C",
+   "Sankar, Krishanu",
+   "Sivarajah, Prasahnt"
+  ],
+  "year": 2025,
+  "dates": {
+   "published": [
+    2025,
+    4,
+    23
+   ],
+   "published-online": [
+    2025,
+    4,
+    23
+   ],
+   "published-print": [
+    2025,
+    10,
+    1
+   ],
+   "issued": [
+    2025,
+    4,
+    23
+   ]
+  },
+  "venue": "Quantum Science and Technology",
+  "volume": "10",
+  "pages": "035007",
+  "kind": "journal-article",
+  "identifier": "10.1088/2058-9565/adc6b6",
+  "url": "https://doi.org/10.1088/2058-9565/adc6b6",
+  "abstract": "Abstract Running quantum algorithms protected by quantum error correction requires a real time, classical decoder. To prevent the accumulation of a backlog, this decoder must process syndromes from the quantum device at a faster rate than they are generated. Most prior work on real time decoding has focused on an isolated logical qubit encoded in the surface code. However, for surface code, quantum programs of utility will require multi-qubit interactions performed via lattice surgery. A large merged patch can arise during lattice surgery—possibly as large as the entire device. This puts a significant strain on a real time decoder, which must decode errors on this merged patch and maintain the level of fault-tolerance that it achieves on isolated logical qubits. These requirements are relaxed by using spatially parallel decoding, which can be accomplished by dividing the physical qubits on the device into multiple overlapping groups and assigning a decoder module to each. We refer to this approach as spatially parallel windows. While previous work has explored similar ideas, none have addressed system-specific considerations pertinent to the task or the constraints from using hardware accelerators. In this work, we demonstrate how to configure spatially parallel windows, so that the scheme (1) is compatible with hardware accelerators, (2) supports general lattice surgery operations, (3) maintains the fidelity of the logical qubits, and (4) meets the throughput requirement for real time decoding. Furthermore, our results reveal the importance of optimally choosing the buffer width to achieve a balance between accuracy and throughput—a decision that should be influenced by the device’s physical noise."
+ },
+ "ionrate": {
+  "title": "Resource overheads and attainable rates for trapped-ion lattice surgery",
+  "authors": [
+   "Leone, Hudson",
+   "Le, Thinh",
+   "Srikara, S.",
+   "Devitt, Simon"
+  ],
+  "year": 2025,
+  "dates": {
+   "published": [
+    2025,
+    4,
+    24
+   ],
+   "published-online": [
+    2025,
+    4,
+    24
+   ],
+   "issued": [
+    2025,
+    4,
+    24
+   ]
+  },
+  "venue": "Physical Review Research",
+  "volume": "7",
+  "pages": "023088",
+  "kind": "journal-article",
+  "identifier": "10.1103/PhysRevResearch.7.023088",
+  "url": "https://doi.org/10.1103/PhysRevResearch.7.023088",
+  "abstract": "We present estimates for the number of ions needed to implement fault-tolerant lattice surgery between spatially separated trapped-ion surface codes. Additionally, we determine attainable lattice surgery rates given a number of dedicated “communication ions” per logical qubit. Because our analysis depends heavily on the rate that syndrome extraction cycles take place, we survey the state-of the art and propose three possible cycle times between 10 and 1000 µ s that we could reasonably see realized provided certain technological milestones are met. Consequently, our numerical results indicate that hundreds of resource ions will be needed for lattice surgery in the slowest case, while close to a hundred thousand will be needed in the fastest case. The main factor contributing to these prohibitive estimates is the limited rate that ions can be coupled across traps. Our results indicate an urgent need for optical coupling to improve by one or more orders of magnitude for trapped-ion quantum computers to scale."
+ },
+ "softtime": {
+  "title": "Runtime reduction in lattice surgery utilizing timelike soft information",
+  "authors": [
+   "Akahoshi, Yutaro",
+   "Toshio, Riki",
+   "Fujisaki, Jun",
+   "Oshima, Hirotaka",
+   "Sato, Shintaro",
+   "Fujii, Keisuke"
+  ],
+  "year": 2026,
+  "dates": {
+   "published": [
+    2026,
+    7,
+    21
+   ],
+   "published-online": [
+    2026,
+    7,
+    21
+   ],
+   "issued": [
+    2026,
+    7,
+    21
+   ]
+  },
+  "venue": "Physical Review Research",
+  "volume": "8",
+  "pages": "033085",
+  "kind": "journal-article",
+  "identifier": "10.1103/wz3p-sgdq",
+  "url": "https://doi.org/10.1103/wz3p-sgdq",
+  "abstract": "Runtime optimization of the quantum computing within a given computational resource is important to achieve practical quantum advantage. In this paper, we propose a runtime reduction protocol for the lattice surgery, which utilizes the soft information corresponding to the logical measurement error. Our proposal is a simple two-step protocol: operating the lattice surgery with the small number of syndrome-measurement cycles and reexecuting it with full syndrome-measurement cycles in cases where the timelike soft information suggests the presence of logical errors. We first discuss basic features of the timelike complementary gap as the concrete example of the timelike soft information based on numerical results. Then, we study average runtime of sequences of commutable logical Pauli measurements. We find that our protocol surpasses an existing runtime reduction protocol called temporally encoded lattice surgery (TELS) when the length of the sequence is small. In addition, we confirm that the combination of our protocol and the TELS protocol can reduce the runtime further, over 50% in comparison to the naive serial execution of the lattice surgery. The proposed protocol in this paper can be applied to any quantum computing architecture based on the lattice surgery, and we expect that this will be one of the fundamental building blocks of runtime optimization to achieve practical scale quantum computing."
+ },
+ "controller": {
+  "title": "Controller-decoder system requirements derived by implementing Shor's algorithm with surface code",
+  "authors": [
+   "Kurman, Yaniv",
+   "Ella, Lior",
+   "Halay, Nir",
+   "Wertheim, Oded",
+   "Cohen, Yonatan"
+  ],
+  "year": 2026,
+  "dates": {
+   "published": [
+    2026,
+    7,
+    22
+   ],
+   "published-online": [
+    2026,
+    7,
+    22
+   ],
+   "issued": [
+    2026,
+    7,
+    22
+   ]
+  },
+  "venue": "Quantum",
+  "volume": "10",
+  "pages": "2170",
+  "kind": "journal-article",
+  "identifier": "10.22331/q-2026-07-22-2170",
+  "url": "https://doi.org/10.22331/q-2026-07-22-2170",
+  "abstract": "Quantum Error Correction (QEC) is regarded as the most promising path to quantum advantage. The success of QEC relies on achieving quantum gate fidelities below the error threshold of the QEC code, while accurately decoding errors through classical processing of the QEC stabilizer measurements. In this paper, we uncover the critical system-level requirements from a controller-decoder system (CDS) necessary to successfully execute the next milestone in QEC: a non-Clifford circuit. Using a representative non-Clifford circuit, of Shor factorization algorithm for the number 21, we convert the logical-level circuit to a QEC surface code circuit and finally to the physical level circuit. By taking into account realistic implementation aspects using typical superconducting qubit processor parameters, we reveal a broad range of core requirements from any CDS aimed at performing error corrected quantum computation. Our findings indicate that the controller-decoder closed-loop latency must remain within tens of microseconds, achievable by distributing decoding data into several decoders while ensuring fast communication between decoders and with the controller. By extending existing simulation techniques, we simulate the complete fault-tolerant factorization circuit at the physical level, demonstrating that near-term hardware performance in the scale of 0.1% physical error rates and 1000 qubits, are sufficient for a successful circuit execution. Overall, the requirements outlined here set the stage for near- and medium-term experimental realizations of non-Clifford QEC circuits."
+ },
+ "parallelmeasure": {
+  "title": "Parallel Logical Measurements via Quantum Code Surgery",
+  "authors": [
+   "Cowtan, Alexander",
+   "He, Zhiyang",
+   "Williamson, Dominic J.",
+   "Yoder, Theodore J."
+  ],
+  "year": 2026,
+  "dates": {
+   "published": [
+    2026,
+    5,
+    8
+   ],
+   "published-online": [
+    2026,
+    5,
+    8
+   ],
+   "issued": [
+    2026,
+    5,
+    8
+   ]
+  },
+  "venue": "PRX Quantum",
+  "volume": "7",
+  "pages": "020325",
+  "kind": "journal-article",
+  "identifier": "10.1103/gj8x-n5gg",
+  "url": "https://doi.org/10.1103/gj8x-n5gg",
+  "abstract": "Quantum code surgery is a flexible and low-overhead technique for performing logical measurements on quantum error-correcting codes, which generalizes lattice surgery. In this work, we present a code surgery scheme, applicable to any qubit stabilizer low-density parity check (LDPC) code, that fault-tolerantly measures many logical Pauli operators in parallel. For a collection of logically disjoint Pauli product measurements supported on t logical qubits, our scheme uses O ( t ω ( log ﻿ t + log 3 ﻿ ω ) ) ancilla qubits, where ω ≥ d is the maximum weight of the single logical Pauli representatives involved in the measurements and d is the code distance. This is all done in time O ( d ) independent of t . Our proposed scheme preserves both the LDPC property and the fault-distance of the original code, without requiring ancillary logical codeblocks, which may be costly to prepare. This addresses a shortcoming of several recently introduced surgery schemes, which can only be applied to measure a limited number of logical operators in parallel if they overlap on data qubits."
+ },
+ "patchrounds": {
+  "title": "Optimal number of stabilizer measurement rounds in an idling surface code patch",
+  "authors": [
+   "Márton, Áron",
+   "Asbóth, János K."
+  ],
+  "year": 2025,
+  "dates": {
+   "published": [
+    2025,
+    6,
+    12
+   ],
+   "published-online": [
+    2025,
+    6,
+    12
+   ],
+   "issued": [
+    2025,
+    6,
+    12
+   ]
+  },
+  "venue": "Quantum",
+  "volume": "9",
+  "pages": "1767",
+  "kind": "journal-article",
+  "identifier": "10.22331/q-2025-06-12-1767",
+  "url": "https://doi.org/10.22331/q-2025-06-12-1767",
+  "abstract": "Logical qubits can be protected against environmental noise by encoding them into a highly entangled state of many physical qubits and actively intervening in the dynamics with stabilizer measurements. In this work, we numerically optimize the rate of these interventions: the number of stabilizer measurement rounds for a logical qubit encoded in a surface code patch and idling for a given time. We model the environmental noise on the circuit level, including gate errors, readout errors, amplitude and phase damping. We find, qualitatively, that the optimal number of stabilizer measurement rounds is getting smaller for better qubits and getting larger for better gates or larger code sizes. We discuss the implications of our results to some of the leading architectures, superconducting qubits, and neutral atoms."
+ },
+ "planar": {
+  "title": "Planar fault-tolerant logical measurements with low qubit overhead",
+  "authors": [
+   "Yang, Yingli",
+   "Zhang, Guo",
+   "Li, Ying"
+  ],
+  "year": 2026,
+  "dates": {
+   "published": [
+    2026,
+    6,
+    30
+   ],
+   "published-online": [
+    2026,
+    6,
+    30
+   ],
+   "issued": [
+    2026,
+    6,
+    30
+   ]
+  },
+  "venue": "npj Quantum Information",
+  "volume": "12",
+  "pages": "172",
+  "kind": "journal-article",
+  "identifier": "10.1038/s41534-026-01310-2",
+  "url": "https://doi.org/10.1038/s41534-026-01310-2",
+  "abstract": ""
+ },
+ "hubbard": {
+  "title": "Resource-optimized fault-tolerant simulation of the Fermi-Hubbard model and high-temperature superconductor models",
+  "authors": [
+   "Kan, Angus",
+   "Symons, Benjamin C. B."
+  ],
+  "year": 2025,
+  "dates": {
+   "published": [
+    2025,
+    8,
+    11
+   ],
+   "published-online": [
+    2025,
+    8,
+    11
+   ],
+   "issued": [
+    2025,
+    8,
+    11
+   ]
+  },
+  "venue": "npj Quantum Information",
+  "volume": "11",
+  "pages": "138",
+  "kind": "journal-article",
+  "identifier": "10.1038/s41534-025-01091-0",
+  "url": "https://doi.org/10.1038/s41534-025-01091-0",
+  "abstract": "Abstract Exploring low-cost applications is paramount to creating value in early fault-tolerant quantum computers. Here, we optimize both gate and qubit counts of recent algorithms for simulating the Fermi-Hubbard model. We further devise and compile algorithms to simulate established models of cuprate and pnictide high-temperature superconductors, which include beyond-nearest-neighbor hopping terms and multi-orbital interactions that are absent in the Fermi-Hubbard model. We show that simulations of these more realistic models of high-temperature superconductors require only an order of magnitude or so more Toffoli gates than a simulation of the Fermi-Hubbard model. Furthermore, we find plenty classically difficult instances with Toffoli and qubit counts that are far lower than commonly considered quantum phase estimation circuits for electronic structure problems in quantum chemistry. We believe our results pave the way towards studying high-temperature superconductors on early fault-tolerant quantum computers."
+ },
+ "qlops": {
+  "title": "Benchmarking fault-tolerant quantum computing hardware via QLOPS",
+  "authors": [
+   "Kong, Linghang",
+   "Zhang, Fang",
+   "Chen, Jianxin"
+  ],
+  "year": 2026,
+  "dates": {
+   "published": [
+    2026,
+    4,
+    20
+   ],
+   "published-online": [
+    2026,
+    4,
+    20
+   ],
+   "published-print": [
+    2026,
+    6,
+    30
+   ],
+   "issued": [
+    2026,
+    4,
+    20
+   ]
+  },
+  "venue": "ACM Transactions on Quantum Computing",
+  "volume": "7",
+  "pages": "1-14",
+  "kind": "journal-article",
+  "identifier": "10.1145/3797968",
+  "url": "https://doi.org/10.1145/3797968",
+  "abstract": "It is widely recognized that quantum computing has profound impacts on multiple fields, including but not limited to cryptography, machine learning, materials science, and so on. To run quantum algorithms, it is essential to develop scalable quantum hardware with low noise levels and to design efficient fault-tolerant quantum computing (FTQC) schemes. Currently, various FTQC schemes have been developed for different hardware platforms. However, a comprehensive framework for the analysis and evaluation of these schemes is still lacking. In this work, we propose Quantum Logical Operations Per Second (QLOPS) as a metric for assessing the performance of FTQC schemes on quantum hardware platforms. This benchmarking framework will integrate essential relevant factors, e.g., the code rates of quantum error-correcting codes, the accuracy, throughput, and latency of the decoder. Through a resource analysis of factoring RSA-2048, we demonstrate that QLOPS reflects the practical requirements of quantum algorithm execution. This framework will enable the identification of bottlenecks in quantum hardware, providing potential directions for their development. Moreover, our results will help establish a comparative framework for evaluating FTQC designs. As this benchmarking approach considers practical applications, it may assist in estimating the hardware resources needed to implement quantum algorithms and offers preliminary insights into potential timelines."
+ },
+ "mini": {
+  "title": "Demand-Driven Routing Space for Lattice-Surgery Compilation",
+  "authors": [
+   "Wang, Hanyu",
+   "Lin, Wan-Hsuan",
+   "Chen, Zihan",
+   "Zhang, Eddy Z.",
+   "Cong, Jason"
+  ],
+  "year": 2026,
+  "dates": [
+   "2026/10/22"
+  ],
+  "venue": "arXiv",
+  "publication_doi": [],
+  "kind": "preprint",
+  "identifier": "arXiv:2610.30747",
+  "url": "https://arxiv.org/abs/2610.30747",
+  "abstract": "Abstract: Lattice-surgery compilation places logical qubits on a grid of surface-code tiles and routes their interactions. Sparse static layouts limit routing contention but reserve space that often remains idle. Reducing this reservation requires balancing area savings against additional gate serialization and qubit movement. In this paper, we present a co-designed dynamic architecture and compiler that allocates routing space according to circuit demand. The architecture preserves a fixed virtual qubit floorplan while allowing its physical spacing to change between execution stages. The compiler coordinates placement, scheduling, and routing to implement lattice surgeries using fewer physical qubits. Across our application benchmarks, our method reduces space-time volume by 55.6% in geometric mean and compiles 75.5 times faster than the evaluated DasCot configuration. A circuit-synthesis case study shows how our compiler exposes optimization tradeoffs."
+ },
+ "puremagic": {
+  "title": "PureMagic: A Dynamic Scheduler for Lattice Surgery",
+  "authors": [
+   "Hofmeyr, Steven",
+   "Weiden, Mathias",
+   "Kalloor, Justin",
+   "Kubiatowicz, John",
+   "Iancu, Costin"
+  ],
+  "year": 2025,
+  "dates": [
+   "2025/12/06"
+  ],
+  "venue": "arXiv",
+  "publication_doi": [],
+  "kind": "preprint",
+  "identifier": "arXiv:2512.06484v6",
+  "url": "https://arxiv.org/abs/2512.06484v6",
+  "abstract": "Abstract: Fault-tolerant quantum computation on surface codes requires magic states for universal computation. Traditional distillation factories deliver magic states deterministically but consume large areas of logical qubits, forcing static, peripheral placement. Magic state cultivation reduces magic state preparation to a single logical qubit, but is inherently stochastic, making static scheduling infeasible. We introduce PureMagic, a dynamic scheduler that eliminates dedicated bus patches by repurposing all ancilla patches for both routing and cultivation. When a patch is needed for routing, cultivation is interrupted and restarted afterward, naturally cutting off the long tail of cultivation times and ensuring no ancilla is ever idle. We also introduce a weight limit on Tableau transpilation that trades gate count for parallelism, which PureMagic is particularly well-suited to exploit. Across 29 benchmark circuits, PureMagic achieves 43% to 152% efficiency improvement over bus routing, uses 19% to 80% fewer logical qubits, and reduces average magic state preparation time by 4.5x. Compared to DASCOT, a state-of-the-art static scheduler, PureMagic is up to 21x more efficient when magic state preparation costs are included. PureMagic's scheduled volumes fall between the conservative and optimistic FLASQ theoretical lower bounds, demonstrating near-optimal use of ancilla resources."
+ },
+ "flowrouter": {
+  "title": "Flow-Based Lattice Surgery Optimization with Runtime T Gate Scheduling",
+  "authors": [
+   "Iacobacci, Raymond",
+   "Hao, Tianyi",
+   "Patel, Neer",
+   "Niu, Siyuan"
+  ],
+  "year": 2026,
+  "dates": [
+   "2026/09/20"
+  ],
+  "venue": "arXiv",
+  "publication_doi": [],
+  "kind": "preprint",
+  "identifier": "arXiv:2609.23756",
+  "url": "https://arxiv.org/abs/2609.23756",
+  "abstract": "Abstract: Lattice surgery on the surface code is a leading route to fault-tolerant quantum computation. Compiling logical circuits into lattice surgery operations is a pivotal step that determines the resource cost of a computation. Prior compilers build on idealized assumptions, and one that works in practical settings remains to be developed. Existing works are either unscalable or route one gate at a time within a layer, so the embedding depends on the order of gates and opportunities to route many gates at once are lost. In addition, they assume magic states are always available and cost-free, even though preparing one costs more than a Clifford operation. We present FlowRouter, the first topological lattice surgery compiler that places Clifford routing and stochastic magic state cultivation inside a single 3D embedding. At compile time, FlowRouter formulates the routing of an entire circuit layer as a maximum-flow problem, embedding many gates simultaneously. At runtime, it allows magic states to be cultivated at every idling patch, works with the realistic cultivation process with multiplexing and multi-stage post-selections, and absorbs the stochasticity by introducing delay mechanisms that add as little spacetime volume as possible. With magic states assumed free, FlowRouter reduces spacetime volume by 2.3x and compiles 10.8x faster than the state-of-the-art static topological lattice surgery compiler. With the cultivation-aware setting that includes both Clifford and magic state cost, FlowRouter reduces spacetime volume by 2.3x on a distance-13 surface code when compared with the state-of-the-art runtime compiler."
+ },
+ "gappriced": {
+  "title": "Gap-Priced $|T\\rangle$-States: Dynamic $|T\\rangle$ Post-Selection and Budget-Aware Factory Provisioning",
+  "authors": [
+   "Poster, Maxwell",
+   "Sethi, Sayam",
+   "Hofmeyr, Steven",
+   "Liu, Yuhao",
+   "Baker, Jonathan",
+   "Iancu, Costin"
+  ],
+  "year": 2026,
+  "dates": [
+   "2026/10/13"
+  ],
+  "venue": "arXiv",
+  "publication_doi": [],
+  "kind": "preprint",
+  "identifier": "arXiv:2610.19299",
+  "url": "https://arxiv.org/abs/2610.19299",
+  "abstract": "Abstract: Magic $|T\\rangle$-state preparation dominates the cost of fault-tolerant quantum computation on surface codes, yet cultivation and distillation are typically provisioned statically, leaving much of the program's error budget unused. We present Gap-Priced $|T\\rangle$ States (GP$|T\\rangle$-S), a lattice surgery scheduler and factory allocator that co-optimizes both methods under a total $T$-error budget. GP$|T\\rangle$-S uses the complementary gap of each cultivated state as a fidelity estimate and dynamically adjusts the cultivation gap cutoff, converting budget slack into speed by giving the scheduler control over the cultivation post-selection. GP$|T\\rangle$-S also characterizes distillation factories by size, $|T\\rangle$-state production rate, and budget slack, and introduces cultivating factories that embed cultivation within routing channels, achieving fidelities otherwise requiring two-level distillation at a single-level footprint. GP$|T\\rangle$-S organizes these characterizations into a factory catalog, and performs distillation factory allocation over this catalog in tandem with the gap cutoff using dynamic-programming to achieve one of i) minimum spacetime volume, ii) minimum execution time, or iii) minimum space overhead, all within a user-provided $T$-error budget. Across sixteen benchmarks under high and low $T$-error budgets of $10^{-3}$ and $10^{-5}$ respectively, GP$|T\\rangle$-S consistently outperforms cultivation-only and single-factory baselines without exceeding the budget, achieving a 5.5$\\times$ geometric mean speedup in logical cycle count and a 3.4$\\times$ geometric mean reduction in space-time volume."
+ },
+ "magicfirm": {
+  "title": "MagiCFirm: A Runtime for Magic-State Cultivation with Algorithm-Hardware Co-Design",
+  "authors": [
+   "Xu, Jubo",
+   "Ziad, Abbas B.",
+   "Murali, Prakash",
+   "Fan, Hongxiang"
+  ],
+  "year": 2026,
+  "dates": [
+   "2026/09/24"
+  ],
+  "venue": "arXiv",
+  "publication_doi": [],
+  "kind": "preprint",
+  "identifier": "arXiv:2609.29267",
+  "url": "https://arxiv.org/abs/2609.29267",
+  "abstract": "Abstract: Magic-state cultivation offers a promising alternative for lowering the cost of non-Clifford operations in fault-tolerant quantum computing (FTQC). However, realizing cultivation in practice exposes two challenges: (i) the lack of an open-source classical runtime layer between logical software and physical control, and (ii) the latency constraints on protocol-specific decisions that determine magic-state readiness. To address these challenges, we adopt an algorithm--hardware co-design approach. At the algorithm level, we develop a two-stage early-escape scheme that identifies an informative subset of detectors offline, constructs a compact decoding problem, and performs partial decoding in parallel with complete decoding at runtime, allowing high-confidence attempts to advance before full decoding completes. At the hardware level, we present MagiCFirm, a configurable runtime that combines offline-compiled microprograms with dedicated datapaths for detector construction, event processing, and protocol control, enabling end-to-end execution of magic-state cultivation. Across evaluated configurations, MagiCFirm reduces wall-clock magic-state preparation time by up to 39.3% at matched logical error rate. For a representative magic-state-bound workload, this translates to an estimated 11% reduction in overall application runtime."
+ },
+ "mason": {
+  "title": "On a Class of Matroids Arising From Paths in Graphs",
+  "authors": [
+   "Mason, J. H."
+  ],
+  "year": 1972,
+  "dates": {
+   "published": [
+    1972,
+    7
+   ],
+   "published-online": [
+    2016,
+    12,
+    23
+   ],
+   "published-print": [
+    1972,
+    7
+   ],
+   "issued": [
+    1972,
+    7
+   ]
+  },
+  "venue": "Proceedings of the London Mathematical Society",
+  "volume": "s3-25",
+  "pages": "55-74",
+  "kind": "journal-article",
+  "identifier": "10.1112/plms/s3-25.1.55",
+  "url": "https://doi.org/10.1112/plms/s3-25.1.55",
+  "abstract": ""
+ },
+ "edmonds": {
+  "title": "Submodular Functions, Matroids, and Certain Polyhedra",
+  "authors": [
+   "Edmonds, Jack"
+  ],
+  "year": 2003,
+  "dates": {
+   "published": [
+    2003
+   ],
+   "published-online": [
+    2003,
+    1,
+    30
+   ],
+   "published-print": [
+    2003
+   ],
+   "issued": [
+    2003
+   ]
+  },
+  "venue": "Lecture Notes in Computer Science",
+  "volume": "",
+  "pages": "11-26",
+  "kind": "book-chapter",
+  "identifier": "10.1007/3-540-36478-1_2",
+  "url": "https://doi.org/10.1007/3-540-36478-1_2",
+  "abstract": ""
+ },
+ "bach": {
+  "title": "Learning with Submodular Functions: A Convex Optimization Perspective",
+  "authors": [
+   "Bach, Francis"
+  ],
+  "year": 2013,
+  "dates": {
+   "published": [
+    2013,
+    12,
+    4
+   ],
+   "published-online": [
+    2013,
+    12,
+    4
+   ],
+   "published-print": [
+    2013,
+    12,
+    4
+   ],
+   "issued": [
+    2013,
+    12,
+    4
+   ]
+  },
+  "venue": "Foundations and Trends® in Machine Learning",
+  "volume": "6",
+  "pages": "145-373",
+  "kind": "journal-article",
+  "identifier": "10.1561/2200000039",
+  "url": "https://doi.org/10.1561/2200000039",
+  "abstract": "Submodular functions are relevant to machine learning for at least two reasons: (1) some problems may be expressed directly as the optimization of submodular functions and (2) the Lovász extension of submodular functions provides a useful set of regularization functions for supervised and unsupervised learning. In this monograph, we present the theory of submodular functions from a convex analysis perspective, presenting tight links between certain polyhedra, combinatorial optimization and convex optimization problems. In particular, we show how submodular function minimization is equivalent to solving a wide variety of convex optimization problems. This allows the derivation of new efficient algorithms for approximate and exact submodular function minimization with theoretical guarantees and good practical performance. By listing many examples of submodular functions, we review various applications to machine learning, such as clustering, experimental design, sensor placement, graphical model structure learning or subset selection, as well as a family of structured sparsity-inducing norms that can be derived and used from submodular functions."
+ },
+ "tassiulas": {
+  "title": "Stability properties of constrained queueing systems and scheduling policies for maximum throughput in multihop radio networks",
+  "authors": [
+   "Tassiulas, L.",
+   "Ephremides, A."
+  ],
+  "year": 1992,
+  "dates": {
+   "published": [
+    1992
+   ],
+   "published-print": [
+    1992
+   ],
+   "issued": [
+    1992
+   ]
+  },
+  "venue": "IEEE Transactions on Automatic Control",
+  "volume": "37",
+  "pages": "1936-1948",
+  "kind": "journal-article",
+  "identifier": "10.1109/9.182479",
+  "url": "https://doi.org/10.1109/9.182479",
+  "abstract": ""
+ },
+ "agrawal": {
+  "title": "Price of Correlations in Stochastic Optimization",
+  "authors": [
+   "Agrawal, Shipra",
+   "Ding, Yichuan",
+   "Saberi, Amin",
+   "Ye, Yinyu"
+  ],
+  "year": 2012,
+  "dates": {
+   "published": [
+    2012,
+    2
+   ],
+   "published-print": [
+    2012,
+    2
+   ],
+   "issued": [
+    2012,
+    2
+   ]
+  },
+  "venue": "Operations Research",
+  "volume": "60",
+  "pages": "150-162",
+  "kind": "journal-article",
+  "identifier": "10.1287/opre.1110.1011",
+  "url": "https://doi.org/10.1287/opre.1110.1011",
+  "abstract": "When decisions are made in the presence of high-dimensional stochastic data, handling joint distribution of correlated random variables can present a formidable task, both in terms of sampling and estimation as well as algorithmic complexity. A common heuristic is to estimate only marginal distributions and substitute joint distribution by independent (product) distribution. In this paper, we study possible loss incurred on ignoring correlations through a distributionally robust stochastic programming model, and we quantify that loss as price of correlations (POC). Using techniques of cost sharing from game theory, we identify a wide class of problems for which POC has a small upper bound. To our interest, this class will include many stochastic convex programs, uncapacitated facility location, Steiner tree, and submodular functions, suggesting that the intuitive approach of assuming independent distribution acceptably approximates the robust model for these stochastic optimization problems. Additionally, we demonstrate hardness of bounding POC via examples of subadditive and supermodular functions that have large POC. We find that our results are also useful for solving many deterministic optimization problems like welfare maximization, k-dimensional matching, and transportation problems, under certain conditions."
+ },
+ "padmanabhan": {
+  "title": "Exploiting partial correlations in distributionally robust optimization",
+  "authors": [
+   "Padmanabhan, Divya",
+   "Natarajan, Karthik",
+   "Murthy, Karthyek"
+  ],
+  "year": 2021,
+  "dates": {
+   "published": [
+    2019,
+    12,
+    2
+   ],
+   "published-online": [
+    2019,
+    12,
+    2
+   ],
+   "published-print": [
+    2021,
+    3
+   ],
+   "issued": [
+    2019,
+    12,
+    2
+   ]
+  },
+  "venue": "Mathematical Programming",
+  "volume": "186",
+  "pages": "209-255",
+  "kind": "journal-article",
+  "identifier": "10.1007/s10107-019-01453-5",
+  "url": "https://doi.org/10.1007/s10107-019-01453-5",
+  "abstract": ""
+ },
+ "hoeffding": {
+  "title": "Probability Inequalities for Sums of Bounded Random Variables",
+  "authors": [
+   "Hoeffding, Wassily"
+  ],
+  "year": 1963,
+  "dates": {
+   "published": [
+    1963,
+    3
+   ],
+   "published-online": [
+    2012,
+    4,
+    10
+   ],
+   "published-print": [
+    1963,
+    3
+   ],
+   "issued": [
+    1963,
+    3
+   ]
+  },
+  "venue": "Journal of the American Statistical Association",
+  "volume": "58",
+  "pages": "13-30",
+  "kind": "journal-article",
+  "identifier": "10.1080/01621459.1963.10500830",
+  "url": "https://doi.org/10.1080/01621459.1963.10500830",
+  "abstract": ""
+ },
+ "qasmb": {
+  "title": "QASMBench: A Low-Level Quantum Benchmark Suite for NISQ Evaluation and Simulation",
+  "authors": [
+   "Li, Ang",
+   "Stein, Samuel",
+   "Krishnamoorthy, Sriram",
+   "Ang, James"
+  ],
+  "year": 2023,
+  "dates": {
+   "published": [
+    2023,
+    2,
+    24
+   ],
+   "published-online": [
+    2023,
+    2,
+    24
+   ],
+   "published-print": [
+    2023,
+    6,
+    30
+   ],
+   "issued": [
+    2023,
+    2,
+    24
+   ]
+  },
+  "venue": "ACM Transactions on Quantum Computing",
+  "volume": "4",
+  "pages": "1-26",
+  "kind": "journal-article",
+  "identifier": "10.1145/3550488",
+  "url": "https://doi.org/10.1145/3550488",
+  "abstract": "The rapid development of quantum computing (QC) in the NISQ era urgently demands a low-level benchmark suite and insightful evaluation metrics for characterizing the properties of prototype NISQ devices, the efficiency of QC programming compilers, schedulers and assemblers, and the capability of quantum system simulators in a classical computer. In this work, we fill this gap by proposing a low-level, easy-to-use benchmark suite called QASMBench based on the OpenQASM assembly representation. It consolidates commonly used quantum routines and kernels from a variety of domains including chemistry, simulation, linear algebra, searching, optimization, arithmetic, machine learning, fault tolerance, cryptography, and so on, trading-off between generality and usability. To analyze these kernels in terms of NISQ device execution, in addition to circuit width and depth, we propose four circuit metrics including gate density, retention lifespan, measurement density, and entanglement variance, to extract more insights about the execution efficiency, the susceptibility to NISQ error, and the potential gain from machine-specific optimizations. Applications in QASMBench can be launched and verified on several NISQ platforms, including IBM-Q, Rigetti, IonQ and Quantinuum. For evaluation, we measure the execution fidelity of a subset of QASMBench applications on 12 IBM-Q machines through density matrix state tomography, comprising 25K circuit evaluations. We also compare the fidelity of executions among the IBM-Q machines, the IonQ QPU and the Rigetti Aspen M-1 system. QASMBench is released at: http://github.com/pnnl/QASMBench ."
+ },
+ "functional": {
+  "title": "Magic-State Functional Units: Mapping and Scheduling Multi-Level Distillation Circuits for Fault-Tolerant Quantum Architectures",
+  "authors": [
+   "Ding, Yongshan",
+   "Holmes, Adam",
+   "Javadi-Abhari, Ali",
+   "Franklin, Diana",
+   "Martonosi, Margaret",
+   "Chong, Frederic"
+  ],
+  "year": 2018,
+  "dates": {
+   "published": [
+    2018,
+    10
+   ],
+   "published-print": [
+    2018,
+    10
+   ],
+   "issued": [
+    2018,
+    10
+   ]
+  },
+  "venue": "2018 51st Annual IEEE/ACM International Symposium on Microarchitecture (MICRO)",
+  "volume": "",
+  "pages": "828-840",
+  "kind": "proceedings-article",
+  "identifier": "10.1109/MICRO.2018.00072",
+  "url": "https://doi.org/10.1109/MICRO.2018.00072",
+  "abstract": ""
+ },
+ "fluid": {
+  "title": "The FLuid Allocation of Surface code Qubits (FLASQ) cost model for early fault-tolerant quantum algorithms",
+  "authors": [
+   "Huggins, William J.",
+   "Khattar, Tanuj",
+   "Xu, Amanda",
+   "Harrigan, Matthew",
+   "Kang, Christopher",
+   "Low, Guang Hao",
+   "Fowler, Austin",
+   "Rubin, Nicholas C.",
+   "Babbush, Ryan"
+  ],
+  "year": 2025,
+  "dates": [
+   "2025/11/11"
+  ],
+  "venue": "arXiv",
+  "publication_doi": [],
+  "kind": "preprint",
+  "identifier": "arXiv:2511.08508",
+  "url": "https://arxiv.org/abs/2511.08508",
+  "abstract": "Abstract: Holistic resource estimates are essential for guiding the development of fault-tolerant quantum algorithms and the computers they will run on. This is particularly true when we focus on highly-constrained early fault-tolerant devices. Many attempts to optimize algorithms for early fault-tolerance focus on simple metrics, such as the circuit depth or T-count. These metrics fail to capture critical overheads, such as the spacetime cost of Clifford operations and routing, or miss they key optimizations. We propose the FLuid Allocation of Surface code Qubits (FLASQ) cost model, tailored for architectures that use a two-dimensional lattice of qubits to implement the two-dimensional surface code. FLASQ abstracts away the complexity of routing by assuming that ancilla space and time can be fluidly rearranged, allowing for the tractable estimation of spacetime volume while still capturing important details neglected by simpler approaches. At the same time, it enforces constraints imposed by the circuit's measurement depth and the processor's reaction time. We apply FLASQ to analyze the cost of a standard two-dimensional lattice model simulation, finding that modern advances (such as magic state cultivation and the combination of quantum error correction and mitigation) reduce both the time and space required for this task by an order of magnitude compared with previous estimates. We also analyze the Hamming weight phasing approach to synthesizing parallel rotations, revealing that despite its low T-count, the overhead from imposing a 2D layout and from its use of additional ancilla qubits will make it challenging to benefit from in early fault-tolerance. We hope that the FLASQ cost model will help to better align early fault-tolerant algorithmic design with actual hardware realization costs without demanding excessive knowledge of quantum error correction from quantum algorithmists."
+ },
+ "highs": {
+  "title": "Parallelizing the dual revised simplex method",
+  "authors": [
+   "Huangfu, Q.",
+   "Hall, J. A. J."
+  ],
+  "year": 2018,
+  "dates": {
+   "published": [
+    2017,
+    12,
+    14
+   ],
+   "published-online": [
+    2017,
+    12,
+    14
+   ],
+   "published-print": [
+    2018,
+    3
+   ],
+   "issued": [
+    2017,
+    12,
+    14
+   ]
+  },
+  "venue": "Mathematical Programming Computation",
+  "volume": "10",
+  "pages": "119-142",
+  "kind": "journal-article",
+  "identifier": "10.1007/s12532-017-0130-5",
+  "url": "https://doi.org/10.1007/s12532-017-0130-5",
+  "abstract": ""
+ },
+ "kam": {
+  "title": "Detrimental non-Markovian errors for surface code memory",
+  "authors": [
+   "F Kam, John",
+   "Gicev, Spiro",
+   "Modi, Kavan",
+   "Southwell, Angus",
+   "Usman, Muhammad"
+  ],
+  "year": 2025,
+  "dates": {
+   "published": [
+    2025,
+    7,
+    16
+   ],
+   "published-online": [
+    2025,
+    7,
+    16
+   ],
+   "published-print": [
+    2025,
+    10,
+    1
+   ],
+   "issued": [
+    2025,
+    7,
+    16
+   ]
+  },
+  "venue": "Quantum Science and Technology",
+  "volume": "10",
+  "pages": "035060",
+  "kind": "journal-article",
+  "identifier": "10.1088/2058-9565/adebab",
+  "url": "https://doi.org/10.1088/2058-9565/adebab",
+  "abstract": "Abstract The realization of fault-tolerant quantum computers hinges on effective quantum error correction (QEC) protocols, whose performance significantly relies on the nature of the underlying noise. In this work, we directly study the structure of non-Markovian correlated errors and their impact on surface code memory performance. Specifically, we compare surface code performance under non-Markovian noise and independent circuit-level noise, while keeping marginal error rates constant. Our analysis shows that while not all temporally correlated structures are detrimental, certain structures, particularly multi-time ‘streaky’ correlations affecting syndrome qubits and two-qubit gates, can severely degrade logical error rate scaling. Furthermore, we discuss our results in the context of recent QEC experiments on physical devices. These findings underscore the importance of understanding and mitigating non-Markovian noise toward achieving practical, fault-tolerant quantum computing."
+ },
+ "softinfo": {
+  "title": "Reducing quantum error correction overhead using soft information",
+  "authors": [
+   "Majaniemi, Joonas",
+   "Matekole, Elisha S"
+  ],
+  "year": 2026,
+  "dates": {
+   "published": [
+    2026,
+    3,
+    17
+   ],
+   "published-online": [
+    2026,
+    3,
+    17
+   ],
+   "published-print": [
+    2026,
+    6,
+    1
+   ],
+   "issued": [
+    2026,
+    3,
+    17
+   ]
+  },
+  "venue": "Quantum Science and Technology",
+  "volume": "11",
+  "pages": "025024",
+  "kind": "journal-article",
+  "identifier": "10.1088/2058-9565/ae4e55",
+  "url": "https://doi.org/10.1088/2058-9565/ae4e55",
+  "abstract": "Abstract Imperfect measurements are a prevalent source of error across quantum computing platforms, significantly degrading the logical error rates achievable on current hardware. To mitigate this issue, rich measurement data referred to as soft information has been proposed to efficiently identify and correct measurement errors as they occur. In this work, we model soft information decoding across a variety of physical qubit platforms and decoders and showcase how soft information can make error correction viable at lower code distances and higher physical error rates than is otherwise possible. We simulate the effects of soft information decoding on quantum memories for surface codes and bivariate bicycle codes, and evaluate the error suppression performance of soft decoders against traditional decoders. Our simulations show that soft information decoding on near-term devices can provide up to 11% higher error suppression on superconducting qubits and up to 20% stronger error suppression on neutral atom qubits. These accuracy gains correspond to 13% and 33% reductions in the physical qubit footprint of superconducting and neutral atom devices respectively when operating at a logical error rate of 10 −6 , showcasing that soft information is a powerful tool for reducing the cost and complexity of large-scale fault-tolerant quantum computers."
+ },
+ "rydberg": {
+  "title": "Fast native three-qubit gates and fault-tolerant quantum error correction with trapped Rydberg ions",
+  "authors": [
+   "Bolsmann, Katrin",
+   "Guedes, Thiago L M",
+   "Li, Weibin",
+   "Wilkinson, Joseph W P",
+   "Lesanovsky, Igor",
+   "Müller, Markus"
+  ],
+  "year": 2026,
+  "dates": {
+   "published": [
+    2026,
+    6,
+    22
+   ],
+   "published-online": [
+    2026,
+    6,
+    22
+   ],
+   "published-print": [
+    2026,
+    9,
+    1
+   ],
+   "issued": [
+    2026,
+    6,
+    22
+   ]
+  },
+  "venue": "Quantum Science and Technology",
+  "volume": "11",
+  "pages": "035021",
+  "kind": "journal-article",
+  "identifier": "10.1088/2058-9565/ae6fe4",
+  "url": "https://doi.org/10.1088/2058-9565/ae6fe4",
+  "abstract": "Abstract Trapped ions are one of the most promising quantum-information-processing platforms, yet conventional entangling gates mediated by collective motion remain slow and difficult to scale. Exciting trapped ions to high-lying electronic Rydberg states provides a promising route to overcome these limitations by enabling strong, long-range dipole–dipole interactions that support much faster multi-qubit operations. Here, we introduce the first scheme for implementing a native controlled–controlled-Z gate with microwave-dressed Rydberg ions by optimizing a single-pulse protocol that accounts for the finite Rydberg-state lifetime. Under realistic conditions, the resulting gate achieves fidelities above 97 % with execution times of about 2 μ s at cryogenic temperatures, making it more than 8 μ s faster than standard decompositions into one- and two-qubit gates. To explore the potential of trapped Rydberg ions for fault-tolerant (FT) quantum error correction (QEC), and to illustrate the utility of three-qubit Rydberg-ion gates in this context, we develop and analyze a proposal for FT, measurement-free QEC using the nine-qubit Bacon–Shor code. Our simulations confirm that QEC can be performed in a fully FT manner on a linear Rydberg-ion chain despite its limited qubit connectivity. These results establish native multi-qubit Rydberg-ion gates as a valuable resource for fast, high-fidelity quantum computing and highlight their potential for FT QEC."
+ },
+ "multiqubit": {
+  "title": "Efficient compilation of quantum circuits using multi-qubit gates",
+  "authors": [
+   "Nemirovsky, Jonathan",
+   "Chuchem, Maya",
+   "Shapira, Yotam"
+  ],
+  "year": 2026,
+  "dates": {
+   "published": [
+    2026,
+    1,
+    29
+   ],
+   "published-online": [
+    2026,
+    1,
+    29
+   ],
+   "published-print": [
+    2026,
+    3,
+    1
+   ],
+   "issued": [
+    2026,
+    1,
+    29
+   ]
+  },
+  "venue": "Quantum Science and Technology",
+  "volume": "11",
+  "pages": "01LT02",
+  "kind": "journal-article",
+  "identifier": "10.1088/2058-9565/ae36cc",
+  "url": "https://doi.org/10.1088/2058-9565/ae36cc",
+  "abstract": "Abstract As quantum processors grow in scale and reliability, the need for efficient quantum gate decomposition of circuits to a set of specific available gates, becomes ever more critical. The decomposition of a particular algorithm into a sequence of these available gates is not unique. Thus, the fidelity of an algorithm’s implementation can be increased by choosing an optimized decomposition. This is true both for noisy intermediate-scale quantum platforms as well as for implementation of quantum error correction schemes. Here we present a compilation scheme which implements a general-circuit decomposition to a sequence of Ising-type, long-range, multi-qubit (MQ) entangling gates, that are separated by layers of single qubit rotations. We use trapped ions as an example in which MQ gates naturally arise, yet any system that has connectivity beyond nearest-neighbors may gain from our approach. We evaluate our methods using the quantum volume (QV) test over N qubits. In this context, our method replaces 3 N 2 / 2 two-qubit gates with 2 N + 1 MQ gates. Furthermore, our method minimizes the magnitude of the entanglement phases, which typically enables an improved implementation fidelity, by using weaker driving fields or faster realizations. We numerically test our compilation and show that, compared to conventional realizations with sequential two-qubit gates, our compilations improves the logarithm of QV by 20% to 25%."
+ },
+ "xiadecode": {
+  "title": "The adaptive decision-making strategy for surface code decoding",
+  "authors": [
+   "Xia, ZhiXin",
+   "Wang, SiYing",
+   "Yan, Yue",
+   "Wang, Xiang-Bin"
+  ],
+  "year": 2026,
+  "dates": {
+   "published": [
+    2026,
+    2,
+    12
+   ],
+   "published-online": [
+    2026,
+    2,
+    12
+   ],
+   "published-print": [
+    2026,
+    3,
+    1
+   ],
+   "issued": [
+    2026,
+    2,
+    12
+   ]
+  },
+  "venue": "Quantum Science and Technology",
+  "volume": "11",
+  "pages": "015062",
+  "kind": "journal-article",
+  "identifier": "10.1088/2058-9565/ae3f4e",
+  "url": "https://doi.org/10.1088/2058-9565/ae3f4e",
+  "abstract": "Abstract Achieving large-scale real-time decoding requires efficient and accurate decoders. However, conventional decoding strategies for surface codes struggle to balance speed with accuracy. In this work, we propose the adaptive decision-making (ADM) strategy, which optimizes the local decisions through intermediate information during the decoding process, while maintaining rapid decoding. We compare the performance of different real-time strategies by integrating them into the union-find (UF) decoding framework. Numerical simulations under different noises show that our ADM-UF decoder significantly improves the threshold, outperforming its highly relevant competitors. Empirical evidence confirms that ADM-UF achieves an almost-linear complexity, ensuring real-time decoding for large-scale quantum codes. These results validate the efficacy of our ADM strategy."
+ },
+ "litinski": {
+  "title": "Magic State Distillation: Not as Costly as You Think",
+  "authors": [
+   "Litinski, Daniel"
+  ],
+  "year": 2019,
+  "dates": {
+   "published": [
+    2019,
+    12,
+    2
+   ],
+   "published-online": [
+    2019,
+    12,
+    2
+   ],
+   "issued": [
+    2019,
+    12,
+    2
+   ]
+  },
+  "venue": "Quantum",
+  "volume": "3",
+  "pages": "205",
+  "kind": "journal-article",
+  "identifier": "10.22331/q-2019-12-02-205",
+  "url": "https://doi.org/10.22331/q-2019-12-02-205",
+  "abstract": "Despite significant overhead reductions since its first proposal, magic state distillation is often considered to be a very costly procedure that dominates the resource cost of fault-tolerant quantum computers. The goal of this work is to demonstrate that this is not true. By writing distillation circuits in a form that separates qubits that are capable of error detection from those that are not, most logical qubits used for distillation can be encoded at a very low code distance. This significantly reduces the space-time cost of distillation, as well as the number of qubits. In extreme cases, it can cost less to distill a magic state than to perform a logical Clifford gate on full-distance logical qubits."
+ },
+ "gidneyrsa": {
+  "title": "How to factor 2048 bit RSA integers in 8 hours using 20 million noisy qubits",
+  "authors": [
+   "Gidney, Craig",
+   "Ekerå, Martin"
+  ],
+  "year": 2021,
+  "dates": {
+   "published": [
+    2021,
+    4,
+    15
+   ],
+   "published-online": [
+    2021,
+    4,
+    15
+   ],
+   "issued": [
+    2021,
+    4,
+    15
+   ]
+  },
+  "venue": "Quantum",
+  "volume": "5",
+  "pages": "433",
+  "kind": "journal-article",
+  "identifier": "10.22331/q-2021-04-15-433",
+  "url": "https://doi.org/10.22331/q-2021-04-15-433",
+  "abstract": "We significantly reduce the cost of factoring integers and computing discrete logarithms in finite fields on a quantum computer by combining techniques from Shor 1994, Griffiths-Niu 1996, Zalka 2006, Fowler 2012, Ekerå-Håstad 2017, Ekerå 2017, Ekerå 2018, Gidney-Fowler 2019, Gidney 2019. We estimate the approximate cost of our construction using plausible physical assumptions for large-scale superconducting qubit platforms: a planar grid of qubits with nearest-neighbor connectivity, a characteristic physical gate error rate of 10 − 3 , a surface code cycle time of 1 microsecond, and a reaction time of 10 microseconds. We account for factors that are normally ignored such as noise, the need to make repeated attempts, and the spacetime layout of the computation. When factoring 2048 bit RSA integers, our construction's spacetime volume is a hundredfold less than comparable estimates from earlier works (Van Meter et al. 2009, Jones et al. 2010, Fowler et al. 2012, Gheorghiu et al. 2019). In the abstract circuit model (which ignores overheads from distillation, routing, and error correction) our construction uses 3 n + 0.002 n lg ⁡ n logical qubits, 0.3 n 3 + 0.0005 n 3 lg ⁡ n Toffolis, and 500 n 2 + n 2 lg ⁡ n measurement depth to factor n -bit RSA integers. We quantify the cryptographic implications of our work, both for RSA and for schemes based on the DLP in finite fields."
+ },
+ "edpc": {
+  "title": "Surface Code Compilation via Edge-Disjoint Paths",
+  "authors": [
+   "Beverland, Michael",
+   "Kliuchnikov, Vadym",
+   "Schoute, Eddie"
+  ],
+  "year": 2022,
+  "dates": {
+   "published": [
+    2022,
+    5,
+    25
+   ],
+   "published-online": [
+    2022,
+    5,
+    25
+   ],
+   "issued": [
+    2022,
+    5,
+    25
+   ]
+  },
+  "venue": "PRX Quantum",
+  "volume": "3",
+  "pages": "020342",
+  "kind": "journal-article",
+  "identifier": "10.1103/PRXQuantum.3.020342",
+  "url": "https://doi.org/10.1103/PRXQuantum.3.020342",
+  "abstract": ""
+ },
+ "delage": {
+  "title": "Distributionally Robust Optimization Under Moment Uncertainty with Application to Data-Driven Problems",
+  "authors": [
+   "Delage, Erick",
+   "Ye, Yinyu"
+  ],
+  "year": 2010,
+  "dates": {
+   "published": [
+    2010,
+    6
+   ],
+   "published-print": [
+    2010,
+    6
+   ],
+   "issued": [
+    2010,
+    6
+   ]
+  },
+  "venue": "Operations Research",
+  "volume": "58",
+  "pages": "595-612",
+  "kind": "journal-article",
+  "identifier": "10.1287/opre.1090.0741",
+  "url": "https://doi.org/10.1287/opre.1090.0741",
+  "abstract": "Stochastic programming can effectively describe many decision-making problems in uncertain environments. Unfortunately, such programs are often computationally demanding to solve. In addition, their solution can be misleading when there is ambiguity in the choice of a distribution for the random parameters. In this paper, we propose a model that describes uncertainty in both the distribution form (discrete, Gaussian, exponential, etc.) and moments (mean and covariance matrix). We demonstrate that for a wide range of cost functions the associated distributionally robust (or min-max) stochastic program can be solved efficiently. Furthermore, by deriving a new confidence region for the mean and the covariance matrix of a random vector, we provide probabilistic arguments for using our model in problems that rely heavily on historical data. These arguments are confirmed in a practical example of portfolio selection, where our framework leads to better-performing policies on the “true” distribution underlying the daily returns of financial assets."
+ },
+ "drosurvey": {
+  "title": "Distributionally Robust Optimization",
+  "authors": [
+   "Kuhn, Daniel",
+   "Shafiee, Soroosh",
+   "Wiesemann, Wolfram"
+  ],
+  "year": 2024,
+  "dates": [
+   "2024/11/04"
+  ],
+  "venue": "arXiv",
+  "publication_doi": [
+   "10.1017/S0962492924000084"
+  ],
+  "kind": "preprint",
+  "identifier": "arXiv:2411.02549",
+  "url": "https://arxiv.org/abs/2411.02549",
+  "abstract": "Abstract: Distributionally robust optimization (DRO) studies decision problems under uncertainty where the probability distribution governing the uncertain problem parameters is itself uncertain. A key component of any DRO model is its ambiguity set, that is, a family of probability distributions consistent with any available structural or statistical information. DRO seeks decisions that perform best under the worst distribution in the ambiguity set. This worst case criterion is supported by findings in psychology and neuroscience, which indicate that many decision-makers have a low tolerance for distributional ambiguity. DRO is rooted in statistics, operations research and control theory, and recent research has uncovered its deep connections to regularization techniques and adversarial training in machine learning. This survey presents the key findings of the field in a unified and self-contained manner."
+ },
+ "cosmic": {
+  "title": "Resolving catastrophic error bursts from cosmic rays in large arrays of superconducting qubits",
+  "authors": [
+   "McEwen, Matt",
+   "Faoro, Lara",
+   "Arya, Kunal",
+   "Dunsworth, Andrew",
+   "Huang, Trent",
+   "Kim, Seon",
+   "Burkett, Brian",
+   "Fowler, Austin",
+   "Arute, Frank",
+   "Bardin, Joseph C.",
+   "Bengtsson, Andreas",
+   "Bilmes, Alexander",
+   "Buckley, Bob B.",
+   "Bushnell, Nicholas",
+   "Chen, Zijun",
+   "Collins, Roberto",
+   "Demura, Sean",
+   "Derk, Alan R.",
+   "Erickson, Catherine",
+   "Giustina, Marissa",
+   "Harrington, Sean D.",
+   "Hong, Sabrina",
+   "Jeffrey, Evan",
+   "Kelly, Julian",
+   "Klimov, Paul V.",
+   "Kostritsa, Fedor",
+   "Laptev, Pavel",
+   "Locharla, Aditya",
+   "Mi, Xiao",
+   "Miao, Kevin C.",
+   "Montazeri, Shirin",
+   "Mutus, Josh",
+   "Naaman, Ofer",
+   "Neeley, Matthew",
+   "Neill, Charles",
+   "Opremcak, Alex",
+   "Quintana, Chris",
+   "Redd, Nicholas",
+   "Roushan, Pedram",
+   "Sank, Daniel",
+   "Satzinger, Kevin J.",
+   "Shvarts, Vladimir",
+   "White, Theodore",
+   "Yao, Z. Jamie",
+   "Yeh, Ping",
+   "Yoo, Juhwan",
+   "Chen, Yu",
+   "Smelyanskiy, Vadim",
+   "Martinis, John M.",
+   "Neven, Hartmut",
+   "Megrant, Anthony",
+   "Ioffe, Lev",
+   "Barends, Rami"
+  ],
+  "year": 2022,
+  "dates": {
+   "published": [
+    2021,
+    12,
+    13
+   ],
+   "published-online": [
+    2021,
+    12,
+    13
+   ],
+   "published-print": [
+    2022,
+    1
+   ],
+   "issued": [
+    2021,
+    12,
+    13
+   ]
+  },
+  "venue": "Nature Physics",
+  "volume": "18",
+  "pages": "107-111",
+  "kind": "journal-article",
+  "identifier": "10.1038/s41567-021-01432-8",
+  "url": "https://doi.org/10.1038/s41567-021-01432-8",
+  "abstract": ""
+ },
+ "multitransport": {
+  "title": "Polynomial-time algorithms for multimarginal optimal transport problems with structure",
+  "authors": [
+   "Altschuler, Jason M.",
+   "Boix-Adserà, Enric"
+  ],
+  "year": 2023,
+  "dates": {
+   "published": [
+    2022,
+    8,
+    16
+   ],
+   "published-online": [
+    2022,
+    8,
+    16
+   ],
+   "published-print": [
+    2023,
+    5
+   ],
+   "issued": [
+    2022,
+    8,
+    16
+   ]
+  },
+  "venue": "Mathematical Programming",
+  "volume": "199",
+  "pages": "1107-1178",
+  "kind": "journal-article",
+  "identifier": "10.1007/s10107-022-01868-7",
+  "url": "https://doi.org/10.1007/s10107-022-01868-7",
+  "abstract": "AbstractMultimarginal Optimal Transport (MOT) has attracted significant interest due to applications in machine learning, statistics, and the sciences. However, in most applications, the success of MOT is severely limited by a lack of efficient algorithms. Indeed, MOT in general requires exponential time in the number of marginals k and their support sizes n. This paper develops a general theory about what “structure” makes MOT solvable in $$\\mathrm {poly}(n,k)$$ poly ( n , k ) time. We develop a unified algorithmic framework for solving MOT in $$\\mathrm {poly}(n,k)$$ poly ( n , k ) time by characterizing the structure that different algorithms require in terms of simple variants of the dual feasibility oracle. This framework has several benefits. First, it enables us to show that the Sinkhorn algorithm, which is currently the most popular MOT algorithm, requires strictly more structure than other algorithms do to solve MOT in $$\\mathrm {poly}(n,k)$$ poly ( n , k ) time. Second, our framework makes it much simpler to develop $$\\mathrm {poly}(n,k)$$ poly ( n , k ) time algorithms for a given MOT problem. In particular, it is necessary and sufficient to (approximately) solve the dual feasibility oracle—which is much more amenable to standard algorithmic techniques. We illustrate this ease-of-use by developing $$\\mathrm {poly}(n,k)$$ poly ( n , k ) -time algorithms for three general classes of MOT cost structures: (1) graphical structure; (2) set-optimization structure; and (3) low-rank plus sparse structure. For structure (1), we recover the known result that Sinkhorn has $$\\mathrm {poly}(n,k)$$ poly ( n , k ) runtime; moreover, we provide the first $$\\mathrm {poly}(n,k)$$ poly ( n , k ) time algorithms for computing solutions that are exact and sparse. For structures (2)-(3), we give the first $$\\mathrm {poly}(n,k)$$ poly ( n , k ) time algorithms, even for approximate computation. Together, these three structures encompass many—if not most—current applications of MOT."
+ },
+ "markovweight": {
+  "title": "Max-Weight Achieves the Exact $[O(1/V), O(V)]$ Utility-Delay Tradeoff Under Markov Dynamics",
+  "authors": [
+   "Huang, Longbo",
+   "Neely, Michael J."
+  ],
+  "year": 2010,
+  "dates": [
+   "2010/08/01"
+  ],
+  "venue": "arXiv",
+  "publication_doi": [],
+  "kind": "preprint",
+  "identifier": "arXiv:1008.0200",
+  "url": "https://arxiv.org/abs/1008.0200",
+  "abstract": "Abstract: In this paper, we show that the Quadratic Lyapunov function based Algorithm (QLA, also known as MaxWeight or Backpressure) achieves an exact $[O(1/V), O(V)]$ utility-delay tradeoff in stochastic network optimization problems with Markovian network dynamics. Note that though the QLA algorithm has been extensively studied, most of the performance results are obtained under i.i.d. network radnomness, and it has not been formally proven that QLA achieves the exact $[O(1/V), O(V)]$ utility-delay tradeoff under Markov dynamics. Our analysis uses a combination of duality theory and a variable multi-slot Lyapunov drift argument. The variable multi-slot Lapunov drift argument here is different from previous multi-slot drift analysis, in that the slot number is a random variable corresponding to the renewal time of the network randomness. This variable multi-slot drift argument not only allows us to obtain an exact $[O(1/V), O(V)]$ tradeoff, but also allows us to state the performance of QLA in terms of explicit parameters of the network dynamic process."
+ },
+ "grover": {
+  "title": "A fast quantum mechanical algorithm for database search",
+  "authors": [
+   "Grover, Lov K."
+  ],
+  "year": 1996,
+  "dates": {
+   "published": [
+    1996
+   ],
+   "published-print": [
+    1996
+   ],
+   "issued": [
+    1996
+   ]
+  },
+  "venue": "Proceedings of the twenty-eighth annual ACM symposium on Theory of computing - STOC '96",
+  "volume": "",
+  "pages": "212-219",
+  "kind": "proceedings-article",
+  "identifier": "10.1145/237814.237866",
+  "url": "https://doi.org/10.1145/237814.237866",
+  "abstract": ""
+ },
+ "shift": {
+  "title": "Evaluating analytic gradients on quantum hardware",
+  "authors": [
+   "Schuld, Maria",
+   "Bergholm, Ville",
+   "Gogolin, Christian",
+   "Izaac, Josh",
+   "Killoran, Nathan"
+  ],
+  "year": 2019,
+  "dates": {
+   "published": [
+    2019,
+    3,
+    21
+   ],
+   "published-online": [
+    2019,
+    3,
+    21
+   ],
+   "issued": [
+    2019,
+    3,
+    21
+   ]
+  },
+  "venue": "Physical Review A",
+  "volume": "99",
+  "pages": "032331",
+  "kind": "journal-article",
+  "identifier": "10.1103/PhysRevA.99.032331",
+  "url": "https://doi.org/10.1103/PhysRevA.99.032331",
+  "abstract": ""
+ },
+ "mwupdate": {
+  "title": "The Multiplicative Weights Update Method: a Meta-Algorithm and Applications",
+  "authors": [
+   "Arora, Sanjeev",
+   "Hazan, Elad",
+   "Kale, Satyen"
+  ],
+  "year": 2012,
+  "dates": {
+   "published": [
+    2012
+   ],
+   "published-online": [
+    2012
+   ],
+   "issued": [
+    2012
+   ]
+  },
+  "venue": "Theory of Computing",
+  "volume": "8",
+  "pages": "121-164",
+  "kind": "journal-article",
+  "identifier": "10.4086/toc.2012.v008a006",
+  "url": "https://doi.org/10.4086/toc.2012.v008a006",
+  "abstract": "",
+  "publisher_url": "https://theoryofcomputing.org/articles/v008a006/"
+ },
+ "evacuation": {
+  "title": "Minimal Evacuation Times and Stability",
+  "authors": [
+   "Georgiadis, Leonidas",
+   "Paschos, Georgios S.",
+   "Libman, Lavy",
+   "Tassiulas, Leandros"
+  ],
+  "year": 2015,
+  "dates": {
+   "published": [
+    2015,
+    6
+   ],
+   "published-print": [
+    2015,
+    6
+   ],
+   "issued": [
+    2015,
+    6
+   ]
+  },
+  "venue": "IEEE/ACM Transactions on Networking",
+  "volume": "23",
+  "pages": "931-945",
+  "kind": "journal-article",
+  "identifier": "10.1109/TNET.2014.2312271",
+  "url": "https://doi.org/10.1109/TNET.2014.2312271",
+  "abstract": ""
+ },
+ "lsqecc": {
+  "title": "A High Performance Compiler for Very Large Scale Surface Code Computations",
+  "authors": [
+   "Watkins, George",
+   "Nguyen, Hoang Minh",
+   "Watkins, Keelan",
+   "Pearce, Steven",
+   "Lau, Hoi-Kwan",
+   "Paler, Alexandru"
+  ],
+  "year": 2024,
+  "dates": {
+   "published": [
+    2024,
+    5,
+    22
+   ],
+   "published-online": [
+    2024,
+    5,
+    22
+   ],
+   "issued": [
+    2024,
+    5,
+    22
+   ]
+  },
+  "venue": "Quantum",
+  "volume": "8",
+  "pages": "1354",
+  "kind": "journal-article",
+  "identifier": "10.22331/q-2024-05-22-1354",
+  "url": "https://doi.org/10.22331/q-2024-05-22-1354",
+  "abstract": "We present the first high performance compiler for very large scale quantum error correction: it translates an arbitrary quantum circuit to surface code operations based on lattice surgery. Our compiler offers an end to end error correction workflow implemented by a pluggable architecture centered around an intermediate representation of lattice surgery instructions. Moreover, the compiler supports customizable circuit layouts, can be used for quantum benchmarking and includes a quantum resource estimator. The compiler can process millions of gates using a streaming pipeline at a speed geared towards real-time operation of a physical device. We compiled within seconds 80 million logical surface code instructions, corresponding to a high precision Clifford+T implementation of the 128-qubit Quantum Fourier Transform (QFT)."
+ },
+ "betting": {
+  "title": "Estimating means of bounded random variables by betting",
+  "authors": [
+   "Waudby-Smith, Ian",
+   "Ramdas, Aaditya"
+  ],
+  "year": 2024,
+  "dates": {
+   "published": [
+    2023,
+    2,
+    16
+   ],
+   "published-online": [
+    2023,
+    2,
+    16
+   ],
+   "published-print": [
+    2024,
+    2,
+    8
+   ],
+   "issued": [
+    2023,
+    2,
+    16
+   ]
+  },
+  "venue": "Journal of the Royal Statistical Society Series B: Statistical Methodology",
+  "volume": "86",
+  "pages": "1-27",
+  "kind": "journal-article",
+  "identifier": "10.1093/jrsssb/qkad009",
+  "url": "https://doi.org/10.1093/jrsssb/qkad009",
+  "abstract": "Abstract We derive confidence intervals (CIs) and confidence sequences (CSs) for the classical problem of estimating a bounded mean. Our approach generalizes and improves on the celebrated Chernoff method, yielding the best closed-form \"empirical-Bernstein\" CSs and CIs (converging exactly to the oracle Bernstein width) as well as non-closed-form \"betting\" CSs and CIs. Our method combines new composite nonnegative (super)martingales with Ville's maximal inequality, with strong connections to testing by betting and the method of mixtures. We also show how these ideas can be extended to sampling without replacement. In all cases, our bounds are adaptive to the unknown variance, and empirically vastly outperform prior approaches, establishing a new state-of-the-art for four fundamental problems: CSs and CIs for bounded means, when sampling with and without replacement."
+ },
+ "stimtool": {
+  "title": "Stim: a fast stabilizer circuit simulator",
+  "authors": [
+   "Gidney, Craig"
+  ],
+  "year": 2021,
+  "dates": {
+   "published": [
+    2021,
+    7,
+    6
+   ],
+   "published-online": [
+    2021,
+    7,
+    6
+   ],
+   "issued": [
+    2021,
+    7,
+    6
+   ]
+  },
+  "venue": "Quantum",
+  "volume": "5",
+  "pages": "497",
+  "kind": "journal-article",
+  "identifier": "10.22331/q-2021-07-06-497",
+  "url": "https://doi.org/10.22331/q-2021-07-06-497",
+  "abstract": "This paper presents “Stim\", a fast simulator for quantum stabilizer circuits. The paper explains how Stim works and compares it to existing tools. With no foreknowledge, Stim can analyze a distance 100 surface code circuit (20 thousand qubits, 8 million gates, 1 million measurements) in 15 seconds and then begin sampling full circuit shots at a rate of 1 kHz. Stim uses a stabilizer tableau representation, similar to Aaronson and Gottesman's CHP simulator, but with three main improvements. First, Stim improves the asymptotic complexity of deterministic measurement from quadratic to linear by tracking the i n v e r s e of the circuit's stabilizer tableau. Second, Stim improves the constant factors of the algorithm by using a cache-friendly data layout and 256 bit wide SIMD instructions. Third, Stim only uses expensive stabilizer tableau simulation to create an initial reference sample. Further samples are collected in bulk by using that sample as a reference for batches of Pauli frames propagating through the circuit."
+ },
+ "sparseblossom": {
+  "title": "Sparse Blossom: correcting a million errors per core second with minimum-weight matching",
+  "authors": [
+   "Higgott, Oscar",
+   "Gidney, Craig"
+  ],
+  "year": 2025,
+  "dates": {
+   "published": [
+    2025,
+    1,
+    20
+   ],
+   "published-online": [
+    2025,
+    1,
+    20
+   ],
+   "issued": [
+    2025,
+    1,
+    20
+   ]
+  },
+  "venue": "Quantum",
+  "volume": "9",
+  "pages": "1600",
+  "kind": "journal-article",
+  "identifier": "10.22331/q-2025-01-20-1600",
+  "url": "https://doi.org/10.22331/q-2025-01-20-1600",
+  "abstract": "In this work, we introduce a fast implementation of the minimum-weight perfect matching (MWPM) decoder, the most widely used decoder for several important families of quantum error correcting codes, including surface codes. Our algorithm, which we call sparse blossom, is a variant of the blossom algorithm which directly solves the decoding problem relevant to quantum error correction. Sparse blossom avoids the need for all-to-all Dijkstra searches, common amongst MWPM decoder implementations. For 0.1% circuit-level depolarising noise, sparse blossom processes syndrome data in both X and Z bases of distance-17 surface code circuits in less than one microsecond per round of syndrome extraction on a single core, which matches the rate at which syndrome data is generated by superconducting quantum computers. Our implementation is open-source, and has been released in version 2 of the PyMatching library."
+ }
+}

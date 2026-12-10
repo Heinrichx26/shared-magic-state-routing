@@ -1,0 +1,41 @@
+{
+ "complete": true,
+ "cases": [
+  {
+   "circuit": "tiny",
+   "mode": "bus",
+   "seed": 29,
+   "epochs": 13,
+   "geometries": 2,
+   "pooled": "1",
+   "labelled": 1,
+   "synchronized": 1
+  },
+  {
+   "circuit": "mixed_8q",
+   "mode": "shared",
+   "seed": 37,
+   "epochs": 853,
+   "geometries": 19,
+   "pooled": "0",
+   "labelled": 120,
+   "synchronized": 124
+  },
+  {
+   "circuit": "multiplier_n15",
+   "mode": "bus",
+   "seed": 83,
+   "epochs": 769,
+   "geometries": 9,
+   "pooled": "1416",
+   "labelled": 1425,
+   "synchronized": 1442
+  }
+ ],
+ "totals": {
+  "pooled": "1417",
+  "labelled": "1546",
+  "synchronized": "1567"
+ },
+ "strict": 2
+}

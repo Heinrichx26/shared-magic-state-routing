@@ -1,0 +1,75 @@
+{
+  "clock": "start-indexed-renewal-v2",
+  "design_sha256": "a2fb42d2702d97b496040f2e871f6eeea117aadaffcb2eb5fafef65222a70da3",
+  "commit": "8b049079af54453c53bc96b43358a3945a4866e2",
+  "rates": [
+    0.893341064453125,
+    0.10614013671875
+  ],
+  "campaigns": 12,
+  "runs": 8,
+  "complete": true,
+  "rows": [
+    {
+      "case": 0,
+      "circuit": "search/grover3",
+      "family": "search",
+      "area": 392,
+      "t_count": 28,
+      "algorithm_steps": 156,
+      "stem": "search_grover3",
+      "source": "3dec83ba918d9a5d0744db558c28f4b5c962cdee059b2a8648661a8a8a950d37",
+      "native_sha256": "d25c34b73e7d5e17de20de115ef5b04998e02ba4362451db5d36ec9744ce9e98",
+      "routes_sha256": "b63c283155d01eb5d07c722d17949b9af82c698f2b59519801268ec41609f6b7",
+      "runs_sha256": "baec98a356bed63c530322b8ec33961bc95eb422f2f26efa47c4b7bae9480849",
+      "inventory_replays": 267,
+      "native_replays": 22
+    },
+    {
+      "case": 1,
+      "circuit": "search/grover4",
+      "family": "search",
+      "area": 630,
+      "t_count": 126,
+      "algorithm_steps": 583,
+      "stem": "search_grover4",
+      "source": "cbd1fd69f11eb8e9149cc68d26d6b050b52a6a8ab9d09f1868b9f5bae2493f1d",
+      "native_sha256": "93b19fce3d2960fe3e4af10d9f5d8110a02f64430867a8b7050988b811225829",
+      "routes_sha256": "b5addcfa6ae5d1430ca47ff4eda173c62d984c63507d9e0d13f83abf919558d9",
+      "runs_sha256": "d569e2376fb38dffa3575e86914e4a0288d2676c2b883c10306225b79efe789d",
+      "inventory_replays": 266,
+      "native_replays": 22
+    },
+    {
+      "case": 2,
+      "circuit": "search/grover5",
+      "family": "search",
+      "area": 798,
+      "t_count": 280,
+      "algorithm_steps": 1249,
+      "stem": "search_grover5",
+      "source": "c1d512a8605f1c93681290f6dc79b1e795d2c290a110d4e4bca013ca530ece42",
+      "native_sha256": "5e7632c99842b124a7ad5e3c8ea97c1f291a32f53dfd5493943a81fbb259157b",
+      "routes_sha256": "81c3a0ea2a9edf724343f14294545dcc02f0e9df10af820a194919ef2d2c92d4",
+      "runs_sha256": "8e39e47191c001e4764d72d722c3335c5c17641297cab8bbeccebba46a57b802",
+      "inventory_replays": 270,
+      "native_replays": 22
+    },
+    {
+      "case": 3,
+      "circuit": "search/grover6",
+      "family": "search",
+      "area": 1295,
+      "t_count": 588,
+      "algorithm_steps": 2479,
+      "stem": "search_grover6",
+      "source": "68c5c24f0b1728dd3601ca8450aedd8a1658adad25aa110f2dac31c8f25492f4",
+      "native_sha256": "2730b92e5d064a319514641025ef124c884f6d3b2e1f7a1be87e8c90ecc4c999",
+      "routes_sha256": "066329cfba1419498459fe1dcc2ff6990a19f9ca52536a809890e63c246ea575",
+      "runs_sha256": "9ce900cba54e285a572772ffd104b6ba9ed7a8b851daff1da6cb6ebe8d9dc9be",
+      "inventory_replays": 266,
+      "native_replays": 22
+    }
+  ],
+  "calibration_sha256": "200826fda8519f412bed3ef6294ba00ccaaaa09f0414374a56583c2cb81d12af"
+}

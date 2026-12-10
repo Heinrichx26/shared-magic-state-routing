@@ -1,0 +1,879 @@
+{
+ "complete": true,
+ "design": "Exact rational bank laws, arbitrary cross-bank coupling, independent epochs",
+ "independent_transport_checks": 12,
+ "conflicting_minima": {
+  "source_patterns": [
+   [
+    1,
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    1,
+    1,
+    1
+   ],
+   [
+    0,
+    1,
+    0,
+    0
+   ]
+  ],
+  "port_costs_by_permutation": [
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    1
+   ]
+  ],
+  "vertices_of_two_by_two_transport_polytope": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    0
+   ]
+  ]
+ },
+ "rows": [
+  {
+   "layout": "split",
+   "bank_law": "independent",
+   "seed": 0,
+   "profile": "asymmetric",
+   "rates": {
+    "marginals": "1/2",
+    "banks": "1/2",
+    "product": "3/4"
+   },
+   "left_counts": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "right_counts": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "denominator": 64,
+   "demand": [
+    1,
+    1
+   ],
+   "joint_patterns": 16,
+   "crossbank_shape": [
+    4,
+    4
+   ],
+   "certified_groups": 3,
+   "limiting": {
+    "mask": 1,
+    "cost": [
+     [
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1
+     ]
+    ],
+    "coupling": [
+     [
+      16,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      16,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      16,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      16
+     ]
+    ],
+    "left_prices": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "right_prices": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "unit_cost": 32,
+    "denominator": 64
+   }
+  },
+  {
+   "layout": "split",
+   "bank_law": "independent",
+   "seed": 0,
+   "profile": "uniform",
+   "rates": {
+    "marginals": "1/2",
+    "banks": "1/2",
+    "product": "3/4"
+   },
+   "left_counts": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "right_counts": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "denominator": 64,
+   "demand": [
+    1,
+    1
+   ],
+   "joint_patterns": 16,
+   "crossbank_shape": [
+    4,
+    4
+   ],
+   "certified_groups": 3,
+   "limiting": {
+    "mask": 1,
+    "cost": [
+     [
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1
+     ]
+    ],
+    "coupling": [
+     [
+      16,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      16,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      16,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      16
+     ]
+    ],
+    "left_prices": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "right_prices": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "unit_cost": 32,
+    "denominator": 64
+   }
+  },
+  {
+   "layout": "split",
+   "bank_law": "rotating",
+   "seed": 0,
+   "profile": "asymmetric",
+   "rates": {
+    "marginals": "1/2",
+    "banks": "1/2",
+    "product": "3/4"
+   },
+   "left_counts": [
+    0,
+    32,
+    32,
+    0
+   ],
+   "right_counts": [
+    0,
+    32,
+    32,
+    0
+   ],
+   "denominator": 64,
+   "demand": [
+    1,
+    1
+   ],
+   "joint_patterns": 16,
+   "crossbank_shape": [
+    4,
+    4
+   ],
+   "certified_groups": 3,
+   "limiting": {
+    "mask": 1,
+    "cost": [
+     [
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1
+     ]
+    ],
+    "coupling": [
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      32,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      32,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    "left_prices": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "right_prices": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "unit_cost": 32,
+    "denominator": 64
+   }
+  },
+  {
+   "layout": "split",
+   "bank_law": "rotating",
+   "seed": 0,
+   "profile": "uniform",
+   "rates": {
+    "marginals": "1/2",
+    "banks": "1/2",
+    "product": "3/4"
+   },
+   "left_counts": [
+    0,
+    32,
+    32,
+    0
+   ],
+   "right_counts": [
+    0,
+    32,
+    32,
+    0
+   ],
+   "denominator": 64,
+   "demand": [
+    1,
+    1
+   ],
+   "joint_patterns": 16,
+   "crossbank_shape": [
+    4,
+    4
+   ],
+   "certified_groups": 3,
+   "limiting": {
+    "mask": 1,
+    "cost": [
+     [
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1
+     ]
+    ],
+    "coupling": [
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      32,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      32,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    "left_prices": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "right_prices": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "unit_cost": 32,
+    "denominator": 64
+   }
+  },
+  {
+   "layout": "split",
+   "bank_law": "common",
+   "seed": 0,
+   "profile": "asymmetric",
+   "rates": {
+    "marginals": "1/2",
+    "banks": "1/2",
+    "product": "3/4"
+   },
+   "left_counts": [
+    32,
+    0,
+    0,
+    32
+   ],
+   "right_counts": [
+    32,
+    0,
+    0,
+    32
+   ],
+   "denominator": 64,
+   "demand": [
+    1,
+    1
+   ],
+   "joint_patterns": 16,
+   "crossbank_shape": [
+    4,
+    4
+   ],
+   "certified_groups": 3,
+   "limiting": {
+    "mask": 1,
+    "cost": [
+     [
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1
+     ]
+    ],
+    "coupling": [
+     [
+      32,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      32
+     ]
+    ],
+    "left_prices": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "right_prices": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "unit_cost": 32,
+    "denominator": 64
+   }
+  },
+  {
+   "layout": "split",
+   "bank_law": "common",
+   "seed": 0,
+   "profile": "uniform",
+   "rates": {
+    "marginals": "1/2",
+    "banks": "1/2",
+    "product": "3/4"
+   },
+   "left_counts": [
+    32,
+    0,
+    0,
+    32
+   ],
+   "right_counts": [
+    32,
+    0,
+    0,
+    32
+   ],
+   "denominator": 64,
+   "demand": [
+    1,
+    1
+   ],
+   "joint_patterns": 16,
+   "crossbank_shape": [
+    4,
+    4
+   ],
+   "certified_groups": 3,
+   "limiting": {
+    "mask": 1,
+    "cost": [
+     [
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1
+     ]
+    ],
+    "coupling": [
+     [
+      32,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      32
+     ]
+    ],
+    "left_prices": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "right_prices": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "unit_cost": 32,
+    "denominator": 64
+   }
+  },
+  {
+   "layout": "split",
+   "bank_law": "sampled",
+   "seed": 0,
+   "profile": "asymmetric",
+   "rates": {
+    "marginals": "15/32",
+    "banks": "15/32",
+    "product": "599/1024"
+   },
+   "left_counts": [
+    24,
+    10,
+    26,
+    4
+   ],
+   "right_counts": [
+    1,
+    49,
+    0,
+    14
+   ],
+   "denominator": 64,
+   "demand": [
+    1,
+    1
+   ],
+   "joint_patterns": 16,
+   "crossbank_shape": [
+    4,
+    4
+   ],
+   "certified_groups": 3,
+   "limiting": {
+    "mask": 1,
+    "cost": [
+     [
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1
+     ]
+    ],
+    "coupling": [
+     [
+      1,
+      23,
+      0,
+      0
+     ],
+     [
+      0,
+      10,
+      0,
+      0
+     ],
+     [
+      0,
+      16,
+      0,
+      10
+     ],
+     [
+      0,
+      0,
+      0,
+      4
+     ]
+    ],
+    "left_prices": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "right_prices": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "unit_cost": 30,
+    "denominator": 64
+   }
+  },
+  {
+   "layout": "split",
+   "bank_law": "sampled",
+   "seed": 0,
+   "profile": "uniform",
+   "rates": {
+    "marginals": "15/32",
+    "banks": "15/32",
+    "product": "599/1024"
+   },
+   "left_counts": [
+    24,
+    10,
+    26,
+    4
+   ],
+   "right_counts": [
+    1,
+    49,
+    0,
+    14
+   ],
+   "denominator": 64,
+   "demand": [
+    1,
+    1
+   ],
+   "joint_patterns": 16,
+   "crossbank_shape": [
+    4,
+    4
+   ],
+   "certified_groups": 3,
+   "limiting": {
+    "mask": 1,
+    "cost": [
+     [
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1
+     ]
+    ],
+    "coupling": [
+     [
+      1,
+      23,
+      0,
+      0
+     ],
+     [
+      0,
+      10,
+      0,
+      0
+     ],
+     [
+      0,
+      16,
+      0,
+      10
+     ],
+     [
+      0,
+      0,
+      0,
+      4
+     ]
+    ],
+    "left_prices": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "right_prices": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "unit_cost": 30,
+    "denominator": 64
+   }
+  }
+ ]
+}

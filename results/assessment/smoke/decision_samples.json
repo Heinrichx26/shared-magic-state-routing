@@ -1,0 +1,48 @@
+{
+ "complete": true,
+ "target": "1/5",
+ "candidate_sites": 6,
+ "budget": 5,
+ "rows": [
+  {
+   "samples_per_bank_per_split": 256,
+   "seed": 456701,
+   "sites": [
+    0,
+    1,
+    2,
+    4,
+    5
+   ],
+   "fitted": "653/3072",
+   "exact": "5/24",
+   "lower95": 0.16200806332221626,
+   "chosen_best": true,
+   "covers": true,
+   "certified_target": false,
+   "radial_lower95": 0.1781744396942547,
+   "radial_covers": true,
+   "radial_target": false
+  },
+  {
+   "samples_per_bank_per_split": 256,
+   "seed": 456702,
+   "sites": [
+    0,
+    1,
+    2,
+    4,
+    5
+   ],
+   "fitted": "219/1024",
+   "exact": "5/24",
+   "lower95": 0.15256795915554958,
+   "chosen_best": true,
+   "covers": true,
+   "certified_target": false,
+   "radial_lower95": 0.16873433552758801,
+   "radial_covers": true,
+   "radial_target": false
+  }
+ ]
+}

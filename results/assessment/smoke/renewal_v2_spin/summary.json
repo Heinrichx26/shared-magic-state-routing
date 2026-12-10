@@ -1,0 +1,393 @@
+{
+  "circuits": 1,
+  "deployments_per_circuit_per_scenario": 18,
+  "inventory_checks": 107,
+  "physical_checks": 23,
+  "scenarios": {
+    "independent": {
+      "total_steps": {
+        "product": 3056,
+        "bank": 3056,
+        "coverage": 3081,
+        "default": 3100,
+        "oracle": 3100
+      },
+      "model_steps": {
+        "product": 3170.824389672923,
+        "bank": 3170.824389672923,
+        "coverage": 3170.824389672923,
+        "default": 3170.824389672923,
+        "oracle": 3170.824389672923
+      },
+      "improvement_pct": {
+        "product": 0.0,
+        "bank": 0.0,
+        "coverage": -0.8180628272251411,
+        "default": -1.4397905759162333,
+        "oracle": -1.4397905759162333
+      },
+      "model_improvement_pct": {
+        "product": 0.0,
+        "bank": 0.0,
+        "coverage": 0.0,
+        "default": 0.0,
+        "oracle": 0.0
+      },
+      "interval_pct": [
+        0.0,
+        0.0
+      ],
+      "speedup": 1.0,
+      "equal_circuit_pct": 0.0,
+      "suite_saving": 0.0,
+      "calibration_steps": 4224,
+      "suite_saving_vs_default": 2.4444444444444446,
+      "suites_to_recover_cost_vs_uncalibrated_default": 1728,
+      "expected_ceiling_fraction": null,
+      "decision_agreement": 1.0,
+      "circuit_wins_ties_losses": [
+        0,
+        1,
+        0
+      ],
+      "wait_saving": 0,
+      "batch_time_saving": 0,
+      "sampling_task": {
+        "shots_per_circuit": 1024,
+        "readout_steps": 11,
+        "product": 189340.44444444444,
+        "bank": 189340.44444444444,
+        "uncalibrated_fixed": 187619.55555555556,
+        "pct_vs_product": 0.0,
+        "pct_vs_fixed": -0.9172225591267402,
+        "interval_vs_product": [
+          0.0,
+          0.0
+        ],
+        "interval_vs_fixed": [
+          -3.1744775174160855,
+          1.1561954624781823
+        ]
+      }
+    },
+    "partial": {
+      "total_steps": {
+        "product": 3346,
+        "bank": 3209,
+        "coverage": 3101,
+        "default": 3141,
+        "oracle": 3075
+      },
+      "model_steps": {
+        "product": 3177.3082880897255,
+        "bank": 3177.3082880897255,
+        "coverage": 3170.824389672923,
+        "default": 3183.792186506528,
+        "oracle": 3170.824389672923
+      },
+      "improvement_pct": {
+        "product": 0.0,
+        "bank": 4.094441123729831,
+        "coverage": 7.322175732217573,
+        "default": 6.126718469814707,
+        "oracle": 8.099222952779439
+      },
+      "model_improvement_pct": {
+        "product": 0.0,
+        "bank": 0.0,
+        "coverage": 0.2040689108169791,
+        "default": -0.2040689108169902,
+        "oracle": 0.2040689108169791
+      },
+      "interval_pct": [
+        0.0,
+        8.459401049706706
+      ],
+      "speedup": 1.0426924275475227,
+      "equal_circuit_pct": 4.094441123729831,
+      "suite_saving": 7.611111111111111,
+      "calibration_steps": 4224,
+      "suite_saving_vs_default": -3.7777777777777777,
+      "suites_to_recover_cost_vs_uncalibrated_default": null,
+      "expected_ceiling_fraction": 0.0,
+      "decision_agreement": 0.8333333333333334,
+      "circuit_wins_ties_losses": [
+        1,
+        0,
+        0
+      ],
+      "wait_saving": 133,
+      "batch_time_saving": 4,
+      "sampling_task": {
+        "shots_per_circuit": 1024,
+        "readout_steps": 11,
+        "product": 205838.22222222222,
+        "bank": 198044.44444444444,
+        "uncalibrated_fixed": 189952.0,
+        "pct_vs_product": 3.78636080978374,
+        "pct_vs_fixed": -4.260257562144343,
+        "interval_vs_product": [
+          0.0,
+          7.803488786044854
+        ],
+        "interval_vs_fixed": [
+          -12.29096989966556,
+          3.533490705222775
+        ]
+      }
+    },
+    "synchronous": {
+      "total_steps": {
+        "product": 3169,
+        "bank": 3169,
+        "coverage": 3177,
+        "default": 3245,
+        "oracle": 3196
+      },
+      "model_steps": {
+        "product": 3185.5085083732815,
+        "bank": 3185.5085083732815,
+        "coverage": 3170.824389672923,
+        "default": 3200.1926270736394,
+        "oracle": 3170.824389672923
+      },
+      "improvement_pct": {
+        "product": 0.0,
+        "bank": 0.0,
+        "coverage": -0.2524455664247416,
+        "default": -2.398232881035023,
+        "oracle": -0.8520037866834862
+      },
+      "model_improvement_pct": {
+        "product": 0.0,
+        "bank": 0.0,
+        "coverage": 0.46096623699984907,
+        "default": -0.46096623699982686,
+        "oracle": 0.46096623699984907
+      },
+      "interval_pct": [
+        0.0,
+        0.0
+      ],
+      "speedup": 1.0,
+      "equal_circuit_pct": 0.0,
+      "suite_saving": 0.0,
+      "calibration_steps": 4224,
+      "suite_saving_vs_default": 4.222222222222222,
+      "suites_to_recover_cost_vs_uncalibrated_default": 1001,
+      "expected_ceiling_fraction": 0.0,
+      "decision_agreement": 1.0,
+      "circuit_wins_ties_losses": [
+        0,
+        1,
+        0
+      ],
+      "wait_saving": 0,
+      "batch_time_saving": 0,
+      "sampling_task": {
+        "shots_per_circuit": 1024,
+        "readout_steps": 11,
+        "product": 195768.88888888888,
+        "bank": 195768.88888888888,
+        "uncalibrated_fixed": 195868.44444444444,
+        "pct_vs_product": 0.0,
+        "pct_vs_fixed": 0.05082776648271947,
+        "interval_vs_product": [
+          0.0,
+          0.0
+        ],
+        "interval_vs_fixed": [
+          -6.24040528093337,
+          5.697161752548907
+        ]
+      }
+    },
+    "protocol": {
+      "total_steps": {
+        "product": 3098,
+        "bank": 3157,
+        "coverage": 3071,
+        "default": 3095,
+        "oracle": 3032
+      },
+      "model_steps": {
+        "product": 3196.592164965884,
+        "bank": 3172.1388613766826,
+        "coverage": 3172.1388613766826,
+        "default": 3188.4410637694837,
+        "oracle": 3172.1388613766826
+      },
+      "improvement_pct": {
+        "product": 0.0,
+        "bank": -1.904454486765661,
+        "coverage": 0.8715300193673392,
+        "default": 0.09683666881858954,
+        "oracle": 2.1304067140090366
+      },
+      "model_improvement_pct": {
+        "product": 0.0,
+        "bank": 0.764980401854376,
+        "coverage": 0.764980401854376,
+        "default": 0.2549934672847809,
+        "oracle": 0.764980401854376
+      },
+      "interval_pct": [
+        -7.283090563647887,
+        3.686635944700456
+      ],
+      "speedup": 0.981311371555274,
+      "equal_circuit_pct": -1.904454486765661,
+      "suite_saving": -3.2777777777777777,
+      "calibration_steps": 4224,
+      "suite_saving_vs_default": -3.4444444444444446,
+      "suites_to_recover_cost_vs_uncalibrated_default": null,
+      "expected_ceiling_fraction": 1.0,
+      "decision_agreement": 0.3333333333333333,
+      "circuit_wins_ties_losses": [
+        0,
+        0,
+        1
+      ],
+      "wait_saving": -19,
+      "batch_time_saving": -40,
+      "sampling_task": {
+        "shots_per_circuit": 1024,
+        "readout_steps": 11,
+        "product": 191729.77777777778,
+        "bank": 195086.22222222222,
+        "uncalibrated_fixed": 187335.11111111112,
+        "pct_vs_product": -1.7506119724056024,
+        "pct_vs_fixed": -4.137564530822946,
+        "interval_vs_product": [
+          -6.705050652284816,
+          3.3834302545124983
+        ],
+        "interval_vs_fixed": [
+          -8.722187886279364,
+          0.29104477611939794
+        ]
+      }
+    },
+    "high_yield": {
+      "total_steps": {
+        "product": 2117,
+        "bank": 2117,
+        "coverage": 2101,
+        "default": 2102,
+        "oracle": 2132
+      },
+      "model_steps": {
+        "product": 2090.2027891768807,
+        "bank": 2090.2027891768807,
+        "coverage": 2087.3952606825055,
+        "default": 2089.266946345422,
+        "oracle": 2087.3952606825055
+      },
+      "improvement_pct": {
+        "product": 0.0,
+        "bank": 0.0,
+        "coverage": 0.7557864903164901,
+        "default": 0.7085498346717012,
+        "oracle": -0.7085498346717012
+      },
+      "model_improvement_pct": {
+        "product": 0.0,
+        "bank": 0.0,
+        "coverage": 0.134318474212769,
+        "default": 0.044772824737593364,
+        "oracle": 0.134318474212769
+      },
+      "interval_pct": [
+        0.0,
+        0.0
+      ],
+      "speedup": 1.0,
+      "equal_circuit_pct": 0.0,
+      "suite_saving": 0.0,
+      "calibration_steps": 4224,
+      "suite_saving_vs_default": -0.8333333333333334,
+      "suites_to_recover_cost_vs_uncalibrated_default": null,
+      "expected_ceiling_fraction": 0.0,
+      "decision_agreement": 1.0,
+      "circuit_wins_ties_losses": [
+        0,
+        1,
+        0
+      ],
+      "wait_saving": 0,
+      "batch_time_saving": 0,
+      "sampling_task": {
+        "shots_per_circuit": 1024,
+        "readout_steps": 11,
+        "product": 135921.77777777778,
+        "bank": 135921.77777777778,
+        "uncalibrated_fixed": 130844.44444444444,
+        "pct_vs_product": 0.0,
+        "pct_vs_fixed": -3.8804347826087104,
+        "interval_vs_product": [
+          0.0,
+          0.0
+        ],
+        "interval_vs_fixed": [
+          -4.447585906916052,
+          -3.3137766188613638
+        ]
+      }
+    }
+  },
+  "circuits_detail": [
+    {
+      "name": "spin/ising_4_2",
+      "t_count": 14,
+      "area": 399,
+      "scenarios": {
+        "independent": {
+          "product": 169.77777777777777,
+          "bank": 169.77777777777777,
+          "pct": 0.0,
+          "interval_pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "partial": {
+          "product": 185.88888888888889,
+          "bank": 178.27777777777777,
+          "pct": 4.094441123729831,
+          "interval_pct": [
+            0.0,
+            8.459401049706706
+          ]
+        },
+        "synchronous": {
+          "product": 176.05555555555554,
+          "bank": 176.05555555555554,
+          "pct": 0.0,
+          "interval_pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "protocol": {
+          "product": 172.11111111111111,
+          "bank": 175.38888888888889,
+          "pct": -1.904454486765661,
+          "interval_pct": [
+            -7.283090563647887,
+            3.686635944700456
+          ]
+        },
+        "high_yield": {
+          "product": 117.61111111111111,
+          "bank": 117.61111111111111,
+          "pct": 0.0,
+          "interval_pct": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  ],
+  "mean_signed_replay_minus_model_steps_all_pairs": -1.4964875559406923
+}

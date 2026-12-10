@@ -1,0 +1,559 @@
+{
+ "complete": true,
+ "description": "Finite-state stationary Markov supply with unchanged one-epoch bank histograms",
+ "frames": 4096,
+ "persistence": [
+  0.0,
+  0.9
+ ],
+ "checkpoints": [
+  1024,
+  2048,
+  4096
+ ],
+ "right_ports": [
+  3,
+  4,
+  5
+ ],
+ "stationary_bank_pattern_probabilities": [
+  [
+   0.125,
+   0.125,
+   0.125,
+   0.125,
+   0.125,
+   0.125,
+   0.125,
+   0.125
+  ],
+  [
+   0.125,
+   0.125,
+   0.125,
+   0.125,
+   0.125,
+   0.125,
+   0.125,
+   0.125
+  ]
+ ],
+ "exact_capacity_factors": {
+  "independent": {
+   "certified": "5/24",
+   "product_tie": "5/24"
+  },
+  "bottleneck": {
+   "certified": "5/24",
+   "product_tie": "7/36"
+  }
+ },
+ "groups": [
+  {
+   "law": "independent",
+   "persistence": 0.0,
+   "layout": "certified",
+   "exact_capacity_factor": "5/24",
+   "endpoint_backlog_median": 34.5,
+   "endpoint_backlog_q25": 31.25,
+   "endpoint_backlog_q75": 37.75,
+   "endpoint_backlog_max": 41,
+   "runs": 2
+  },
+  {
+   "law": "independent",
+   "persistence": 0.0,
+   "layout": "product_tie",
+   "exact_capacity_factor": "5/24",
+   "endpoint_backlog_median": 39.5,
+   "endpoint_backlog_q25": 30.75,
+   "endpoint_backlog_q75": 48.25,
+   "endpoint_backlog_max": 57,
+   "runs": 2
+  },
+  {
+   "law": "independent",
+   "persistence": 0.0,
+   "contrast": "product_tie minus certified",
+   "paired_endpoint_backlog_difference_median": 5.0,
+   "paired_bootstrap_95_interval": [
+    -6.0,
+    16.0
+   ],
+   "positive_pairs": 1,
+   "runs": 2
+  },
+  {
+   "law": "independent",
+   "persistence": 0.9,
+   "layout": "certified",
+   "exact_capacity_factor": "5/24",
+   "endpoint_backlog_median": 213.0,
+   "endpoint_backlog_q25": 143.5,
+   "endpoint_backlog_q75": 282.5,
+   "endpoint_backlog_max": 352,
+   "runs": 2
+  },
+  {
+   "law": "independent",
+   "persistence": 0.9,
+   "layout": "product_tie",
+   "exact_capacity_factor": "5/24",
+   "endpoint_backlog_median": 224.5,
+   "endpoint_backlog_q25": 150.75,
+   "endpoint_backlog_q75": 298.25,
+   "endpoint_backlog_max": 372,
+   "runs": 2
+  },
+  {
+   "law": "independent",
+   "persistence": 0.9,
+   "contrast": "product_tie minus certified",
+   "paired_endpoint_backlog_difference_median": 11.5,
+   "paired_bootstrap_95_interval": [
+    3.0,
+    20.0
+   ],
+   "positive_pairs": 2,
+   "runs": 2
+  },
+  {
+   "law": "bottleneck",
+   "persistence": 0.0,
+   "layout": "certified",
+   "exact_capacity_factor": "5/24",
+   "endpoint_backlog_median": 15.5,
+   "endpoint_backlog_q25": 11.75,
+   "endpoint_backlog_q75": 19.25,
+   "endpoint_backlog_max": 23,
+   "runs": 2
+  },
+  {
+   "law": "bottleneck",
+   "persistence": 0.0,
+   "layout": "product_tie",
+   "exact_capacity_factor": "7/36",
+   "endpoint_backlog_median": 304.5,
+   "endpoint_backlog_q25": 293.75,
+   "endpoint_backlog_q75": 315.25,
+   "endpoint_backlog_max": 326,
+   "runs": 2
+  },
+  {
+   "law": "bottleneck",
+   "persistence": 0.0,
+   "contrast": "product_tie minus certified",
+   "paired_endpoint_backlog_difference_median": 289.0,
+   "paired_bootstrap_95_interval": [
+    260.0,
+    318.0
+   ],
+   "positive_pairs": 2,
+   "runs": 2
+  },
+  {
+   "law": "bottleneck",
+   "persistence": 0.9,
+   "layout": "certified",
+   "exact_capacity_factor": "5/24",
+   "endpoint_backlog_median": 95.5,
+   "endpoint_backlog_q25": 81.75,
+   "endpoint_backlog_q75": 109.25,
+   "endpoint_backlog_max": 123,
+   "runs": 2
+  },
+  {
+   "law": "bottleneck",
+   "persistence": 0.9,
+   "layout": "product_tie",
+   "exact_capacity_factor": "7/36",
+   "endpoint_backlog_median": 280.5,
+   "endpoint_backlog_q25": 209.75,
+   "endpoint_backlog_q75": 351.25,
+   "endpoint_backlog_max": 422,
+   "runs": 2
+  },
+  {
+   "law": "bottleneck",
+   "persistence": 0.9,
+   "contrast": "product_tie minus certified",
+   "paired_endpoint_backlog_difference_median": 185.0,
+   "paired_bootstrap_95_interval": [
+    16.0,
+    354.0
+   ],
+   "positive_pairs": 2,
+   "runs": 2
+  }
+ ],
+ "rows": [
+  {
+   "law": "independent",
+   "persistence": 0.0,
+   "seed": 801283,
+   "layout": "certified",
+   "frames": 4096,
+   "capacity_factor": "5/24",
+   "right_port_net_input": [
+    -11,
+    -79,
+    -189
+   ],
+   "backlog": [
+    45,
+    16,
+    41
+   ],
+   "offered": [
+    2504,
+    4958,
+    9909
+   ]
+  },
+  {
+   "law": "independent",
+   "persistence": 0.0,
+   "seed": 801283,
+   "layout": "product_tie",
+   "frames": 4096,
+   "capacity_factor": "5/24",
+   "right_port_net_input": [
+    -31,
+    -93,
+    -201
+   ],
+   "backlog": [
+    38,
+    24,
+    57
+   ],
+   "offered": [
+    2504,
+    4958,
+    9909
+   ]
+  },
+  {
+   "law": "independent",
+   "persistence": 0.0,
+   "seed": 801284,
+   "layout": "certified",
+   "frames": 4096,
+   "capacity_factor": "5/24",
+   "right_port_net_input": [
+    -83,
+    -218,
+    -312
+   ],
+   "backlog": [
+    8,
+    8,
+    28
+   ],
+   "offered": [
+    2445,
+    4855,
+    9710
+   ]
+  },
+  {
+   "law": "independent",
+   "persistence": 0.0,
+   "seed": 801284,
+   "layout": "product_tie",
+   "frames": 4096,
+   "capacity_factor": "5/24",
+   "right_port_net_input": [
+    -84,
+    -233,
+    -328
+   ],
+   "backlog": [
+    8,
+    7,
+    22
+   ],
+   "offered": [
+    2445,
+    4855,
+    9710
+   ]
+  },
+  {
+   "law": "independent",
+   "persistence": 0.9,
+   "seed": 801283,
+   "layout": "certified",
+   "frames": 4096,
+   "capacity_factor": "5/24",
+   "right_port_net_input": [
+    19,
+    49,
+    120
+   ],
+   "backlog": [
+    298,
+    332,
+    352
+   ],
+   "offered": [
+    2504,
+    4958,
+    9909
+   ]
+  },
+  {
+   "law": "independent",
+   "persistence": 0.9,
+   "seed": 801283,
+   "layout": "product_tie",
+   "frames": 4096,
+   "capacity_factor": "5/24",
+   "right_port_net_input": [
+    31,
+    151,
+    207
+   ],
+   "backlog": [
+    245,
+    368,
+    372
+   ],
+   "offered": [
+    2504,
+    4958,
+    9909
+   ]
+  },
+  {
+   "law": "independent",
+   "persistence": 0.9,
+   "seed": 801284,
+   "layout": "certified",
+   "frames": 4096,
+   "capacity_factor": "5/24",
+   "right_port_net_input": [
+    -169,
+    -360,
+    -525
+   ],
+   "backlog": [
+    57,
+    3,
+    74
+   ],
+   "offered": [
+    2445,
+    4855,
+    9710
+   ]
+  },
+  {
+   "law": "independent",
+   "persistence": 0.9,
+   "seed": 801284,
+   "layout": "product_tie",
+   "frames": 4096,
+   "capacity_factor": "5/24",
+   "right_port_net_input": [
+    -194,
+    -381,
+    -527
+   ],
+   "backlog": [
+    49,
+    2,
+    77
+   ],
+   "offered": [
+    2445,
+    4855,
+    9710
+   ]
+  },
+  {
+   "law": "bottleneck",
+   "persistence": 0.0,
+   "seed": 801283,
+   "layout": "certified",
+   "frames": 4096,
+   "capacity_factor": "5/24",
+   "right_port_net_input": [
+    20,
+    -19,
+    -211
+   ],
+   "backlog": [
+    62,
+    48,
+    8
+   ],
+   "offered": [
+    2504,
+    4958,
+    9909
+   ]
+  },
+  {
+   "law": "bottleneck",
+   "persistence": 0.0,
+   "seed": 801283,
+   "layout": "product_tie",
+   "frames": 4096,
+   "capacity_factor": "7/36",
+   "right_port_net_input": [
+    143,
+    255,
+    323
+   ],
+   "backlog": [
+    152,
+    264,
+    326
+   ],
+   "offered": [
+    2504,
+    4958,
+    9909
+   ]
+  },
+  {
+   "law": "bottleneck",
+   "persistence": 0.0,
+   "seed": 801284,
+   "layout": "certified",
+   "frames": 4096,
+   "capacity_factor": "5/24",
+   "right_port_net_input": [
+    -56,
+    -153,
+    -221
+   ],
+   "backlog": [
+    13,
+    6,
+    23
+   ],
+   "offered": [
+    2445,
+    4855,
+    9710
+   ]
+  },
+  {
+   "law": "bottleneck",
+   "persistence": 0.0,
+   "seed": 801284,
+   "layout": "product_tie",
+   "frames": 4096,
+   "capacity_factor": "7/36",
+   "right_port_net_input": [
+    79,
+    91,
+    280
+   ],
+   "backlog": [
+    82,
+    95,
+    283
+   ],
+   "offered": [
+    2445,
+    4855,
+    9710
+   ]
+  },
+  {
+   "law": "bottleneck",
+   "persistence": 0.9,
+   "seed": 801283,
+   "layout": "certified",
+   "frames": 4096,
+   "capacity_factor": "5/24",
+   "right_port_net_input": [
+    112,
+    15,
+    -132
+   ],
+   "backlog": [
+    359,
+    266,
+    68
+   ],
+   "offered": [
+    2504,
+    4958,
+    9909
+   ]
+  },
+  {
+   "law": "bottleneck",
+   "persistence": 0.9,
+   "seed": 801283,
+   "layout": "product_tie",
+   "frames": 4096,
+   "capacity_factor": "7/36",
+   "right_port_net_input": [
+    236,
+    357,
+    378
+   ],
+   "backlog": [
+    289,
+    398,
+    422
+   ],
+   "offered": [
+    2504,
+    4958,
+    9909
+   ]
+  },
+  {
+   "law": "bottleneck",
+   "persistence": 0.9,
+   "seed": 801284,
+   "layout": "certified",
+   "frames": 4096,
+   "capacity_factor": "5/24",
+   "right_port_net_input": [
+    28,
+    -164,
+    -339
+   ],
+   "backlog": [
+    148,
+    3,
+    123
+   ],
+   "offered": [
+    2445,
+    4855,
+    9710
+   ]
+  },
+  {
+   "law": "bottleneck",
+   "persistence": 0.9,
+   "seed": 801284,
+   "layout": "product_tie",
+   "frames": 4096,
+   "capacity_factor": "7/36",
+   "right_port_net_input": [
+    177,
+    94,
+    94
+   ],
+   "backlog": [
+    229,
+    136,
+    139
+   ],
+   "offered": [
+    2445,
+    4855,
+    9710
+   ]
+  }
+ ]
+}

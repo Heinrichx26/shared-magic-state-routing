@@ -1,0 +1,42 @@
+{
+  "commit": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+  "source": "https://github.com/pnnl/QASMBench",
+  "files": [
+    {
+      "path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/pnnl/QASMBench/357b942396d5c2b7cbc1c229c585a6ef5ccaebac/LICENSE",
+      "sha256": "3ba843379e9d16d4cc80e971f530c20053afbbb8da94de3c5e945d3212d91cd3",
+      "file": "LICENSE"
+    },
+    {
+      "path": "small/toffoli_n3/toffoli_n3.qasm",
+      "url": "https://raw.githubusercontent.com/pnnl/QASMBench/357b942396d5c2b7cbc1c229c585a6ef5ccaebac/small/toffoli_n3/toffoli_n3.qasm",
+      "sha256": "3cd72f83491b25a3c7c94fa826f85fe13f1af28079268b2c34e144299380968f",
+      "file": "toffoli_n3.qasm"
+    },
+    {
+      "path": "small/adder_n4/adder_n4.qasm",
+      "url": "https://raw.githubusercontent.com/pnnl/QASMBench/357b942396d5c2b7cbc1c229c585a6ef5ccaebac/small/adder_n4/adder_n4.qasm",
+      "sha256": "30f0be9eb50d37ab2de7c87676e32ff7c66bc67eff32dfeafa0cf69951d92438",
+      "file": "adder_n4.qasm"
+    },
+    {
+      "path": "medium/multiplier_n15/multiplier_n15.qasm",
+      "url": "https://raw.githubusercontent.com/pnnl/QASMBench/357b942396d5c2b7cbc1c229c585a6ef5ccaebac/medium/multiplier_n15/multiplier_n15.qasm",
+      "sha256": "e8ad585e5be09f96dd60f7495bd649562c6c05f8bf5d8a416b85a9d834e7eab8",
+      "file": "multiplier_n15.qasm"
+    },
+    {
+      "path": "medium/multiply_n13/multiply_n13.qasm",
+      "url": "https://raw.githubusercontent.com/pnnl/QASMBench/357b942396d5c2b7cbc1c229c585a6ef5ccaebac/medium/multiply_n13/multiply_n13.qasm",
+      "sha256": "6d00a50a97f2224ddbb993ed3d82b1928cc1397997fc0347296d7fc42d731755",
+      "file": "multiply_n13.qasm"
+    },
+    {
+      "path": "medium/bigadder_n18/bigadder_n18.qasm",
+      "url": "https://raw.githubusercontent.com/pnnl/QASMBench/357b942396d5c2b7cbc1c229c585a6ef5ccaebac/medium/bigadder_n18/bigadder_n18.qasm",
+      "sha256": "097ac44672d0bb9696cd77e561bc094a661f45fa84762373df840efddac4d094",
+      "file": "bigadder_n18.qasm"
+    }
+  ]
+}

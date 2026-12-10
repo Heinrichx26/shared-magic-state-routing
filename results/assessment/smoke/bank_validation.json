@@ -1,0 +1,880 @@
+{
+ "complete": true,
+ "sharpness": [
+  {
+   "outputs": 2,
+   "marginal_rate": "1/2",
+   "bank_rate": "1",
+   "factor": 2
+  },
+  {
+   "outputs": 4,
+   "marginal_rate": "1/4",
+   "bank_rate": "1",
+   "factor": 4
+  }
+ ],
+ "finite_sample": [
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 128,
+   "seed": 71203,
+   "exact": 0.20833333333333334,
+   "point": 0.21788194444444445,
+   "lower95": 0.15089777227474707,
+   "covers": true
+  },
+  {
+   "layout": "two1",
+   "law": "independent",
+   "marginal": "1/6",
+   "samples_per_bank_per_split": 128,
+   "seed": 71204,
+   "exact": 0.20833333333333334,
+   "point": 0.20225694444444445,
+   "lower95": 0.15350193894141373,
+   "covers": true
+  }
+ ],
+ "enabled_factory_frontier": [
+  {
+   "count": 0,
+   "choices": [
+    {
+     "sites": [],
+     "rates": {
+      "marginals": "0",
+      "banks": "0",
+      "product": "0"
+     }
+    }
+   ],
+   "frontier": {
+    "marginals": "0",
+    "banks": "0",
+    "product": "0"
+   }
+  },
+  {
+   "count": 1,
+   "choices": [
+    {
+     "sites": [
+      0
+     ],
+     "rates": {
+      "marginals": "1/24",
+      "banks": "1/24",
+      "product": "1/24"
+     }
+    },
+    {
+     "sites": [
+      1
+     ],
+     "rates": {
+      "marginals": "1/24",
+      "banks": "1/24",
+      "product": "1/24"
+     }
+    },
+    {
+     "sites": [
+      2
+     ],
+     "rates": {
+      "marginals": "1/24",
+      "banks": "1/24",
+      "product": "1/24"
+     }
+    },
+    {
+     "sites": [
+      3
+     ],
+     "rates": {
+      "marginals": "1/24",
+      "banks": "1/24",
+      "product": "1/24"
+     }
+    },
+    {
+     "sites": [
+      4
+     ],
+     "rates": {
+      "marginals": "1/24",
+      "banks": "1/24",
+      "product": "1/24"
+     }
+    },
+    {
+     "sites": [
+      5
+     ],
+     "rates": {
+      "marginals": "1/24",
+      "banks": "1/24",
+      "product": "1/24"
+     }
+    }
+   ],
+   "frontier": {
+    "marginals": "1/24",
+    "banks": "1/24",
+    "product": "1/24"
+   }
+  },
+  {
+   "count": 2,
+   "choices": [
+    {
+     "sites": [
+      0,
+      1
+     ],
+     "rates": {
+      "marginals": "1/18",
+      "banks": "1/12",
+      "product": "1/12"
+     }
+    },
+    {
+     "sites": [
+      0,
+      2
+     ],
+     "rates": {
+      "marginals": "1/18",
+      "banks": "1/12",
+      "product": "1/12"
+     }
+    },
+    {
+     "sites": [
+      0,
+      3
+     ],
+     "rates": {
+      "marginals": "1/18",
+      "banks": "1/18",
+      "product": "1/12"
+     }
+    },
+    {
+     "sites": [
+      0,
+      4
+     ],
+     "rates": {
+      "marginals": "1/12",
+      "banks": "1/12",
+      "product": "1/12"
+     }
+    },
+    {
+     "sites": [
+      0,
+      5
+     ],
+     "rates": {
+      "marginals": "1/12",
+      "banks": "1/12",
+      "product": "1/12"
+     }
+    },
+    {
+     "sites": [
+      1,
+      2
+     ],
+     "rates": {
+      "marginals": "1/18",
+      "banks": "1/12",
+      "product": "1/12"
+     }
+    },
+    {
+     "sites": [
+      1,
+      3
+     ],
+     "rates": {
+      "marginals": "1/18",
+      "banks": "1/18",
+      "product": "1/12"
+     }
+    },
+    {
+     "sites": [
+      1,
+      4
+     ],
+     "rates": {
+      "marginals": "1/12",
+      "banks": "1/12",
+      "product": "1/12"
+     }
+    },
+    {
+     "sites": [
+      1,
+      5
+     ],
+     "rates": {
+      "marginals": "1/12",
+      "banks": "1/12",
+      "product": "1/12"
+     }
+    },
+    {
+     "sites": [
+      2,
+      3
+     ],
+     "rates": {
+      "marginals": "1/18",
+      "banks": "1/18",
+      "product": "1/12"
+     }
+    },
+    {
+     "sites": [
+      2,
+      4
+     ],
+     "rates": {
+      "marginals": "1/12",
+      "banks": "1/12",
+      "product": "1/12"
+     }
+    },
+    {
+     "sites": [
+      2,
+      5
+     ],
+     "rates": {
+      "marginals": "1/12",
+      "banks": "1/12",
+      "product": "1/12"
+     }
+    },
+    {
+     "sites": [
+      3,
+      4
+     ],
+     "rates": {
+      "marginals": "1/12",
+      "banks": "1/12",
+      "product": "1/12"
+     }
+    },
+    {
+     "sites": [
+      3,
+      5
+     ],
+     "rates": {
+      "marginals": "1/12",
+      "banks": "1/12",
+      "product": "1/12"
+     }
+    },
+    {
+     "sites": [
+      4,
+      5
+     ],
+     "rates": {
+      "marginals": "1/12",
+      "banks": "1/12",
+      "product": "1/12"
+     }
+    }
+   ],
+   "frontier": {
+    "marginals": "1/12",
+    "banks": "1/12",
+    "product": "1/12"
+   }
+  },
+  {
+   "count": 3,
+   "choices": [
+    {
+     "sites": [
+      0,
+      1,
+      2
+     ],
+     "rates": {
+      "marginals": "1/18",
+      "banks": "7/72",
+      "product": "7/72"
+     }
+    },
+    {
+     "sites": [
+      0,
+      1,
+      3
+     ],
+     "rates": {
+      "marginals": "1/18",
+      "banks": "1/12",
+      "product": "7/72"
+     }
+    },
+    {
+     "sites": [
+      0,
+      1,
+      4
+     ],
+     "rates": {
+      "marginals": "1/9",
+      "banks": "1/8",
+      "product": "1/8"
+     }
+    },
+    {
+     "sites": [
+      0,
+      1,
+      5
+     ],
+     "rates": {
+      "marginals": "1/9",
+      "banks": "1/8",
+      "product": "1/8"
+     }
+    },
+    {
+     "sites": [
+      0,
+      2,
+      3
+     ],
+     "rates": {
+      "marginals": "1/18",
+      "banks": "1/12",
+      "product": "7/72"
+     }
+    },
+    {
+     "sites": [
+      0,
+      2,
+      4
+     ],
+     "rates": {
+      "marginals": "1/9",
+      "banks": "1/8",
+      "product": "1/8"
+     }
+    },
+    {
+     "sites": [
+      0,
+      2,
+      5
+     ],
+     "rates": {
+      "marginals": "1/9",
+      "banks": "1/8",
+      "product": "1/8"
+     }
+    },
+    {
+     "sites": [
+      0,
+      3,
+      4
+     ],
+     "rates": {
+      "marginals": "1/9",
+      "banks": "1/9",
+      "product": "1/8"
+     }
+    },
+    {
+     "sites": [
+      0,
+      3,
+      5
+     ],
+     "rates": {
+      "marginals": "1/9",
+      "banks": "1/9",
+      "product": "1/8"
+     }
+    },
+    {
+     "sites": [
+      0,
+      4,
+      5
+     ],
+     "rates": {
+      "marginals": "1/8",
+      "banks": "1/8",
+      "product": "1/8"
+     }
+    },
+    {
+     "sites": [
+      1,
+      2,
+      3
+     ],
+     "rates": {
+      "marginals": "1/18",
+      "banks": "1/12",
+      "product": "7/72"
+     }
+    },
+    {
+     "sites": [
+      1,
+      2,
+      4
+     ],
+     "rates": {
+      "marginals": "1/9",
+      "banks": "1/8",
+      "product": "1/8"
+     }
+    },
+    {
+     "sites": [
+      1,
+      2,
+      5
+     ],
+     "rates": {
+      "marginals": "1/9",
+      "banks": "1/8",
+      "product": "1/8"
+     }
+    },
+    {
+     "sites": [
+      1,
+      3,
+      4
+     ],
+     "rates": {
+      "marginals": "1/9",
+      "banks": "1/9",
+      "product": "1/8"
+     }
+    },
+    {
+     "sites": [
+      1,
+      3,
+      5
+     ],
+     "rates": {
+      "marginals": "1/9",
+      "banks": "1/9",
+      "product": "1/8"
+     }
+    },
+    {
+     "sites": [
+      1,
+      4,
+      5
+     ],
+     "rates": {
+      "marginals": "1/8",
+      "banks": "1/8",
+      "product": "1/8"
+     }
+    },
+    {
+     "sites": [
+      2,
+      3,
+      4
+     ],
+     "rates": {
+      "marginals": "1/9",
+      "banks": "1/9",
+      "product": "1/8"
+     }
+    },
+    {
+     "sites": [
+      2,
+      3,
+      5
+     ],
+     "rates": {
+      "marginals": "1/9",
+      "banks": "1/9",
+      "product": "1/8"
+     }
+    },
+    {
+     "sites": [
+      2,
+      4,
+      5
+     ],
+     "rates": {
+      "marginals": "1/8",
+      "banks": "1/8",
+      "product": "1/8"
+     }
+    },
+    {
+     "sites": [
+      3,
+      4,
+      5
+     ],
+     "rates": {
+      "marginals": "1/8",
+      "banks": "1/8",
+      "product": "1/8"
+     }
+    }
+   ],
+   "frontier": {
+    "marginals": "1/8",
+    "banks": "1/8",
+    "product": "1/8"
+   }
+  },
+  {
+   "count": 4,
+   "choices": [
+    {
+     "sites": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "rates": {
+      "marginals": "1/18",
+      "banks": "7/72",
+      "product": "5/48"
+     }
+    },
+    {
+     "sites": [
+      0,
+      1,
+      2,
+      4
+     ],
+     "rates": {
+      "marginals": "1/9",
+      "banks": "11/72",
+      "product": "11/72"
+     }
+    },
+    {
+     "sites": [
+      0,
+      1,
+      2,
+      5
+     ],
+     "rates": {
+      "marginals": "1/9",
+      "banks": "11/72",
+      "product": "11/72"
+     }
+    },
+    {
+     "sites": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "rates": {
+      "marginals": "1/9",
+      "banks": "5/36",
+      "product": "11/72"
+     }
+    },
+    {
+     "sites": [
+      0,
+      1,
+      3,
+      5
+     ],
+     "rates": {
+      "marginals": "1/9",
+      "banks": "5/36",
+      "product": "11/72"
+     }
+    },
+    {
+     "sites": [
+      0,
+      1,
+      4,
+      5
+     ],
+     "rates": {
+      "marginals": "1/6",
+      "banks": "1/6",
+      "product": "1/6"
+     }
+    },
+    {
+     "sites": [
+      0,
+      2,
+      3,
+      4
+     ],
+     "rates": {
+      "marginals": "1/9",
+      "banks": "5/36",
+      "product": "11/72"
+     }
+    },
+    {
+     "sites": [
+      0,
+      2,
+      3,
+      5
+     ],
+     "rates": {
+      "marginals": "1/9",
+      "banks": "5/36",
+      "product": "11/72"
+     }
+    },
+    {
+     "sites": [
+      0,
+      2,
+      4,
+      5
+     ],
+     "rates": {
+      "marginals": "1/6",
+      "banks": "1/6",
+      "product": "1/6"
+     }
+    },
+    {
+     "sites": [
+      0,
+      3,
+      4,
+      5
+     ],
+     "rates": {
+      "marginals": "1/6",
+      "banks": "1/6",
+      "product": "1/6"
+     }
+    },
+    {
+     "sites": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "rates": {
+      "marginals": "1/9",
+      "banks": "5/36",
+      "product": "11/72"
+     }
+    },
+    {
+     "sites": [
+      1,
+      2,
+      3,
+      5
+     ],
+     "rates": {
+      "marginals": "1/9",
+      "banks": "5/36",
+      "product": "11/72"
+     }
+    },
+    {
+     "sites": [
+      1,
+      2,
+      4,
+      5
+     ],
+     "rates": {
+      "marginals": "1/6",
+      "banks": "1/6",
+      "product": "1/6"
+     }
+    },
+    {
+     "sites": [
+      1,
+      3,
+      4,
+      5
+     ],
+     "rates": {
+      "marginals": "1/6",
+      "banks": "1/6",
+      "product": "1/6"
+     }
+    },
+    {
+     "sites": [
+      2,
+      3,
+      4,
+      5
+     ],
+     "rates": {
+      "marginals": "1/6",
+      "banks": "1/6",
+      "product": "1/6"
+     }
+    }
+   ],
+   "frontier": {
+    "marginals": "1/6",
+    "banks": "1/6",
+    "product": "1/6"
+   }
+  },
+  {
+   "count": 5,
+   "choices": [
+    {
+     "sites": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "rates": {
+      "marginals": "1/9",
+      "banks": "11/72",
+      "product": "23/144"
+     }
+    },
+    {
+     "sites": [
+      0,
+      1,
+      2,
+      3,
+      5
+     ],
+     "rates": {
+      "marginals": "1/9",
+      "banks": "11/72",
+      "product": "23/144"
+     }
+    },
+    {
+     "sites": [
+      0,
+      1,
+      2,
+      4,
+      5
+     ],
+     "rates": {
+      "marginals": "1/6",
+      "banks": "5/24",
+      "product": "5/24"
+     }
+    },
+    {
+     "sites": [
+      0,
+      1,
+      3,
+      4,
+      5
+     ],
+     "rates": {
+      "marginals": "1/6",
+      "banks": "7/36",
+      "product": "5/24"
+     }
+    },
+    {
+     "sites": [
+      0,
+      2,
+      3,
+      4,
+      5
+     ],
+     "rates": {
+      "marginals": "1/6",
+      "banks": "7/36",
+      "product": "5/24"
+     }
+    },
+    {
+     "sites": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "rates": {
+      "marginals": "1/6",
+      "banks": "7/36",
+      "product": "5/24"
+     }
+    }
+   ],
+   "frontier": {
+    "marginals": "1/6",
+    "banks": "5/24",
+    "product": "5/24"
+   }
+  },
+  {
+   "count": 6,
+   "choices": [
+    {
+     "sites": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "rates": {
+      "marginals": "1/6",
+      "banks": "5/24",
+      "product": "31/144"
+     }
+    }
+   ],
+   "frontier": {
+    "marginals": "1/6",
+    "banks": "5/24",
+    "product": "31/144"
+   }
+  }
+ ]
+}
