@@ -255,6 +255,27 @@ def memory_savings(data):
     store(chart,'phase-memory')
 
 
+def mesh_time(data):
+    sizes = [8,16,32,64]
+    times = []
+    for size in sizes:
+        cohort = [row for row in data['records'] if row['width']==160 and row['size']==size]
+        assert len(cohort)==12
+        duration = np.array([row['runs'] for row in cohort])[:,:,:,0].mean(1)
+        times.append(100*(1-duration[:,6:7]/duration[:,[0,4]]).mean(0))
+    chart,axis = plt.subplots(figsize=(3.27,1.96))
+    chart.subplots_adjust(left=.19,right=.966,bottom=.24,top=.82)
+    grid(axis,'y')
+    axis.set_xticks(range(4),sizes)
+    axis.set(xlim=(-.13,3.12),ylim=(0,24),yticks=[0,5,10,15,20],xlabel='Processors',ylabel='Time saved (%)')
+    for column,shade,symbol,style,label in [(0,AMBER,'s','--','Delivery when due'),(1,BLUE,'o','-','Refined load rule')]:
+        axis.plot(range(4),np.array(times)[:,column],color=shade,ls=style,marker=symbol,ms=4.3,mew=1.0,
+                  mfc='white' if column==0 else shade,lw=1.33,label=label,clip_on=False)
+    axis.legend(loc='lower center',bbox_to_anchor=(.44,1.005),frameon=False,ncol=3,fontsize=7.2,
+                columnspacing=.86,handlelength=1.7,handletextpad=.38,borderaxespad=0)
+    store(chart,'mesh-time')
+
+
 def build():
     TARGET.mkdir(parents=True,exist_ok=True)
     data = records('request_study')
@@ -268,6 +289,7 @@ def build():
     phase_comparisons(records('phase_service'))
     circuit_times(records('phase_pipeline'))
     memory_savings(records('phase_interval_study'))
+    mesh_time(records('mesh_study'))
 
 
 if __name__=='__main__':

@@ -19,6 +19,7 @@ RELEASE = 122880
 
 def circuit_clock(name,local):
     library = json.loads((DATA/'rotations.json').read_bytes())
+    assert library['pi/4']=='t' and library['-pi/4']=='d'
     lengths = []
     gaps = []
     words = []

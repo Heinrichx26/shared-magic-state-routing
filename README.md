@@ -6,7 +6,9 @@ This archive contains the code and results for quantum processors sharing entang
 
 For the matched forward-correction comparison, `phase_audit.py` compares timing columns 7 and 8 of plan 5 on each test calendar. Both allow independent starts and parallel cleanup. `results/phase_audit_full.json` also reports conditional intervals, slot overhead sensitivities and the fixed-angle matching certificates.
 
-`phase_interval_study.py` produces Table II and Fig. 6 from complete circuits. Each of 504 configurations contains the same placement, batch order and synthesized gate costs for `reference` and `interval`. The first holds both endpoints until the sender measures and erases all controls after the batch. The second releases the receiver after the grant and retains eligible controls. For each record, take one minus the ratio of mean times over trials 4–15, then average across records. The ratio of summed times is in `totals`. The ordered `comparisons` field maps each contrast to the numerator and denominator positions in `arms`. `audit` stores counts by delay in slots for distinct requests through the longest interval run on each shared record. Layout, size, trial, edge and release order identify a request. The group `QASMBench` covers the unmodified source files, and `SATLIB` covers separately constructed circuits.
+`phase_interval_study.py` produces Table II and Fig. 5 from complete circuits. Each of 504 configurations contains the same placement, batch order and synthesized gate costs for `reference` and `interval`. The first holds both endpoints until the sender measures and erases all controls after the batch. The second releases the receiver after the grant and retains eligible controls. For each record, take one minus the ratio of mean times over trials 4–15, then average across records. The ratio of summed times is in `totals`. The ordered `comparisons` field maps each contrast to the numerator and denominator positions in `arms`. `audit` stores counts by delay in slots for distinct requests through the longest interval run on each shared record. Layout, size, trial, edge and release order identify a request. The group `QASMBench` covers the unmodified source files, and `SATLIB` covers separately constructed circuits.
+
+`mesh_study.py` compares the schedules on the same Fourier circuit, topology, layout and link records. `mesh_inputs.py` follows each parity through the source circuit, merges identical phases between Hadamards and verifies gate costs. The rotation library uses `t` and `d` for the single-gate implementations of positive and negative pi/4. `mesh_windows.py` implements the interval recurrence and exhaustive checks. `mesh_service.py` builds the distribution paths and replays physical link usage. In `records`, runs are indexed by link record, then method; the three values are slots, transfers using an alternative predecessor, and the peak total pair count on any link. Fig. 6 averages the 160-wire records for methods 0, 4 and 6. `mesh_repair.py` checks the minimum relay count after each single-edge outage before distribution. The optional `--download` flag of `mesh_inputs.py` retrieves missing source circuits from the pinned QASMBench revision; ordinary runs are offline.
 
 `phase_pipeline.py` replays physical pair inventories for the six policies listed in `variants`. `phase_overlap.py` tracks which registers can be used between transmissions. The `block` clock reproduces the earlier tracked schedule under discarding. `logical` and `synthesis` include all interleaved local operations and final measurements; `weighted` changes hosts within the same message plan using the synthesis lengths. The public circuits have local elementary gates and independent background injection streams. A load of 0.35 or 0.70 multiplies the edge generation probability. The full study uses layouts 2–7 and a separate 8–13 series for the synthesis comparison. The 12 test calendars for each layout use trials 4–15. Matched resampling retains the workload and topology groups on each calendar. The first three rows of the supplementary `phase-end` figure use `overlap_vs_reserved`; the fourth uses `vs_original_reserved` on the initial layouts. `holdout_all` compares the same policies on the additional layouts.
 
@@ -19,8 +21,12 @@ For the matched forward-correction comparison, `phase_audit.py` compares timing 
 | [Table I](results/service_summary_full.json) | Savings and paired intervals over conservative prediction, second contrast in each cell |
 | [Fig. 3](results/horizon_study_full.json) | Pair lifetimes, absolute completion times and matched release shifts |
 | [Fig. 4](results/fixed_arrivals_full.json) | Identical external releases and concentrated demand |
-| [Fig. 5](results/phase_service_full.json) | Per-edge traffic, paired block times and injection calendars |
-| [Table II and Fig. 6](results/phase_interval_study_full.json) | Fixed placements with 8 or 16 working qubits, interval selection, matched controls and injection audit |
+| [Block comparisons](results/phase_service_full.json) | Per-edge traffic, paired block times and injection calendars |
+| [Table II and Fig. 5](results/phase_interval_study_full.json) | Fixed placements with 8 or 16 working qubits, interval selection, matched controls and injection audit |
+| [Fig. 6](results/mesh_study_full.json) | Fourier circuits on grids and hypercubes with 8–64 processors |
+| [Fourier inputs](results/mesh_inputs_full.json) | Phase counts, file digests and synthesis errors |
+| [Single-link outages](results/mesh_repair_full.json) | Additional pair budget at fixed receiving sites |
+| [Paired load sensitivity](results/mesh_robust_full.json) | Doubled injection rates, best of five alternatives per configuration, resampling layouts within width and processor count |
 | [Complete circuits](results/phase_pipeline_full.json) | Physical inventory replay, complete public circuits and synthesis costs |
 | [Schedule choices](results/phase_limits_full.json) | Development layouts 14–16, formulas 01–03, all 14 feasible schedules |
 | [Per-link limits](results/phase_bound_full.json) | Layouts 17–19, formulas 04–06, with and without matched protocol choices |
@@ -125,6 +131,14 @@ python -B src/phase_bound.py smoke
 python -B src/phase_bound.py full
 python -B src/phase_interval_study.py smoke
 python -B src/phase_interval_study.py full
+python -B src/mesh_inputs.py smoke
+python -B src/mesh_inputs.py full
+python -B src/mesh_study.py smoke
+python -B src/mesh_study.py full
+python -B src/mesh_repair.py smoke
+python -B src/mesh_repair.py full
+python -B src/mesh_robust.py smoke
+python -B src/mesh_robust.py full
 python -B src/request_figures.py
 python -B src/placement_table.py
 python -B src/figures.py

@@ -1,0 +1,29 @@
+{
+ "verified": true,
+ "records": [
+  {
+   "width": 18,
+   "source": "https://raw.githubusercontent.com/pnnl/QASMBench/357b942396d5c2b7cbc1c229c585a6ef5ccaebac/medium/qft_n18/qft_n18.qasm",
+   "sha256": "5ed6ee804a7067160294d7db81859886788ae56e853286e7307e9c74d5c35ab3",
+   "phases": 459,
+   "distinct": 187,
+   "skipped": 0,
+   "jobs": 187,
+   "cost": 27283,
+   "max_error": 4.99737679223927e-07,
+   "error_bound": 5.959884255981715e-05
+  },
+  {
+   "width": 63,
+   "source": "https://raw.githubusercontent.com/pnnl/QASMBench/357b942396d5c2b7cbc1c229c585a6ef5ccaebac/large/qft_n63/qft_n63.qasm",
+   "sha256": "6fad7f3a11b4f50b10a467b076521d22891505bb759f63146be84e74225417ba",
+   "phases": 5499,
+   "distinct": 1957,
+   "skipped": 783,
+   "jobs": 1174,
+   "cost": 172634,
+   "max_error": 7.490140565847857e-07,
+   "error_bound": 0.00046894180596250275
+  }
+ ]
+}

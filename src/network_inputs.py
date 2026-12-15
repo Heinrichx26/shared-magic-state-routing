@@ -22,6 +22,8 @@ def rotation(angle, library, generate):
         theta = (-1 if angle.startswith('-') else 1)*precision.pi/int(angle.split('/')[1])
     else:
         theta = precision.mpf(angle)
+    if angle in ('pi/4','-pi/4'):
+        library[angle] = 't' if angle=='pi/4' else 'd'
     if angle not in library:
         assert generate
         from pygridsynth import gridsynth_gates
@@ -31,6 +33,7 @@ def rotation(angle, library, generate):
     word = library[angle]
     gates = {'h':np.array([[1,1],[1,-1]])/np.sqrt(2),'t':np.diag([1,np.exp(1j*np.pi/4)]),
              's':np.diag([1,1j]),'x':np.array([[0,1],[1,0]]),'z':np.diag([1,-1]),'y':np.array([[0,-1j],[1j,0]])}
+    gates['d'] = gates['t'].conj().T
     target = np.diag([1,np.exp(1j*float(theta))])
     realized = np.eye(2,dtype=complex)
     for symbol in word:
@@ -72,7 +75,7 @@ def parse(text, library, generate):
                 words[angle] = rotation(angle,library,generate)
             word,error = words[angle]
             errors.append(error)
-            operations.extend((symbol,tuple(wires)) for symbol in word)
+            operations.extend(('tdg' if symbol=='d' else symbol,tuple(wires)) for symbol in word)
         elif label=='ccx':
             operations.extend((gate,tuple(wires[index] for index in indices)) for gate,*indices in TOFFOLI)
         else:

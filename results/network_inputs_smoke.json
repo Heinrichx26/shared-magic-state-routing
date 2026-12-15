@@ -29,9 +29,9 @@
    "source": "https://raw.githubusercontent.com/pnnl/QASMBench/357b942396d5c2b7cbc1c229c585a6ef5ccaebac/medium/qft_n18/qft_n18.qasm",
    "digest": "5ed6ee804a7067160294d7db81859886788ae56e853286e7307e9c74d5c35ab3",
    "rotations": 459,
-   "error_sum": 0.000149776,
+   "error_sum": 0.0001293094,
    "max_error": 4.997e-07,
-   "injections": 29802,
+   "injections": 25773,
    "controlled": 306
   }
  ]
