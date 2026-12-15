@@ -1,0 +1,2885 @@
+{
+ "verified": true,
+ "samples": [
+  {
+   "width": 32,
+   "seed": 0,
+   "pattern": "independent",
+   "warmup": 64,
+   "slots": 256,
+   "offline": {
+    "random": 62,
+    "cyclic": 62
+   },
+   "oldest": {
+    "random": 64,
+    "cyclic": 71
+   },
+   "pooled": 62,
+   "deficits": {
+    "random_4": 688,
+    "random_5": 382,
+    "random_10": 18,
+    "random_20": 0,
+    "cyclic_10": 187
+   },
+   "maxima": {
+    "random_4": 6,
+    "random_5": 5,
+    "random_10": 1,
+    "random_20": 0,
+    "cyclic_10": 6
+   }
+  },
+  {
+   "width": 32,
+   "seed": 1,
+   "pattern": "independent",
+   "warmup": 64,
+   "slots": 256,
+   "offline": {
+    "random": 93,
+    "cyclic": 93
+   },
+   "oldest": {
+    "random": 94,
+    "cyclic": 104
+   },
+   "pooled": 92,
+   "deficits": {
+    "random_4": 735,
+    "random_5": 427,
+    "random_10": 18,
+    "random_20": 0,
+    "cyclic_10": 178
+   },
+   "maxima": {
+    "random_4": 7,
+    "random_5": 6,
+    "random_10": 1,
+    "random_20": 0,
+    "cyclic_10": 4
+   }
+  },
+  {
+   "width": 32,
+   "seed": 2,
+   "pattern": "independent",
+   "warmup": 64,
+   "slots": 256,
+   "offline": {
+    "random": 157,
+    "cyclic": 157
+   },
+   "oldest": {
+    "random": 157,
+    "cyclic": 163
+   },
+   "pooled": 157,
+   "deficits": {
+    "random_4": 739,
+    "random_5": 475,
+    "random_10": 25,
+    "random_20": 0,
+    "cyclic_10": 174
+   },
+   "maxima": {
+    "random_4": 7,
+    "random_5": 6,
+    "random_10": 2,
+    "random_20": 0,
+    "cyclic_10": 4
+   }
+  },
+  {
+   "width": 32,
+   "seed": 3,
+   "pattern": "independent",
+   "warmup": 64,
+   "slots": 256,
+   "offline": {
+    "random": 84,
+    "cyclic": 84
+   },
+   "oldest": {
+    "random": 87,
+    "cyclic": 90
+   },
+   "pooled": 84,
+   "deficits": {
+    "random_4": 689,
+    "random_5": 414,
+    "random_10": 24,
+    "random_20": 0,
+    "cyclic_10": 194
+   },
+   "maxima": {
+    "random_4": 6,
+    "random_5": 6,
+    "random_10": 2,
+    "random_20": 0,
+    "cyclic_10": 4
+   }
+  },
+  {
+   "width": 32,
+   "seed": 4,
+   "pattern": "independent",
+   "warmup": 64,
+   "slots": 256,
+   "offline": {
+    "random": 167,
+    "cyclic": 167
+   },
+   "oldest": {
+    "random": 168,
+    "cyclic": 175
+   },
+   "pooled": 166,
+   "deficits": {
+    "random_4": 776,
+    "random_5": 474,
+    "random_10": 15,
+    "random_20": 0,
+    "cyclic_10": 173
+   },
+   "maxima": {
+    "random_4": 7,
+    "random_5": 6,
+    "random_10": 2,
+    "random_20": 0,
+    "cyclic_10": 6
+   }
+  },
+  {
+   "width": 32,
+   "seed": 5,
+   "pattern": "independent",
+   "warmup": 64,
+   "slots": 256,
+   "offline": {
+    "random": 84,
+    "cyclic": 87
+   },
+   "oldest": {
+    "random": 85,
+    "cyclic": 93
+   },
+   "pooled": 84,
+   "deficits": {
+    "random_4": 806,
+    "random_5": 463,
+    "random_10": 24,
+    "random_20": 0,
+    "cyclic_10": 168
+   },
+   "maxima": {
+    "random_4": 7,
+    "random_5": 5,
+    "random_10": 2,
+    "random_20": 0,
+    "cyclic_10": 5
+   }
+  },
+  {
+   "width": 32,
+   "seed": 6,
+   "pattern": "independent",
+   "warmup": 64,
+   "slots": 256,
+   "offline": {
+    "random": 71,
+    "cyclic": 73
+   },
+   "oldest": {
+    "random": 77,
+    "cyclic": 78
+   },
+   "pooled": 71,
+   "deficits": {
+    "random_4": 770,
+    "random_5": 514,
+    "random_10": 23,
+    "random_20": 0,
+    "cyclic_10": 153
+   },
+   "maxima": {
+    "random_4": 7,
+    "random_5": 5,
+    "random_10": 2,
+    "random_20": 0,
+    "cyclic_10": 4
+   }
+  },
+  {
+   "width": 32,
+   "seed": 7,
+   "pattern": "independent",
+   "warmup": 64,
+   "slots": 256,
+   "offline": {
+    "random": 104,
+    "cyclic": 105
+   },
+   "oldest": {
+    "random": 112,
+    "cyclic": 122
+   },
+   "pooled": 102,
+   "deficits": {
+    "random_4": 678,
+    "random_5": 442,
+    "random_10": 32,
+    "random_20": 0,
+    "cyclic_10": 135
+   },
+   "maxima": {
+    "random_4": 7,
+    "random_5": 6,
+    "random_10": 2,
+    "random_20": 0,
+    "cyclic_10": 3
+   }
+  },
+  {
+   "width": 32,
+   "seed": 8,
+   "pattern": "independent",
+   "warmup": 64,
+   "slots": 256,
+   "offline": {
+    "random": 114,
+    "cyclic": 116
+   },
+   "oldest": {
+    "random": 114,
+    "cyclic": 125
+   },
+   "pooled": 114,
+   "deficits": {
+    "random_4": 711,
+    "random_5": 470,
+    "random_10": 12,
+    "random_20": 0,
+    "cyclic_10": 182
+   },
+   "maxima": {
+    "random_4": 6,
+    "random_5": 5,
+    "random_10": 1,
+    "random_20": 0,
+    "cyclic_10": 5
+   }
+  },
+  {
+   "width": 32,
+   "seed": 9,
+   "pattern": "independent",
+   "warmup": 64,
+   "slots": 256,
+   "offline": {
+    "random": 59,
+    "cyclic": 60
+   },
+   "oldest": {
+    "random": 62,
+    "cyclic": 80
+   },
+   "pooled": 59,
+   "deficits": {
+    "random_4": 899,
+    "random_5": 737,
+    "random_10": 25,
+    "random_20": 0,
+    "cyclic_10": 175
+   },
+   "maxima": {
+    "random_4": 10,
+    "random_5": 8,
+    "random_10": 3,
+    "random_20": 0,
+    "cyclic_10": 5
+   }
+  },
+  {
+   "width": 32,
+   "seed": 10,
+   "pattern": "independent",
+   "warmup": 64,
+   "slots": 256,
+   "offline": {
+    "random": 171,
+    "cyclic": 170
+   },
+   "oldest": {
+    "random": 174,
+    "cyclic": 180
+   },
+   "pooled": 170,
+   "deficits": {
+    "random_4": 617,
+    "random_5": 352,
+    "random_10": 15,
+    "random_20": 0,
+    "cyclic_10": 177
+   },
+   "maxima": {
+    "random_4": 6,
+    "random_5": 5,
+    "random_10": 1,
+    "random_20": 0,
+    "cyclic_10": 5
+   }
+  },
+  {
+   "width": 32,
+   "seed": 11,
+   "pattern": "independent",
+   "warmup": 64,
+   "slots": 256,
+   "offline": {
+    "random": 96,
+    "cyclic": 96
+   },
+   "oldest": {
+    "random": 101,
+    "cyclic": 102
+   },
+   "pooled": 95,
+   "deficits": {
+    "random_4": 715,
+    "random_5": 449,
+    "random_10": 25,
+    "random_20": 0,
+    "cyclic_10": 176
+   },
+   "maxima": {
+    "random_4": 6,
+    "random_5": 5,
+    "random_10": 2,
+    "random_20": 0,
+    "cyclic_10": 5
+   }
+  },
+  {
+   "width": 32,
+   "seed": 0,
+   "pattern": "opposite",
+   "warmup": 64,
+   "slots": 256,
+   "offline": {
+    "random": 146,
+    "cyclic": 149
+   },
+   "oldest": {
+    "random": 147,
+    "cyclic": 153
+   },
+   "pooled": 146,
+   "deficits": {
+    "random_4": 731,
+    "random_5": 438,
+    "random_10": 25,
+    "random_20": 0,
+    "cyclic_10": 312
+   },
+   "maxima": {
+    "random_4": 7,
+    "random_5": 5,
+    "random_10": 2,
+    "random_20": 0,
+    "cyclic_10": 7
+   }
+  },
+  {
+   "width": 32,
+   "seed": 1,
+   "pattern": "opposite",
+   "warmup": 64,
+   "slots": 256,
+   "offline": {
+    "random": 251,
+    "cyclic": 252
+   },
+   "oldest": {
+    "random": 254,
+    "cyclic": 260
+   },
+   "pooled": 250,
+   "deficits": {
+    "random_4": 746,
+    "random_5": 394,
+    "random_10": 23,
+    "random_20": 0,
+    "cyclic_10": 317
+   },
+   "maxima": {
+    "random_4": 8,
+    "random_5": 5,
+    "random_10": 1,
+    "random_20": 0,
+    "cyclic_10": 7
+   }
+  },
+  {
+   "width": 32,
+   "seed": 2,
+   "pattern": "opposite",
+   "warmup": 64,
+   "slots": 256,
+   "offline": {
+    "random": 188,
+    "cyclic": 189
+   },
+   "oldest": {
+    "random": 188,
+    "cyclic": 206
+   },
+   "pooled": 188,
+   "deficits": {
+    "random_4": 728,
+    "random_5": 445,
+    "random_10": 14,
+    "random_20": 0,
+    "cyclic_10": 295
+   },
+   "maxima": {
+    "random_4": 6,
+    "random_5": 5,
+    "random_10": 1,
+    "random_20": 0,
+    "cyclic_10": 5
+   }
+  },
+  {
+   "width": 32,
+   "seed": 3,
+   "pattern": "opposite",
+   "warmup": 64,
+   "slots": 256,
+   "offline": {
+    "random": 203,
+    "cyclic": 205
+   },
+   "oldest": {
+    "random": 204,
+    "cyclic": 210
+   },
+   "pooled": 203,
+   "deficits": {
+    "random_4": 683,
+    "random_5": 417,
+    "random_10": 26,
+    "random_20": 0,
+    "cyclic_10": 304
+   },
+   "maxima": {
+    "random_4": 6,
+    "random_5": 5,
+    "random_10": 2,
+    "random_20": 0,
+    "cyclic_10": 7
+   }
+  },
+  {
+   "width": 32,
+   "seed": 4,
+   "pattern": "opposite",
+   "warmup": 64,
+   "slots": 256,
+   "offline": {
+    "random": 166,
+    "cyclic": 169
+   },
+   "oldest": {
+    "random": 166,
+    "cyclic": 184
+   },
+   "pooled": 166,
+   "deficits": {
+    "random_4": 762,
+    "random_5": 470,
+    "random_10": 12,
+    "random_20": 0,
+    "cyclic_10": 303
+   },
+   "maxima": {
+    "random_4": 6,
+    "random_5": 5,
+    "random_10": 2,
+    "random_20": 0,
+    "cyclic_10": 6
+   }
+  },
+  {
+   "width": 32,
+   "seed": 5,
+   "pattern": "opposite",
+   "warmup": 64,
+   "slots": 256,
+   "offline": {
+    "random": 146,
+    "cyclic": 150
+   },
+   "oldest": {
+    "random": 150,
+    "cyclic": 158
+   },
+   "pooled": 146,
+   "deficits": {
+    "random_4": 858,
+    "random_5": 498,
+    "random_10": 32,
+    "random_20": 0,
+    "cyclic_10": 315
+   },
+   "maxima": {
+    "random_4": 8,
+    "random_5": 6,
+    "random_10": 2,
+    "random_20": 0,
+    "cyclic_10": 6
+   }
+  },
+  {
+   "width": 32,
+   "seed": 6,
+   "pattern": "opposite",
+   "warmup": 64,
+   "slots": 256,
+   "offline": {
+    "random": 171,
+    "cyclic": 177
+   },
+   "oldest": {
+    "random": 173,
+    "cyclic": 188
+   },
+   "pooled": 171,
+   "deficits": {
+    "random_4": 771,
+    "random_5": 543,
+    "random_10": 32,
+    "random_20": 0,
+    "cyclic_10": 254
+   },
+   "maxima": {
+    "random_4": 7,
+    "random_5": 6,
+    "random_10": 2,
+    "random_20": 0,
+    "cyclic_10": 6
+   }
+  },
+  {
+   "width": 32,
+   "seed": 7,
+   "pattern": "opposite",
+   "warmup": 64,
+   "slots": 256,
+   "offline": {
+    "random": 104,
+    "cyclic": 103
+   },
+   "oldest": {
+    "random": 104,
+    "cyclic": 115
+   },
+   "pooled": 102,
+   "deficits": {
+    "random_4": 741,
+    "random_5": 493,
+    "random_10": 36,
+    "random_20": 0,
+    "cyclic_10": 241
+   },
+   "maxima": {
+    "random_4": 6,
+    "random_5": 5,
+    "random_10": 2,
+    "random_20": 0,
+    "cyclic_10": 6
+   }
+  },
+  {
+   "width": 32,
+   "seed": 8,
+   "pattern": "opposite",
+   "warmup": 64,
+   "slots": 256,
+   "offline": {
+    "random": 142,
+    "cyclic": 146
+   },
+   "oldest": {
+    "random": 142,
+    "cyclic": 153
+   },
+   "pooled": 142,
+   "deficits": {
+    "random_4": 736,
+    "random_5": 462,
+    "random_10": 14,
+    "random_20": 0,
+    "cyclic_10": 269
+   },
+   "maxima": {
+    "random_4": 6,
+    "random_5": 6,
+    "random_10": 1,
+    "random_20": 0,
+    "cyclic_10": 7
+   }
+  },
+  {
+   "width": 32,
+   "seed": 9,
+   "pattern": "opposite",
+   "warmup": 64,
+   "slots": 256,
+   "offline": {
+    "random": 174,
+    "cyclic": 173
+   },
+   "oldest": {
+    "random": 180,
+    "cyclic": 182
+   },
+   "pooled": 173,
+   "deficits": {
+    "random_4": 867,
+    "random_5": 698,
+    "random_10": 30,
+    "random_20": 0,
+    "cyclic_10": 267
+   },
+   "maxima": {
+    "random_4": 7,
+    "random_5": 7,
+    "random_10": 2,
+    "random_20": 0,
+    "cyclic_10": 7
+   }
+  },
+  {
+   "width": 32,
+   "seed": 10,
+   "pattern": "opposite",
+   "warmup": 64,
+   "slots": 256,
+   "offline": {
+    "random": 184,
+    "cyclic": 185
+   },
+   "oldest": {
+    "random": 184,
+    "cyclic": 194
+   },
+   "pooled": 184,
+   "deficits": {
+    "random_4": 660,
+    "random_5": 394,
+    "random_10": 17,
+    "random_20": 0,
+    "cyclic_10": 306
+   },
+   "maxima": {
+    "random_4": 6,
+    "random_5": 5,
+    "random_10": 1,
+    "random_20": 0,
+    "cyclic_10": 7
+   }
+  },
+  {
+   "width": 32,
+   "seed": 11,
+   "pattern": "opposite",
+   "warmup": 64,
+   "slots": 256,
+   "offline": {
+    "random": 120,
+    "cyclic": 122
+   },
+   "oldest": {
+    "random": 120,
+    "cyclic": 131
+   },
+   "pooled": 119,
+   "deficits": {
+    "random_4": 749,
+    "random_5": 479,
+    "random_10": 26,
+    "random_20": 0,
+    "cyclic_10": 260
+   },
+   "maxima": {
+    "random_4": 7,
+    "random_5": 5,
+    "random_10": 2,
+    "random_20": 0,
+    "cyclic_10": 6
+   }
+  },
+  {
+   "width": 64,
+   "seed": 0,
+   "pattern": "independent",
+   "warmup": 128,
+   "slots": 256,
+   "offline": {
+    "random": 31,
+    "cyclic": 34
+   },
+   "oldest": {
+    "random": 32,
+    "cyclic": 84
+   },
+   "pooled": 31,
+   "deficits": {
+    "random_4": 1408,
+    "random_6": 565,
+    "random_12": 5,
+    "random_24": 0,
+    "cyclic_12": 502
+   },
+   "maxima": {
+    "random_4": 11,
+    "random_6": 6,
+    "random_12": 1,
+    "random_24": 0,
+    "cyclic_12": 10
+   }
+  },
+  {
+   "width": 64,
+   "seed": 1,
+   "pattern": "independent",
+   "warmup": 128,
+   "slots": 256,
+   "offline": {
+    "random": 118,
+    "cyclic": 131
+   },
+   "oldest": {
+    "random": 119,
+    "cyclic": 155
+   },
+   "pooled": 118,
+   "deficits": {
+    "random_4": 1458,
+    "random_6": 575,
+    "random_12": 17,
+    "random_24": 0,
+    "cyclic_12": 500
+   },
+   "maxima": {
+    "random_4": 10,
+    "random_6": 7,
+    "random_12": 1,
+    "random_24": 0,
+    "cyclic_12": 8
+   }
+  },
+  {
+   "width": 64,
+   "seed": 2,
+   "pattern": "independent",
+   "warmup": 128,
+   "slots": 256,
+   "offline": {
+    "random": 86,
+    "cyclic": 90
+   },
+   "oldest": {
+    "random": 87,
+    "cyclic": 148
+   },
+   "pooled": 86,
+   "deficits": {
+    "random_4": 1368,
+    "random_6": 474,
+    "random_12": 15,
+    "random_24": 0,
+    "cyclic_12": 479
+   },
+   "maxima": {
+    "random_4": 10,
+    "random_6": 7,
+    "random_12": 2,
+    "random_24": 0,
+    "cyclic_12": 9
+   }
+  },
+  {
+   "width": 64,
+   "seed": 3,
+   "pattern": "independent",
+   "warmup": 128,
+   "slots": 256,
+   "offline": {
+    "random": 176,
+    "cyclic": 177
+   },
+   "oldest": {
+    "random": 180,
+    "cyclic": 220
+   },
+   "pooled": 175,
+   "deficits": {
+    "random_4": 1571,
+    "random_6": 583,
+    "random_12": 16,
+    "random_24": 0,
+    "cyclic_12": 517
+   },
+   "maxima": {
+    "random_4": 11,
+    "random_6": 7,
+    "random_12": 1,
+    "random_24": 0,
+    "cyclic_12": 10
+   }
+  },
+  {
+   "width": 64,
+   "seed": 4,
+   "pattern": "independent",
+   "warmup": 128,
+   "slots": 256,
+   "offline": {
+    "random": 113,
+    "cyclic": 120
+   },
+   "oldest": {
+    "random": 114,
+    "cyclic": 145
+   },
+   "pooled": 113,
+   "deficits": {
+    "random_4": 1508,
+    "random_6": 515,
+    "random_12": 34,
+    "random_24": 0,
+    "cyclic_12": 507
+   },
+   "maxima": {
+    "random_4": 11,
+    "random_6": 7,
+    "random_12": 2,
+    "random_24": 0,
+    "cyclic_12": 8
+   }
+  },
+  {
+   "width": 64,
+   "seed": 5,
+   "pattern": "independent",
+   "warmup": 128,
+   "slots": 256,
+   "offline": {
+    "random": 79,
+    "cyclic": 81
+   },
+   "oldest": {
+    "random": 80,
+    "cyclic": 119
+   },
+   "pooled": 79,
+   "deficits": {
+    "random_4": 1501,
+    "random_6": 546,
+    "random_12": 14,
+    "random_24": 0,
+    "cyclic_12": 500
+   },
+   "maxima": {
+    "random_4": 11,
+    "random_6": 6,
+    "random_12": 2,
+    "random_24": 0,
+    "cyclic_12": 10
+   }
+  },
+  {
+   "width": 64,
+   "seed": 6,
+   "pattern": "independent",
+   "warmup": 128,
+   "slots": 256,
+   "offline": {
+    "random": 120,
+    "cyclic": 128
+   },
+   "oldest": {
+    "random": 122,
+    "cyclic": 178
+   },
+   "pooled": 120,
+   "deficits": {
+    "random_4": 1577,
+    "random_6": 542,
+    "random_12": 11,
+    "random_24": 0,
+    "cyclic_12": 547
+   },
+   "maxima": {
+    "random_4": 10,
+    "random_6": 6,
+    "random_12": 1,
+    "random_24": 0,
+    "cyclic_12": 9
+   }
+  },
+  {
+   "width": 64,
+   "seed": 7,
+   "pattern": "independent",
+   "warmup": 128,
+   "slots": 256,
+   "offline": {
+    "random": 103,
+    "cyclic": 114
+   },
+   "oldest": {
+    "random": 103,
+    "cyclic": 152
+   },
+   "pooled": 103,
+   "deficits": {
+    "random_4": 1458,
+    "random_6": 548,
+    "random_12": 12,
+    "random_24": 0,
+    "cyclic_12": 525
+   },
+   "maxima": {
+    "random_4": 11,
+    "random_6": 7,
+    "random_12": 1,
+    "random_24": 0,
+    "cyclic_12": 8
+   }
+  },
+  {
+   "width": 64,
+   "seed": 8,
+   "pattern": "independent",
+   "warmup": 128,
+   "slots": 256,
+   "offline": {
+    "random": 176,
+    "cyclic": 183
+   },
+   "oldest": {
+    "random": 177,
+    "cyclic": 218
+   },
+   "pooled": 176,
+   "deficits": {
+    "random_4": 1469,
+    "random_6": 644,
+    "random_12": 17,
+    "random_24": 0,
+    "cyclic_12": 554
+   },
+   "maxima": {
+    "random_4": 11,
+    "random_6": 7,
+    "random_12": 1,
+    "random_24": 0,
+    "cyclic_12": 9
+   }
+  },
+  {
+   "width": 64,
+   "seed": 9,
+   "pattern": "independent",
+   "warmup": 128,
+   "slots": 256,
+   "offline": {
+    "random": 112,
+    "cyclic": 114
+   },
+   "oldest": {
+    "random": 113,
+    "cyclic": 152
+   },
+   "pooled": 112,
+   "deficits": {
+    "random_4": 1490,
+    "random_6": 521,
+    "random_12": 10,
+    "random_24": 0,
+    "cyclic_12": 506
+   },
+   "maxima": {
+    "random_4": 13,
+    "random_6": 6,
+    "random_12": 1,
+    "random_24": 0,
+    "cyclic_12": 11
+   }
+  },
+  {
+   "width": 64,
+   "seed": 10,
+   "pattern": "independent",
+   "warmup": 128,
+   "slots": 256,
+   "offline": {
+    "random": 30,
+    "cyclic": 33
+   },
+   "oldest": {
+    "random": 31,
+    "cyclic": 83
+   },
+   "pooled": 30,
+   "deficits": {
+    "random_4": 1544,
+    "random_6": 552,
+    "random_12": 15,
+    "random_24": 0,
+    "cyclic_12": 494
+   },
+   "maxima": {
+    "random_4": 12,
+    "random_6": 7,
+    "random_12": 2,
+    "random_24": 0,
+    "cyclic_12": 9
+   }
+  },
+  {
+   "width": 64,
+   "seed": 11,
+   "pattern": "independent",
+   "warmup": 128,
+   "slots": 256,
+   "offline": {
+    "random": 100,
+    "cyclic": 106
+   },
+   "oldest": {
+    "random": 102,
+    "cyclic": 129
+   },
+   "pooled": 100,
+   "deficits": {
+    "random_4": 1448,
+    "random_6": 512,
+    "random_12": 14,
+    "random_24": 0,
+    "cyclic_12": 529
+   },
+   "maxima": {
+    "random_4": 11,
+    "random_6": 6,
+    "random_12": 1,
+    "random_24": 0,
+    "cyclic_12": 12
+   }
+  },
+  {
+   "width": 64,
+   "seed": 0,
+   "pattern": "opposite",
+   "warmup": 128,
+   "slots": 256,
+   "offline": {
+    "random": 191,
+    "cyclic": 211
+   },
+   "oldest": {
+    "random": 191,
+    "cyclic": 253
+   },
+   "pooled": 190,
+   "deficits": {
+    "random_4": 1409,
+    "random_6": 581,
+    "random_12": 11,
+    "random_24": 0,
+    "cyclic_12": 751
+   },
+   "maxima": {
+    "random_4": 11,
+    "random_6": 8,
+    "random_12": 1,
+    "random_24": 0,
+    "cyclic_12": 12
+   }
+  },
+  {
+   "width": 64,
+   "seed": 1,
+   "pattern": "opposite",
+   "warmup": 128,
+   "slots": 256,
+   "offline": {
+    "random": 266,
+    "cyclic": 268
+   },
+   "oldest": {
+    "random": 270,
+    "cyclic": 314
+   },
+   "pooled": 266,
+   "deficits": {
+    "random_4": 1425,
+    "random_6": 524,
+    "random_12": 16,
+    "random_24": 0,
+    "cyclic_12": 799
+   },
+   "maxima": {
+    "random_4": 11,
+    "random_6": 7,
+    "random_12": 1,
+    "random_24": 0,
+    "cyclic_12": 13
+   }
+  },
+  {
+   "width": 64,
+   "seed": 2,
+   "pattern": "opposite",
+   "warmup": 128,
+   "slots": 256,
+   "offline": {
+    "random": 231,
+    "cyclic": 237
+   },
+   "oldest": {
+    "random": 232,
+    "cyclic": 274
+   },
+   "pooled": 231,
+   "deficits": {
+    "random_4": 1396,
+    "random_6": 480,
+    "random_12": 10,
+    "random_24": 0,
+    "cyclic_12": 760
+   },
+   "maxima": {
+    "random_4": 10,
+    "random_6": 6,
+    "random_12": 2,
+    "random_24": 0,
+    "cyclic_12": 11
+   }
+  },
+  {
+   "width": 64,
+   "seed": 3,
+   "pattern": "opposite",
+   "warmup": 128,
+   "slots": 256,
+   "offline": {
+    "random": 319,
+    "cyclic": 336
+   },
+   "oldest": {
+    "random": 320,
+    "cyclic": 373
+   },
+   "pooled": 318,
+   "deficits": {
+    "random_4": 1603,
+    "random_6": 597,
+    "random_12": 17,
+    "random_24": 0,
+    "cyclic_12": 870
+   },
+   "maxima": {
+    "random_4": 13,
+    "random_6": 6,
+    "random_12": 2,
+    "random_24": 0,
+    "cyclic_12": 12
+   }
+  },
+  {
+   "width": 64,
+   "seed": 4,
+   "pattern": "opposite",
+   "warmup": 128,
+   "slots": 256,
+   "offline": {
+    "random": 140,
+    "cyclic": 155
+   },
+   "oldest": {
+    "random": 142,
+    "cyclic": 230
+   },
+   "pooled": 140,
+   "deficits": {
+    "random_4": 1554,
+    "random_6": 572,
+    "random_12": 29,
+    "random_24": 0,
+    "cyclic_12": 756
+   },
+   "maxima": {
+    "random_4": 13,
+    "random_6": 7,
+    "random_12": 2,
+    "random_24": 0,
+    "cyclic_12": 12
+   }
+  },
+  {
+   "width": 64,
+   "seed": 5,
+   "pattern": "opposite",
+   "warmup": 128,
+   "slots": 256,
+   "offline": {
+    "random": 136,
+    "cyclic": 144
+   },
+   "oldest": {
+    "random": 138,
+    "cyclic": 196
+   },
+   "pooled": 136,
+   "deficits": {
+    "random_4": 1544,
+    "random_6": 566,
+    "random_12": 9,
+    "random_24": 0,
+    "cyclic_12": 798
+   },
+   "maxima": {
+    "random_4": 12,
+    "random_6": 7,
+    "random_12": 1,
+    "random_24": 0,
+    "cyclic_12": 11
+   }
+  },
+  {
+   "width": 64,
+   "seed": 6,
+   "pattern": "opposite",
+   "warmup": 128,
+   "slots": 256,
+   "offline": {
+    "random": 201,
+    "cyclic": 223
+   },
+   "oldest": {
+    "random": 203,
+    "cyclic": 271
+   },
+   "pooled": 201,
+   "deficits": {
+    "random_4": 1584,
+    "random_6": 512,
+    "random_12": 11,
+    "random_24": 0,
+    "cyclic_12": 747
+   },
+   "maxima": {
+    "random_4": 11,
+    "random_6": 7,
+    "random_12": 1,
+    "random_24": 0,
+    "cyclic_12": 12
+   }
+  },
+  {
+   "width": 64,
+   "seed": 7,
+   "pattern": "opposite",
+   "warmup": 128,
+   "slots": 256,
+   "offline": {
+    "random": 159,
+    "cyclic": 175
+   },
+   "oldest": {
+    "random": 161,
+    "cyclic": 232
+   },
+   "pooled": 158,
+   "deficits": {
+    "random_4": 1411,
+    "random_6": 500,
+    "random_12": 15,
+    "random_24": 0,
+    "cyclic_12": 782
+   },
+   "maxima": {
+    "random_4": 12,
+    "random_6": 6,
+    "random_12": 1,
+    "random_24": 0,
+    "cyclic_12": 10
+   }
+  },
+  {
+   "width": 64,
+   "seed": 8,
+   "pattern": "opposite",
+   "warmup": 128,
+   "slots": 256,
+   "offline": {
+    "random": 335,
+    "cyclic": 354
+   },
+   "oldest": {
+    "random": 337,
+    "cyclic": 396
+   },
+   "pooled": 335,
+   "deficits": {
+    "random_4": 1457,
+    "random_6": 642,
+    "random_12": 16,
+    "random_24": 0,
+    "cyclic_12": 759
+   },
+   "maxima": {
+    "random_4": 11,
+    "random_6": 7,
+    "random_12": 2,
+    "random_24": 0,
+    "cyclic_12": 12
+   }
+  },
+  {
+   "width": 64,
+   "seed": 9,
+   "pattern": "opposite",
+   "warmup": 128,
+   "slots": 256,
+   "offline": {
+    "random": 218,
+    "cyclic": 233
+   },
+   "oldest": {
+    "random": 218,
+    "cyclic": 289
+   },
+   "pooled": 217,
+   "deficits": {
+    "random_4": 1486,
+    "random_6": 528,
+    "random_12": 13,
+    "random_24": 0,
+    "cyclic_12": 743
+   },
+   "maxima": {
+    "random_4": 11,
+    "random_6": 7,
+    "random_12": 1,
+    "random_24": 0,
+    "cyclic_12": 11
+   }
+  },
+  {
+   "width": 64,
+   "seed": 10,
+   "pattern": "opposite",
+   "warmup": 128,
+   "slots": 256,
+   "offline": {
+    "random": 161,
+    "cyclic": 180
+   },
+   "oldest": {
+    "random": 163,
+    "cyclic": 227
+   },
+   "pooled": 161,
+   "deficits": {
+    "random_4": 1547,
+    "random_6": 534,
+    "random_12": 19,
+    "random_24": 0,
+    "cyclic_12": 774
+   },
+   "maxima": {
+    "random_4": 12,
+    "random_6": 6,
+    "random_12": 2,
+    "random_24": 0,
+    "cyclic_12": 11
+   }
+  },
+  {
+   "width": 64,
+   "seed": 11,
+   "pattern": "opposite",
+   "warmup": 128,
+   "slots": 256,
+   "offline": {
+    "random": 229,
+    "cyclic": 245
+   },
+   "oldest": {
+    "random": 229,
+    "cyclic": 291
+   },
+   "pooled": 229,
+   "deficits": {
+    "random_4": 1406,
+    "random_6": 507,
+    "random_12": 8,
+    "random_24": 0,
+    "cyclic_12": 726
+   },
+   "maxima": {
+    "random_4": 11,
+    "random_6": 6,
+    "random_12": 1,
+    "random_24": 0,
+    "cyclic_12": 10
+   }
+  },
+  {
+   "width": 128,
+   "seed": 0,
+   "pattern": "independent",
+   "warmup": 256,
+   "slots": 256,
+   "offline": {
+    "random": 166,
+    "cyclic": 179
+   },
+   "oldest": {
+    "random": 166,
+    "cyclic": 251
+   },
+   "pooled": 166,
+   "deficits": {
+    "random_4": 3153,
+    "random_7": 694,
+    "random_14": 13,
+    "random_28": 0,
+    "cyclic_14": 1142
+   },
+   "maxima": {
+    "random_4": 20,
+    "random_7": 8,
+    "random_14": 1,
+    "random_28": 0,
+    "cyclic_14": 15
+   }
+  },
+  {
+   "width": 128,
+   "seed": 1,
+   "pattern": "independent",
+   "warmup": 256,
+   "slots": 256,
+   "offline": {
+    "random": 140,
+    "cyclic": 141
+   },
+   "oldest": {
+    "random": 144,
+    "cyclic": 231
+   },
+   "pooled": 139,
+   "deficits": {
+    "random_4": 3225,
+    "random_7": 714,
+    "random_14": 22,
+    "random_28": 0,
+    "cyclic_14": 1271
+   },
+   "maxima": {
+    "random_4": 20,
+    "random_7": 8,
+    "random_14": 2,
+    "random_28": 0,
+    "cyclic_14": 16
+   }
+  },
+  {
+   "width": 128,
+   "seed": 2,
+   "pattern": "independent",
+   "warmup": 256,
+   "slots": 256,
+   "offline": {
+    "random": 57,
+    "cyclic": 64
+   },
+   "oldest": {
+    "random": 58,
+    "cyclic": 208
+   },
+   "pooled": 56,
+   "deficits": {
+    "random_4": 2931,
+    "random_7": 594,
+    "random_14": 20,
+    "random_28": 0,
+    "cyclic_14": 1172
+   },
+   "maxima": {
+    "random_4": 20,
+    "random_7": 8,
+    "random_14": 1,
+    "random_28": 0,
+    "cyclic_14": 17
+   }
+  },
+  {
+   "width": 128,
+   "seed": 3,
+   "pattern": "independent",
+   "warmup": 256,
+   "slots": 256,
+   "offline": {
+    "random": 163,
+    "cyclic": 165
+   },
+   "oldest": {
+    "random": 166,
+    "cyclic": 281
+   },
+   "pooled": 163,
+   "deficits": {
+    "random_4": 2922,
+    "random_7": 562,
+    "random_14": 10,
+    "random_28": 0,
+    "cyclic_14": 1092
+   },
+   "maxima": {
+    "random_4": 18,
+    "random_7": 8,
+    "random_14": 1,
+    "random_28": 0,
+    "cyclic_14": 12
+   }
+  },
+  {
+   "width": 128,
+   "seed": 4,
+   "pattern": "independent",
+   "warmup": 256,
+   "slots": 256,
+   "offline": {
+    "random": 213,
+    "cyclic": 219
+   },
+   "oldest": {
+    "random": 213,
+    "cyclic": 287
+   },
+   "pooled": 213,
+   "deficits": {
+    "random_4": 2958,
+    "random_7": 574,
+    "random_14": 15,
+    "random_28": 0,
+    "cyclic_14": 1182
+   },
+   "maxima": {
+    "random_4": 20,
+    "random_7": 8,
+    "random_14": 2,
+    "random_28": 0,
+    "cyclic_14": 14
+   }
+  },
+  {
+   "width": 128,
+   "seed": 5,
+   "pattern": "independent",
+   "warmup": 256,
+   "slots": 256,
+   "offline": {
+    "random": 245,
+    "cyclic": 255
+   },
+   "oldest": {
+    "random": 246,
+    "cyclic": 364
+   },
+   "pooled": 245,
+   "deficits": {
+    "random_4": 3056,
+    "random_7": 723,
+    "random_14": 10,
+    "random_28": 0,
+    "cyclic_14": 1110
+   },
+   "maxima": {
+    "random_4": 20,
+    "random_7": 11,
+    "random_14": 1,
+    "random_28": 0,
+    "cyclic_14": 14
+   }
+  },
+  {
+   "width": 128,
+   "seed": 6,
+   "pattern": "independent",
+   "warmup": 256,
+   "slots": 256,
+   "offline": {
+    "random": 120,
+    "cyclic": 141
+   },
+   "oldest": {
+    "random": 120,
+    "cyclic": 228
+   },
+   "pooled": 119,
+   "deficits": {
+    "random_4": 3128,
+    "random_7": 887,
+    "random_14": 4,
+    "random_28": 0,
+    "cyclic_14": 1124
+   },
+   "maxima": {
+    "random_4": 18,
+    "random_7": 8,
+    "random_14": 1,
+    "random_28": 0,
+    "cyclic_14": 21
+   }
+  },
+  {
+   "width": 128,
+   "seed": 7,
+   "pattern": "independent",
+   "warmup": 256,
+   "slots": 256,
+   "offline": {
+    "random": 200,
+    "cyclic": 206
+   },
+   "oldest": {
+    "random": 205,
+    "cyclic": 316
+   },
+   "pooled": 191,
+   "deficits": {
+    "random_4": 3305,
+    "random_7": 731,
+    "random_14": 51,
+    "random_28": 0,
+    "cyclic_14": 1206
+   },
+   "maxima": {
+    "random_4": 20,
+    "random_7": 8,
+    "random_14": 2,
+    "random_28": 0,
+    "cyclic_14": 15
+   }
+  },
+  {
+   "width": 128,
+   "seed": 8,
+   "pattern": "independent",
+   "warmup": 256,
+   "slots": 256,
+   "offline": {
+    "random": 66,
+    "cyclic": 74
+   },
+   "oldest": {
+    "random": 66,
+    "cyclic": 165
+   },
+   "pooled": 66,
+   "deficits": {
+    "random_4": 3017,
+    "random_7": 554,
+    "random_14": 12,
+    "random_28": 0,
+    "cyclic_14": 1201
+   },
+   "maxima": {
+    "random_4": 19,
+    "random_7": 7,
+    "random_14": 1,
+    "random_28": 0,
+    "cyclic_14": 18
+   }
+  },
+  {
+   "width": 128,
+   "seed": 9,
+   "pattern": "independent",
+   "warmup": 256,
+   "slots": 256,
+   "offline": {
+    "random": 141,
+    "cyclic": 143
+   },
+   "oldest": {
+    "random": 141,
+    "cyclic": 199
+   },
+   "pooled": 141,
+   "deficits": {
+    "random_4": 3026,
+    "random_7": 662,
+    "random_14": 5,
+    "random_28": 0,
+    "cyclic_14": 1134
+   },
+   "maxima": {
+    "random_4": 21,
+    "random_7": 7,
+    "random_14": 1,
+    "random_28": 0,
+    "cyclic_14": 15
+   }
+  },
+  {
+   "width": 128,
+   "seed": 10,
+   "pattern": "independent",
+   "warmup": 256,
+   "slots": 256,
+   "offline": {
+    "random": 395,
+    "cyclic": 397
+   },
+   "oldest": {
+    "random": 399,
+    "cyclic": 479
+   },
+   "pooled": 395,
+   "deficits": {
+    "random_4": 3145,
+    "random_7": 808,
+    "random_14": 31,
+    "random_28": 0,
+    "cyclic_14": 1203
+   },
+   "maxima": {
+    "random_4": 21,
+    "random_7": 10,
+    "random_14": 2,
+    "random_28": 0,
+    "cyclic_14": 15
+   }
+  },
+  {
+   "width": 128,
+   "seed": 11,
+   "pattern": "independent",
+   "warmup": 256,
+   "slots": 256,
+   "offline": {
+    "random": 231,
+    "cyclic": 238
+   },
+   "oldest": {
+    "random": 231,
+    "cyclic": 303
+   },
+   "pooled": 231,
+   "deficits": {
+    "random_4": 3038,
+    "random_7": 616,
+    "random_14": 10,
+    "random_28": 0,
+    "cyclic_14": 1181
+   },
+   "maxima": {
+    "random_4": 20,
+    "random_7": 7,
+    "random_14": 1,
+    "random_28": 0,
+    "cyclic_14": 16
+   }
+  },
+  {
+   "width": 128,
+   "seed": 0,
+   "pattern": "opposite",
+   "warmup": 256,
+   "slots": 256,
+   "offline": {
+    "random": 256,
+    "cyclic": 286
+   },
+   "oldest": {
+    "random": 256,
+    "cyclic": 420
+   },
+   "pooled": 256,
+   "deficits": {
+    "random_4": 3128,
+    "random_7": 690,
+    "random_14": 14,
+    "random_28": 0,
+    "cyclic_14": 1497
+   },
+   "maxima": {
+    "random_4": 19,
+    "random_7": 7,
+    "random_14": 2,
+    "random_28": 0,
+    "cyclic_14": 18
+   }
+  },
+  {
+   "width": 128,
+   "seed": 1,
+   "pattern": "opposite",
+   "warmup": 256,
+   "slots": 256,
+   "offline": {
+    "random": 265,
+    "cyclic": 303
+   },
+   "oldest": {
+    "random": 266,
+    "cyclic": 443
+   },
+   "pooled": 265,
+   "deficits": {
+    "random_4": 3226,
+    "random_7": 777,
+    "random_14": 21,
+    "random_28": 0,
+    "cyclic_14": 1622
+   },
+   "maxima": {
+    "random_4": 19,
+    "random_7": 8,
+    "random_14": 1,
+    "random_28": 0,
+    "cyclic_14": 21
+   }
+  },
+  {
+   "width": 128,
+   "seed": 2,
+   "pattern": "opposite",
+   "warmup": 256,
+   "slots": 256,
+   "offline": {
+    "random": 274,
+    "cyclic": 308
+   },
+   "oldest": {
+    "random": 277,
+    "cyclic": 475
+   },
+   "pooled": 273,
+   "deficits": {
+    "random_4": 3041,
+    "random_7": 606,
+    "random_14": 13,
+    "random_28": 0,
+    "cyclic_14": 1605
+   },
+   "maxima": {
+    "random_4": 19,
+    "random_7": 6,
+    "random_14": 1,
+    "random_28": 0,
+    "cyclic_14": 20
+   }
+  },
+  {
+   "width": 128,
+   "seed": 3,
+   "pattern": "opposite",
+   "warmup": 256,
+   "slots": 256,
+   "offline": {
+    "random": 309,
+    "cyclic": 346
+   },
+   "oldest": {
+    "random": 310,
+    "cyclic": 451
+   },
+   "pooled": 309,
+   "deficits": {
+    "random_4": 2959,
+    "random_7": 568,
+    "random_14": 16,
+    "random_28": 0,
+    "cyclic_14": 1720
+   },
+   "maxima": {
+    "random_4": 17,
+    "random_7": 9,
+    "random_14": 1,
+    "random_28": 0,
+    "cyclic_14": 22
+   }
+  },
+  {
+   "width": 128,
+   "seed": 4,
+   "pattern": "opposite",
+   "warmup": 256,
+   "slots": 256,
+   "offline": {
+    "random": 288,
+    "cyclic": 306
+   },
+   "oldest": {
+    "random": 288,
+    "cyclic": 422
+   },
+   "pooled": 288,
+   "deficits": {
+    "random_4": 2971,
+    "random_7": 611,
+    "random_14": 9,
+    "random_28": 0,
+    "cyclic_14": 1604
+   },
+   "maxima": {
+    "random_4": 18,
+    "random_7": 7,
+    "random_14": 1,
+    "random_28": 0,
+    "cyclic_14": 17
+   }
+  },
+  {
+   "width": 128,
+   "seed": 5,
+   "pattern": "opposite",
+   "warmup": 256,
+   "slots": 256,
+   "offline": {
+    "random": 367,
+    "cyclic": 395
+   },
+   "oldest": {
+    "random": 368,
+    "cyclic": 537
+   },
+   "pooled": 367,
+   "deficits": {
+    "random_4": 3212,
+    "random_7": 789,
+    "random_14": 13,
+    "random_28": 0,
+    "cyclic_14": 1788
+   },
+   "maxima": {
+    "random_4": 21,
+    "random_7": 10,
+    "random_14": 1,
+    "random_28": 0,
+    "cyclic_14": 21
+   }
+  },
+  {
+   "width": 128,
+   "seed": 6,
+   "pattern": "opposite",
+   "warmup": 256,
+   "slots": 256,
+   "offline": {
+    "random": 96,
+    "cyclic": 148
+   },
+   "oldest": {
+    "random": 98,
+    "cyclic": 303
+   },
+   "pooled": 96,
+   "deficits": {
+    "random_4": 3241,
+    "random_7": 936,
+    "random_14": 10,
+    "random_28": 0,
+    "cyclic_14": 1554
+   },
+   "maxima": {
+    "random_4": 21,
+    "random_7": 10,
+    "random_14": 1,
+    "random_28": 0,
+    "cyclic_14": 20
+   }
+  },
+  {
+   "width": 128,
+   "seed": 7,
+   "pattern": "opposite",
+   "warmup": 256,
+   "slots": 256,
+   "offline": {
+    "random": 416,
+    "cyclic": 463
+   },
+   "oldest": {
+    "random": 421,
+    "cyclic": 592
+   },
+   "pooled": 409,
+   "deficits": {
+    "random_4": 3328,
+    "random_7": 756,
+    "random_14": 49,
+    "random_28": 0,
+    "cyclic_14": 1926
+   },
+   "maxima": {
+    "random_4": 21,
+    "random_7": 10,
+    "random_14": 3,
+    "random_28": 0,
+    "cyclic_14": 22
+   }
+  },
+  {
+   "width": 128,
+   "seed": 8,
+   "pattern": "opposite",
+   "warmup": 256,
+   "slots": 256,
+   "offline": {
+    "random": 82,
+    "cyclic": 127
+   },
+   "oldest": {
+    "random": 82,
+    "cyclic": 295
+   },
+   "pooled": 82,
+   "deficits": {
+    "random_4": 3038,
+    "random_7": 559,
+    "random_14": 15,
+    "random_28": 0,
+    "cyclic_14": 1608
+   },
+   "maxima": {
+    "random_4": 20,
+    "random_7": 7,
+    "random_14": 2,
+    "random_28": 0,
+    "cyclic_14": 22
+   }
+  },
+  {
+   "width": 128,
+   "seed": 9,
+   "pattern": "opposite",
+   "warmup": 256,
+   "slots": 256,
+   "offline": {
+    "random": 152,
+    "cyclic": 163
+   },
+   "oldest": {
+    "random": 152,
+    "cyclic": 276
+   },
+   "pooled": 152,
+   "deficits": {
+    "random_4": 3027,
+    "random_7": 668,
+    "random_14": 15,
+    "random_28": 0,
+    "cyclic_14": 1467
+   },
+   "maxima": {
+    "random_4": 19,
+    "random_7": 6,
+    "random_14": 1,
+    "random_28": 0,
+    "cyclic_14": 19
+   }
+  },
+  {
+   "width": 128,
+   "seed": 10,
+   "pattern": "opposite",
+   "warmup": 256,
+   "slots": 256,
+   "offline": {
+    "random": 511,
+    "cyclic": 541
+   },
+   "oldest": {
+    "random": 515,
+    "cyclic": 646
+   },
+   "pooled": 511,
+   "deficits": {
+    "random_4": 3249,
+    "random_7": 845,
+    "random_14": 26,
+    "random_28": 0,
+    "cyclic_14": 1831
+   },
+   "maxima": {
+    "random_4": 19,
+    "random_7": 9,
+    "random_14": 2,
+    "random_28": 0,
+    "cyclic_14": 20
+   }
+  },
+  {
+   "width": 128,
+   "seed": 11,
+   "pattern": "opposite",
+   "warmup": 256,
+   "slots": 256,
+   "offline": {
+    "random": 333,
+    "cyclic": 351
+   },
+   "oldest": {
+    "random": 334,
+    "cyclic": 475
+   },
+   "pooled": 333,
+   "deficits": {
+    "random_4": 3101,
+    "random_7": 632,
+    "random_14": 10,
+    "random_28": 0,
+    "cyclic_14": 1710
+   },
+   "maxima": {
+    "random_4": 18,
+    "random_7": 7,
+    "random_14": 1,
+    "random_28": 0,
+    "cyclic_14": 24
+   }
+  },
+  {
+   "width": 256,
+   "seed": 0,
+   "pattern": "independent",
+   "warmup": 512,
+   "slots": 256,
+   "offline": {
+    "random": 104,
+    "cyclic": 109
+   },
+   "oldest": {
+    "random": 107,
+    "cyclic": 348
+   },
+   "pooled": 104,
+   "deficits": {
+    "random_4": 6408,
+    "random_8": 803,
+    "random_16": 20,
+    "random_32": 0,
+    "cyclic_16": 2312
+   },
+   "maxima": {
+    "random_4": 36,
+    "random_8": 9,
+    "random_16": 1,
+    "random_32": 0,
+    "cyclic_16": 27
+   }
+  },
+  {
+   "width": 256,
+   "seed": 1,
+   "pattern": "independent",
+   "warmup": 512,
+   "slots": 256,
+   "offline": {
+    "random": 70,
+    "cyclic": 100
+   },
+   "oldest": {
+    "random": 72,
+    "cyclic": 400
+   },
+   "pooled": 70,
+   "deficits": {
+    "random_4": 6062,
+    "random_8": 652,
+    "random_16": 3,
+    "random_32": 0,
+    "cyclic_16": 2287
+   },
+   "maxima": {
+    "random_4": 34,
+    "random_8": 9,
+    "random_16": 1,
+    "random_32": 0,
+    "cyclic_16": 23
+   }
+  },
+  {
+   "width": 256,
+   "seed": 2,
+   "pattern": "independent",
+   "warmup": 512,
+   "slots": 256,
+   "offline": {
+    "random": 301,
+    "cyclic": 321
+   },
+   "oldest": {
+    "random": 304,
+    "cyclic": 524
+   },
+   "pooled": 301,
+   "deficits": {
+    "random_4": 6095,
+    "random_8": 738,
+    "random_16": 8,
+    "random_32": 0,
+    "cyclic_16": 2228
+   },
+   "maxima": {
+    "random_4": 32,
+    "random_8": 10,
+    "random_16": 1,
+    "random_32": 0,
+    "cyclic_16": 24
+   }
+  },
+  {
+   "width": 256,
+   "seed": 3,
+   "pattern": "independent",
+   "warmup": 512,
+   "slots": 256,
+   "offline": {
+    "random": 209,
+    "cyclic": 215
+   },
+   "oldest": {
+    "random": 210,
+    "cyclic": 445
+   },
+   "pooled": 209,
+   "deficits": {
+    "random_4": 6558,
+    "random_8": 837,
+    "random_16": 10,
+    "random_32": 0,
+    "cyclic_16": 2325
+   },
+   "maxima": {
+    "random_4": 35,
+    "random_8": 8,
+    "random_16": 1,
+    "random_32": 0,
+    "cyclic_16": 29
+   }
+  },
+  {
+   "width": 256,
+   "seed": 4,
+   "pattern": "independent",
+   "warmup": 512,
+   "slots": 256,
+   "offline": {
+    "random": 223,
+    "cyclic": 238
+   },
+   "oldest": {
+    "random": 224,
+    "cyclic": 474
+   },
+   "pooled": 223,
+   "deficits": {
+    "random_4": 6088,
+    "random_8": 678,
+    "random_16": 7,
+    "random_32": 0,
+    "cyclic_16": 2243
+   },
+   "maxima": {
+    "random_4": 34,
+    "random_8": 8,
+    "random_16": 1,
+    "random_32": 0,
+    "cyclic_16": 27
+   }
+  },
+  {
+   "width": 256,
+   "seed": 5,
+   "pattern": "independent",
+   "warmup": 512,
+   "slots": 256,
+   "offline": {
+    "random": 179,
+    "cyclic": 204
+   },
+   "oldest": {
+    "random": 179,
+    "cyclic": 407
+   },
+   "pooled": 179,
+   "deficits": {
+    "random_4": 5913,
+    "random_8": 675,
+    "random_16": 8,
+    "random_32": 0,
+    "cyclic_16": 2338
+   },
+   "maxima": {
+    "random_4": 33,
+    "random_8": 9,
+    "random_16": 1,
+    "random_32": 0,
+    "cyclic_16": 24
+   }
+  },
+  {
+   "width": 256,
+   "seed": 6,
+   "pattern": "independent",
+   "warmup": 512,
+   "slots": 256,
+   "offline": {
+    "random": 89,
+    "cyclic": 112
+   },
+   "oldest": {
+    "random": 89,
+    "cyclic": 372
+   },
+   "pooled": 89,
+   "deficits": {
+    "random_4": 6219,
+    "random_8": 678,
+    "random_16": 7,
+    "random_32": 0,
+    "cyclic_16": 2302
+   },
+   "maxima": {
+    "random_4": 36,
+    "random_8": 9,
+    "random_16": 1,
+    "random_32": 0,
+    "cyclic_16": 28
+   }
+  },
+  {
+   "width": 256,
+   "seed": 7,
+   "pattern": "independent",
+   "warmup": 512,
+   "slots": 256,
+   "offline": {
+    "random": 160,
+    "cyclic": 188
+   },
+   "oldest": {
+    "random": 161,
+    "cyclic": 401
+   },
+   "pooled": 160,
+   "deficits": {
+    "random_4": 5772,
+    "random_8": 615,
+    "random_16": 6,
+    "random_32": 0,
+    "cyclic_16": 2422
+   },
+   "maxima": {
+    "random_4": 32,
+    "random_8": 8,
+    "random_16": 1,
+    "random_32": 0,
+    "cyclic_16": 24
+   }
+  },
+  {
+   "width": 256,
+   "seed": 8,
+   "pattern": "independent",
+   "warmup": 512,
+   "slots": 256,
+   "offline": {
+    "random": 50,
+    "cyclic": 56
+   },
+   "oldest": {
+    "random": 54,
+    "cyclic": 277
+   },
+   "pooled": 49,
+   "deficits": {
+    "random_4": 6117,
+    "random_8": 818,
+    "random_16": 34,
+    "random_32": 0,
+    "cyclic_16": 2319
+   },
+   "maxima": {
+    "random_4": 33,
+    "random_8": 9,
+    "random_16": 2,
+    "random_32": 0,
+    "cyclic_16": 25
+   }
+  },
+  {
+   "width": 256,
+   "seed": 9,
+   "pattern": "independent",
+   "warmup": 512,
+   "slots": 256,
+   "offline": {
+    "random": 98,
+    "cyclic": 109
+   },
+   "oldest": {
+    "random": 98,
+    "cyclic": 324
+   },
+   "pooled": 98,
+   "deficits": {
+    "random_4": 6141,
+    "random_8": 641,
+    "random_16": 3,
+    "random_32": 0,
+    "cyclic_16": 2113
+   },
+   "maxima": {
+    "random_4": 37,
+    "random_8": 9,
+    "random_16": 1,
+    "random_32": 0,
+    "cyclic_16": 22
+   }
+  },
+  {
+   "width": 256,
+   "seed": 10,
+   "pattern": "independent",
+   "warmup": 512,
+   "slots": 256,
+   "offline": {
+    "random": 35,
+    "cyclic": 54
+   },
+   "oldest": {
+    "random": 36,
+    "cyclic": 311
+   },
+   "pooled": 35,
+   "deficits": {
+    "random_4": 6021,
+    "random_8": 585,
+    "random_16": 4,
+    "random_32": 0,
+    "cyclic_16": 2226
+   },
+   "maxima": {
+    "random_4": 38,
+    "random_8": 7,
+    "random_16": 1,
+    "random_32": 0,
+    "cyclic_16": 26
+   }
+  },
+  {
+   "width": 256,
+   "seed": 11,
+   "pattern": "independent",
+   "warmup": 512,
+   "slots": 256,
+   "offline": {
+    "random": 0,
+    "cyclic": 14
+   },
+   "oldest": {
+    "random": 0,
+    "cyclic": 326
+   },
+   "pooled": 0,
+   "deficits": {
+    "random_4": 5928,
+    "random_8": 634,
+    "random_16": 16,
+    "random_32": 0,
+    "cyclic_16": 2345
+   },
+   "maxima": {
+    "random_4": 35,
+    "random_8": 7,
+    "random_16": 1,
+    "random_32": 0,
+    "cyclic_16": 25
+   }
+  },
+  {
+   "width": 256,
+   "seed": 0,
+   "pattern": "opposite",
+   "warmup": 512,
+   "slots": 256,
+   "offline": {
+    "random": 361,
+    "cyclic": 399
+   },
+   "oldest": {
+    "random": 362,
+    "cyclic": 674
+   },
+   "pooled": 361,
+   "deficits": {
+    "random_4": 6469,
+    "random_8": 835,
+    "random_16": 24,
+    "random_32": 0,
+    "cyclic_16": 3033
+   },
+   "maxima": {
+    "random_4": 36,
+    "random_8": 9,
+    "random_16": 2,
+    "random_32": 0,
+    "cyclic_16": 34
+   }
+  },
+  {
+   "width": 256,
+   "seed": 1,
+   "pattern": "opposite",
+   "warmup": 512,
+   "slots": 256,
+   "offline": {
+    "random": 122,
+    "cyclic": 213
+   },
+   "oldest": {
+    "random": 124,
+    "cyclic": 497
+   },
+   "pooled": 122,
+   "deficits": {
+    "random_4": 6212,
+    "random_8": 670,
+    "random_16": 9,
+    "random_32": 0,
+    "cyclic_16": 2968
+   },
+   "maxima": {
+    "random_4": 35,
+    "random_8": 7,
+    "random_16": 2,
+    "random_32": 0,
+    "cyclic_16": 30
+   }
+  },
+  {
+   "width": 256,
+   "seed": 2,
+   "pattern": "opposite",
+   "warmup": 512,
+   "slots": 256,
+   "offline": {
+    "random": 438,
+    "cyclic": 515
+   },
+   "oldest": {
+    "random": 440,
+    "cyclic": 784
+   },
+   "pooled": 438,
+   "deficits": {
+    "random_4": 6118,
+    "random_8": 728,
+    "random_16": 7,
+    "random_32": 0,
+    "cyclic_16": 3283
+   },
+   "maxima": {
+    "random_4": 31,
+    "random_8": 10,
+    "random_16": 1,
+    "random_32": 0,
+    "cyclic_16": 30
+   }
+  },
+  {
+   "width": 256,
+   "seed": 3,
+   "pattern": "opposite",
+   "warmup": 512,
+   "slots": 256,
+   "offline": {
+    "random": 310,
+    "cyclic": 408
+   },
+   "oldest": {
+    "random": 312,
+    "cyclic": 752
+   },
+   "pooled": 310,
+   "deficits": {
+    "random_4": 6570,
+    "random_8": 865,
+    "random_16": 16,
+    "random_32": 0,
+    "cyclic_16": 3184
+   },
+   "maxima": {
+    "random_4": 35,
+    "random_8": 9,
+    "random_16": 2,
+    "random_32": 0,
+    "cyclic_16": 33
+   }
+  },
+  {
+   "width": 256,
+   "seed": 4,
+   "pattern": "opposite",
+   "warmup": 512,
+   "slots": 256,
+   "offline": {
+    "random": 497,
+    "cyclic": 614
+   },
+   "oldest": {
+    "random": 497,
+    "cyclic": 953
+   },
+   "pooled": 497,
+   "deficits": {
+    "random_4": 6140,
+    "random_8": 674,
+    "random_16": 6,
+    "random_32": 0,
+    "cyclic_16": 3276
+   },
+   "maxima": {
+    "random_4": 35,
+    "random_8": 8,
+    "random_16": 1,
+    "random_32": 0,
+    "cyclic_16": 31
+   }
+  },
+  {
+   "width": 256,
+   "seed": 5,
+   "pattern": "opposite",
+   "warmup": 512,
+   "slots": 256,
+   "offline": {
+    "random": 143,
+    "cyclic": 263
+   },
+   "oldest": {
+    "random": 143,
+    "cyclic": 612
+   },
+   "pooled": 143,
+   "deficits": {
+    "random_4": 5894,
+    "random_8": 666,
+    "random_16": 6,
+    "random_32": 0,
+    "cyclic_16": 3020
+   },
+   "maxima": {
+    "random_4": 35,
+    "random_8": 7,
+    "random_16": 1,
+    "random_32": 0,
+    "cyclic_16": 28
+   }
+  },
+  {
+   "width": 256,
+   "seed": 6,
+   "pattern": "opposite",
+   "warmup": 512,
+   "slots": 256,
+   "offline": {
+    "random": 27,
+    "cyclic": 67
+   },
+   "oldest": {
+    "random": 28,
+    "cyclic": 482
+   },
+   "pooled": 27,
+   "deficits": {
+    "random_4": 6111,
+    "random_8": 665,
+    "random_16": 12,
+    "random_32": 0,
+    "cyclic_16": 2514
+   },
+   "maxima": {
+    "random_4": 34,
+    "random_8": 8,
+    "random_16": 1,
+    "random_32": 0,
+    "cyclic_16": 31
+   }
+  },
+  {
+   "width": 256,
+   "seed": 7,
+   "pattern": "opposite",
+   "warmup": 512,
+   "slots": 256,
+   "offline": {
+    "random": 220,
+    "cyclic": 347
+   },
+   "oldest": {
+    "random": 222,
+    "cyclic": 709
+   },
+   "pooled": 220,
+   "deficits": {
+    "random_4": 5748,
+    "random_8": 638,
+    "random_16": 4,
+    "random_32": 0,
+    "cyclic_16": 3391
+   },
+   "maxima": {
+    "random_4": 34,
+    "random_8": 9,
+    "random_16": 1,
+    "random_32": 0,
+    "cyclic_16": 31
+   }
+  },
+  {
+   "width": 256,
+   "seed": 8,
+   "pattern": "opposite",
+   "warmup": 512,
+   "slots": 256,
+   "offline": {
+    "random": 121,
+    "cyclic": 180
+   },
+   "oldest": {
+    "random": 125,
+    "cyclic": 427
+   },
+   "pooled": 121,
+   "deficits": {
+    "random_4": 6136,
+    "random_8": 803,
+    "random_16": 27,
+    "random_32": 0,
+    "cyclic_16": 2784
+   },
+   "maxima": {
+    "random_4": 35,
+    "random_8": 9,
+    "random_16": 2,
+    "random_32": 0,
+    "cyclic_16": 31
+   }
+  },
+  {
+   "width": 256,
+   "seed": 9,
+   "pattern": "opposite",
+   "warmup": 512,
+   "slots": 256,
+   "offline": {
+    "random": 163,
+    "cyclic": 217
+   },
+   "oldest": {
+    "random": 163,
+    "cyclic": 582
+   },
+   "pooled": 163,
+   "deficits": {
+    "random_4": 6068,
+    "random_8": 641,
+    "random_16": 3,
+    "random_32": 0,
+    "cyclic_16": 2852
+   },
+   "maxima": {
+    "random_4": 34,
+    "random_8": 9,
+    "random_16": 1,
+    "random_32": 0,
+    "cyclic_16": 36
+   }
+  },
+  {
+   "width": 256,
+   "seed": 10,
+   "pattern": "opposite",
+   "warmup": 512,
+   "slots": 256,
+   "offline": {
+    "random": 95,
+    "cyclic": 178
+   },
+   "oldest": {
+    "random": 95,
+    "cyclic": 503
+   },
+   "pooled": 95,
+   "deficits": {
+    "random_4": 5916,
+    "random_8": 628,
+    "random_16": 5,
+    "random_32": 0,
+    "cyclic_16": 2838
+   },
+   "maxima": {
+    "random_4": 32,
+    "random_8": 9,
+    "random_16": 1,
+    "random_32": 0,
+    "cyclic_16": 28
+   }
+  },
+  {
+   "width": 256,
+   "seed": 11,
+   "pattern": "opposite",
+   "warmup": 512,
+   "slots": 256,
+   "offline": {
+    "random": 222,
+    "cyclic": 262
+   },
+   "oldest": {
+    "random": 224,
+    "cyclic": 564
+   },
+   "pooled": 222,
+   "deficits": {
+    "random_4": 6054,
+    "random_8": 616,
+    "random_16": 11,
+    "random_32": 1,
+    "cyclic_16": 3100
+   },
+   "maxima": {
+    "random_4": 35,
+    "random_8": 7,
+    "random_16": 1,
+    "random_32": 1,
+    "cyclic_16": 30
+   }
+  }
+ ]
+}

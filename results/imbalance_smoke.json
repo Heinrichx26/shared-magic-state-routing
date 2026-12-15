@@ -1,0 +1,29 @@
+{
+ "verified": true,
+ "records": [
+  {
+   "width": 16,
+   "shift": -1,
+   "hazard": 1,
+   "capacity": 1.0,
+   "loss": 1.3194510918523412,
+   "limit": 1.6818997286610935
+  },
+  {
+   "width": 16,
+   "shift": 0,
+   "hazard": 1,
+   "capacity": 1.0,
+   "loss": 0.6629990548677352,
+   "limit": 1.0839379750064075
+  },
+  {
+   "width": 16,
+   "shift": 1,
+   "hazard": 1,
+   "capacity": 1.0,
+   "loss": 0.2551655224708185,
+   "limit": 0.6441749199323629
+  }
+ ]
+}

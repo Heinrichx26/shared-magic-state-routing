@@ -1,0 +1,32 @@
+{
+ "verified": true,
+ "revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+ "error": 2.2610626239330836e-16,
+ "records": [
+  {
+   "name": "adder_n28",
+   "url": "https://raw.githubusercontent.com/pnnl/QASMBench/357b942396d5c2b7cbc1c229c585a6ef5ccaebac/large/adder_n28/adder_n28.qasm",
+   "original": "18ffaae6478e1b9ab873e12035cb3071d826e27d4f51d1c77ec6685206b3a3cf",
+   "expanded": "58968c904c2a31203d4d98de061c4aa882b337b8e0ff2e9b02f4d71d11238be3",
+   "counts": {
+    "x": 13,
+    "cx": 51,
+    "ccx": 24,
+    "barrier": 1,
+    "measure": 28
+   }
+  },
+  {
+   "name": "multiplier_n45",
+   "url": "https://raw.githubusercontent.com/pnnl/QASMBench/357b942396d5c2b7cbc1c229c585a6ef5ccaebac/large/multiplier_n45/multiplier_n45.qasm",
+   "original": "606b3ce2308cf7ca71c7c0b800e76370c3530ad255906431099c4292bec13e34",
+   "expanded": "a289baf5fb5f68dccffe82771f2340cbc62afbab5ce50349c8d9d18647c136a2",
+   "counts": {
+    "x": 5,
+    "ccx": 378,
+    "cx": 306,
+    "measure": 9
+   }
+  }
+ ]
+}

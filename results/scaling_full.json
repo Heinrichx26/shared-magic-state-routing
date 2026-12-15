@@ -1,0 +1,2417 @@
+{
+ "verified": true,
+ "checks": [
+  [
+   1,
+   "balanced",
+   0,
+   8
+  ],
+  [
+   1,
+   "balanced",
+   1,
+   16
+  ],
+  [
+   1,
+   "general",
+   0,
+   8
+  ],
+  [
+   1,
+   "general",
+   1,
+   16
+  ],
+  [
+   1,
+   "different",
+   0,
+   8
+  ],
+  [
+   1,
+   "different",
+   1,
+   16
+  ],
+  [
+   2,
+   "balanced",
+   0,
+   8
+  ],
+  [
+   2,
+   "balanced",
+   1,
+   16
+  ],
+  [
+   2,
+   "balanced",
+   2,
+   24
+  ],
+  [
+   2,
+   "general",
+   0,
+   8
+  ],
+  [
+   2,
+   "general",
+   1,
+   16
+  ],
+  [
+   2,
+   "general",
+   2,
+   24
+  ],
+  [
+   2,
+   "different",
+   0,
+   8
+  ],
+  [
+   2,
+   "different",
+   1,
+   16
+  ],
+  [
+   2,
+   "different",
+   2,
+   24
+  ],
+  [
+   3,
+   "balanced",
+   0,
+   8
+  ],
+  [
+   3,
+   "balanced",
+   1,
+   16
+  ],
+  [
+   3,
+   "balanced",
+   2,
+   24
+  ],
+  [
+   3,
+   "balanced",
+   3,
+   32
+  ],
+  [
+   3,
+   "general",
+   0,
+   8
+  ],
+  [
+   3,
+   "general",
+   1,
+   16
+  ],
+  [
+   3,
+   "general",
+   2,
+   24
+  ],
+  [
+   3,
+   "general",
+   3,
+   32
+  ],
+  [
+   3,
+   "different",
+   0,
+   8
+  ],
+  [
+   3,
+   "different",
+   1,
+   16
+  ],
+  [
+   3,
+   "different",
+   2,
+   24
+  ],
+  [
+   3,
+   "different",
+   3,
+   32
+  ],
+  [
+   4,
+   "balanced",
+   0,
+   8
+  ],
+  [
+   4,
+   "balanced",
+   1,
+   16
+  ],
+  [
+   4,
+   "balanced",
+   2,
+   24
+  ],
+  [
+   4,
+   "balanced",
+   3,
+   32
+  ],
+  [
+   4,
+   "balanced",
+   4,
+   40
+  ],
+  [
+   4,
+   "general",
+   0,
+   8
+  ],
+  [
+   4,
+   "general",
+   1,
+   16
+  ],
+  [
+   4,
+   "general",
+   2,
+   24
+  ],
+  [
+   4,
+   "general",
+   3,
+   32
+  ],
+  [
+   4,
+   "general",
+   4,
+   40
+  ],
+  [
+   4,
+   "different",
+   0,
+   8
+  ],
+  [
+   4,
+   "different",
+   1,
+   16
+  ],
+  [
+   4,
+   "different",
+   2,
+   24
+  ],
+  [
+   4,
+   "different",
+   3,
+   32
+  ],
+  [
+   4,
+   "different",
+   4,
+   40
+  ],
+  [
+   5,
+   "balanced",
+   0,
+   8
+  ],
+  [
+   5,
+   "balanced",
+   1,
+   16
+  ],
+  [
+   5,
+   "balanced",
+   2,
+   24
+  ],
+  [
+   5,
+   "balanced",
+   3,
+   32
+  ],
+  [
+   5,
+   "balanced",
+   4,
+   40
+  ],
+  [
+   5,
+   "balanced",
+   5,
+   48
+  ],
+  [
+   5,
+   "general",
+   0,
+   8
+  ],
+  [
+   5,
+   "general",
+   1,
+   16
+  ],
+  [
+   5,
+   "general",
+   2,
+   24
+  ],
+  [
+   5,
+   "general",
+   3,
+   32
+  ],
+  [
+   5,
+   "general",
+   4,
+   40
+  ],
+  [
+   5,
+   "general",
+   5,
+   48
+  ],
+  [
+   5,
+   "different",
+   0,
+   8
+  ],
+  [
+   5,
+   "different",
+   1,
+   16
+  ],
+  [
+   5,
+   "different",
+   2,
+   24
+  ],
+  [
+   5,
+   "different",
+   3,
+   32
+  ],
+  [
+   5,
+   "different",
+   4,
+   40
+  ],
+  [
+   5,
+   "different",
+   5,
+   48
+  ],
+  [
+   6,
+   "balanced",
+   0,
+   8
+  ],
+  [
+   6,
+   "balanced",
+   1,
+   16
+  ],
+  [
+   6,
+   "balanced",
+   2,
+   24
+  ],
+  [
+   6,
+   "balanced",
+   3,
+   32
+  ],
+  [
+   6,
+   "balanced",
+   4,
+   40
+  ],
+  [
+   6,
+   "balanced",
+   5,
+   48
+  ],
+  [
+   6,
+   "balanced",
+   6,
+   56
+  ],
+  [
+   6,
+   "general",
+   0,
+   8
+  ],
+  [
+   6,
+   "general",
+   1,
+   16
+  ],
+  [
+   6,
+   "general",
+   2,
+   24
+  ],
+  [
+   6,
+   "general",
+   3,
+   32
+  ],
+  [
+   6,
+   "general",
+   4,
+   40
+  ],
+  [
+   6,
+   "general",
+   5,
+   48
+  ],
+  [
+   6,
+   "general",
+   6,
+   56
+  ],
+  [
+   6,
+   "different",
+   0,
+   8
+  ],
+  [
+   6,
+   "different",
+   1,
+   16
+  ],
+  [
+   6,
+   "different",
+   2,
+   24
+  ],
+  [
+   6,
+   "different",
+   3,
+   32
+  ],
+  [
+   6,
+   "different",
+   4,
+   40
+  ],
+  [
+   6,
+   "different",
+   5,
+   48
+  ],
+  [
+   6,
+   "different",
+   6,
+   56
+  ],
+  [
+   7,
+   "balanced",
+   0,
+   8
+  ],
+  [
+   7,
+   "balanced",
+   1,
+   16
+  ],
+  [
+   7,
+   "balanced",
+   2,
+   24
+  ],
+  [
+   7,
+   "balanced",
+   3,
+   32
+  ],
+  [
+   7,
+   "balanced",
+   4,
+   40
+  ],
+  [
+   7,
+   "balanced",
+   5,
+   48
+  ],
+  [
+   7,
+   "balanced",
+   6,
+   56
+  ],
+  [
+   7,
+   "balanced",
+   7,
+   64
+  ],
+  [
+   7,
+   "general",
+   0,
+   8
+  ],
+  [
+   7,
+   "general",
+   1,
+   16
+  ],
+  [
+   7,
+   "general",
+   2,
+   24
+  ],
+  [
+   7,
+   "general",
+   3,
+   32
+  ],
+  [
+   7,
+   "general",
+   4,
+   40
+  ],
+  [
+   7,
+   "general",
+   5,
+   48
+  ],
+  [
+   7,
+   "general",
+   6,
+   56
+  ],
+  [
+   7,
+   "general",
+   7,
+   64
+  ],
+  [
+   7,
+   "different",
+   0,
+   8
+  ],
+  [
+   7,
+   "different",
+   1,
+   16
+  ],
+  [
+   7,
+   "different",
+   2,
+   24
+  ],
+  [
+   7,
+   "different",
+   3,
+   32
+  ],
+  [
+   7,
+   "different",
+   4,
+   40
+  ],
+  [
+   7,
+   "different",
+   5,
+   48
+  ],
+  [
+   7,
+   "different",
+   6,
+   56
+  ],
+  [
+   7,
+   "different",
+   7,
+   64
+  ]
+ ],
+ "records": [
+  {
+   "width": 2,
+   "slots": 0,
+   "probability": 0.25,
+   "loss": 0.5,
+   "service": 0.0,
+   "variance": 1.25,
+   "predicted": null,
+   "mean_occupancy": 0.0
+  },
+  {
+   "width": 2,
+   "slots": 1,
+   "probability": 0.25,
+   "loss": 0.30859375,
+   "service": 0.19140625,
+   "variance": 1.25,
+   "predicted": 1.25,
+   "mean_occupancy": 0.4375
+  },
+  {
+   "width": 2,
+   "slots": 2,
+   "probability": 0.25,
+   "loss": 0.3046875,
+   "service": 0.1953125,
+   "variance": 1.25,
+   "predicted": 1.25,
+   "mean_occupancy": 0.5
+  },
+  {
+   "width": 2,
+   "slots": 0,
+   "probability": 0.5,
+   "loss": 0.4999999999999999,
+   "service": 0.5000000000000001,
+   "variance": 1.9999999999999996,
+   "predicted": null,
+   "mean_occupancy": 0.0
+  },
+  {
+   "width": 2,
+   "slots": 1,
+   "probability": 0.5,
+   "loss": 0.3749999999999999,
+   "service": 0.6250000000000001,
+   "variance": 1.9999999999999996,
+   "predicted": 0.9999999999999998,
+   "mean_occupancy": 0.49999999999999994
+  },
+  {
+   "width": 2,
+   "slots": 2,
+   "probability": 0.5,
+   "loss": 0.31249999999999994,
+   "service": 0.6875,
+   "variance": 1.9999999999999996,
+   "predicted": 0.9999999999999998,
+   "mean_occupancy": 0.7499999999999998
+  },
+  {
+   "width": 2,
+   "slots": 0,
+   "probability": 0.75,
+   "loss": 0.49999999999999994,
+   "service": 1.0,
+   "variance": 1.25,
+   "predicted": null,
+   "mean_occupancy": 0.0
+  },
+  {
+   "width": 2,
+   "slots": 1,
+   "probability": 0.75,
+   "loss": 0.28124999999999994,
+   "service": 1.21875,
+   "variance": 1.25,
+   "predicted": 0.625,
+   "mean_occupancy": 0.5
+  },
+  {
+   "width": 2,
+   "slots": 2,
+   "probability": 0.75,
+   "loss": 0.19374999999999998,
+   "service": 1.30625,
+   "variance": 1.25,
+   "predicted": 0.4166666666666667,
+   "mean_occupancy": 1.0
+  },
+  {
+   "width": 4,
+   "slots": 0,
+   "probability": 0.25,
+   "loss": 0.6328125000000001,
+   "service": 0.3671874999999999,
+   "variance": 2.765625,
+   "predicted": null,
+   "mean_occupancy": 0.0
+  },
+  {
+   "width": 4,
+   "slots": 1,
+   "probability": 0.25,
+   "loss": 0.47460937500000006,
+   "service": 0.525390625,
+   "variance": 2.765625,
+   "predicted": 1.3828125,
+   "mean_occupancy": 0.5
+  },
+  {
+   "width": 4,
+   "slots": 2,
+   "probability": 0.25,
+   "loss": 0.40611267089843756,
+   "service": 0.5938873291015625,
+   "variance": 2.765625,
+   "predicted": 1.3828125,
+   "mean_occupancy": 0.76171875
+  },
+  {
+   "width": 4,
+   "slots": 3,
+   "probability": 0.25,
+   "loss": 0.40353393554687506,
+   "service": 0.596466064453125,
+   "variance": 2.765625,
+   "predicted": 1.3828125,
+   "mean_occupancy": 0.8125
+  },
+  {
+   "width": 4,
+   "slots": 4,
+   "probability": 0.25,
+   "loss": 0.40351867675781256,
+   "service": 0.5964813232421875,
+   "variance": 2.765625,
+   "predicted": 1.3828125,
+   "mean_occupancy": 0.81640625
+  },
+  {
+   "width": 4,
+   "slots": 0,
+   "probability": 0.5,
+   "loss": 0.75,
+   "service": 1.25,
+   "variance": 4.0,
+   "predicted": null,
+   "mean_occupancy": 0.0
+  },
+  {
+   "width": 4,
+   "slots": 1,
+   "probability": 0.5,
+   "loss": 0.59375,
+   "service": 1.40625,
+   "variance": 4.0,
+   "predicted": 2.0,
+   "mean_occupancy": 0.5
+  },
+  {
+   "width": 4,
+   "slots": 2,
+   "probability": 0.5,
+   "loss": 0.4375,
+   "service": 1.5625,
+   "variance": 4.0,
+   "predicted": 1.0,
+   "mean_occupancy": 1.0
+  },
+  {
+   "width": 4,
+   "slots": 3,
+   "probability": 0.5,
+   "loss": 0.39843749999999994,
+   "service": 1.6015625,
+   "variance": 4.0,
+   "predicted": 1.0,
+   "mean_occupancy": 1.2916666666666665
+  },
+  {
+   "width": 4,
+   "slots": 4,
+   "probability": 0.5,
+   "loss": 0.39453124999999994,
+   "service": 1.60546875,
+   "variance": 4.0,
+   "predicted": 1.0,
+   "mean_occupancy": 1.354166666666667
+  },
+  {
+   "width": 4,
+   "slots": 0,
+   "probability": 0.75,
+   "loss": 0.6328125000000002,
+   "service": 2.3671875,
+   "variance": 2.7656250000000004,
+   "predicted": null,
+   "mean_occupancy": 0.0
+  },
+  {
+   "width": 4,
+   "slots": 2,
+   "probability": 0.75,
+   "loss": 0.3415749289772729,
+   "service": 2.658425071022727,
+   "variance": 2.7656250000000004,
+   "predicted": 0.6914062500000001,
+   "mean_occupancy": 0.9999999999999999
+  },
+  {
+   "width": 4,
+   "slots": 3,
+   "probability": 0.75,
+   "loss": 0.2765480324074075,
+   "service": 2.7234519675925926,
+   "variance": 2.7656250000000004,
+   "predicted": 0.46093750000000006,
+   "mean_occupancy": 1.5
+  },
+  {
+   "width": 4,
+   "slots": 4,
+   "probability": 0.75,
+   "loss": 0.24868695972467827,
+   "service": 2.751313040275322,
+   "variance": 2.7656250000000004,
+   "predicted": 0.46093750000000006,
+   "mean_occupancy": 1.7974822646331705
+  },
+  {
+   "width": 8,
+   "slots": 0,
+   "probability": 0.25,
+   "loss": 0.93438720703125,
+   "service": 1.06561279296875,
+   "variance": 5.797363281249998,
+   "predicted": null,
+   "mean_occupancy": 0.0
+  },
+  {
+   "width": 8,
+   "slots": 1,
+   "probability": 0.25,
+   "loss": 0.7508468627929688,
+   "service": 1.2491531372070312,
+   "variance": 5.797363281249998,
+   "predicted": 2.898681640624999,
+   "mean_occupancy": 0.5
+  },
+  {
+   "width": 8,
+   "slots": 2,
+   "probability": 0.25,
+   "loss": 0.5887837269639103,
+   "service": 1.4112162730360898,
+   "variance": 5.797363281249998,
+   "predicted": 1.4493408203124996,
+   "mean_occupancy": 0.9999999999999999
+  },
+  {
+   "width": 8,
+   "slots": 3,
+   "probability": 0.25,
+   "loss": 0.5356020481517504,
+   "service": 1.4643979518482495,
+   "variance": 5.797363281249998,
+   "predicted": 1.4493408203124996,
+   "mean_occupancy": 1.309416116812992
+  },
+  {
+   "width": 8,
+   "slots": 5,
+   "probability": 0.25,
+   "loss": 0.5231269833780139,
+   "service": 1.4768730166219861,
+   "variance": 5.797363281249998,
+   "predicted": 1.4493408203124996,
+   "mean_occupancy": 1.4477719534909812
+  },
+  {
+   "width": 8,
+   "slots": 8,
+   "probability": 0.25,
+   "loss": 0.523108972763574,
+   "service": 1.476891027236426,
+   "variance": 5.797363281249998,
+   "predicted": 1.4493408203124996,
+   "mean_occupancy": 1.452395366576919
+  },
+  {
+   "width": 8,
+   "slots": 0,
+   "probability": 0.5,
+   "loss": 1.0937499999999996,
+   "service": 2.9062500000000004,
+   "variance": 7.999999999999995,
+   "predicted": null,
+   "mean_occupancy": 0.0
+  },
+  {
+   "width": 8,
+   "slots": 2,
+   "probability": 0.5,
+   "loss": 0.7304687499999997,
+   "service": 3.2695312500000004,
+   "variance": 7.999999999999995,
+   "predicted": 1.9999999999999987,
+   "mean_occupancy": 1.0
+  },
+  {
+   "width": 8,
+   "slots": 3,
+   "probability": 0.5,
+   "loss": 0.6328932076446278,
+   "service": 3.367106792355372,
+   "variance": 7.999999999999995,
+   "predicted": 1.3333333333333324,
+   "mean_occupancy": 1.5
+  },
+  {
+   "width": 8,
+   "slots": 4,
+   "probability": 0.5,
+   "loss": 0.535317665289256,
+   "service": 3.4646823347107443,
+   "variance": 7.999999999999995,
+   "predicted": 0.9999999999999993,
+   "mean_occupancy": 2.0
+  },
+  {
+   "width": 8,
+   "slots": 5,
+   "probability": 0.5,
+   "loss": 0.4961067801371808,
+   "service": 3.503893219862819,
+   "variance": 7.999999999999995,
+   "predicted": 0.9999999999999993,
+   "mean_occupancy": 2.3459789755916334
+  },
+  {
+   "width": 8,
+   "slots": 8,
+   "probability": 0.5,
+   "loss": 0.48477137914619844,
+   "service": 3.5152286208538017,
+   "variance": 7.999999999999995,
+   "predicted": 0.9999999999999993,
+   "mean_occupancy": 2.5036026527702657
+  },
+  {
+   "width": 8,
+   "slots": 0,
+   "probability": 0.75,
+   "loss": 0.9343872070312499,
+   "service": 5.06561279296875,
+   "variance": 5.797363281249999,
+   "predicted": null,
+   "mean_occupancy": 0.0
+  },
+  {
+   "width": 8,
+   "slots": 3,
+   "probability": 0.75,
+   "loss": 0.4991572662419769,
+   "service": 5.500842733758023,
+   "variance": 5.797363281249999,
+   "predicted": 0.9662272135416665,
+   "mean_occupancy": 1.4999999999999998
+  },
+  {
+   "width": 8,
+   "slots": 5,
+   "probability": 0.75,
+   "loss": 0.36866707258068815,
+   "service": 5.631332927419312,
+   "variance": 5.797363281249999,
+   "predicted": 0.5797363281249999,
+   "mean_occupancy": 2.499999999999999
+  },
+  {
+   "width": 8,
+   "slots": 6,
+   "probability": 0.75,
+   "loss": 0.3262081975979241,
+   "service": 5.673791802402076,
+   "variance": 5.797363281249999,
+   "predicted": 0.48311360677083326,
+   "mean_occupancy": 2.9999999999999982
+  },
+  {
+   "width": 8,
+   "slots": 8,
+   "probability": 0.75,
+   "loss": 0.3007440187168446,
+   "service": 5.699255981283155,
+   "variance": 5.797363281249999,
+   "predicted": 0.48311360677083326,
+   "mean_occupancy": 3.4237823587576934
+  },
+  {
+   "width": 16,
+   "slots": 0,
+   "probability": 0.25,
+   "loss": 1.3511943910270903,
+   "service": 2.6488056089729097,
+   "variance": 11.82009781897058,
+   "predicted": null,
+   "mean_occupancy": 0.0
+  },
+  {
+   "width": 16,
+   "slots": 2,
+   "probability": 0.25,
+   "loss": 0.9630620040424507,
+   "service": 3.0369379959575493,
+   "variance": 11.82009781897058,
+   "predicted": 2.955024454742645,
+   "mean_occupancy": 1.0
+  },
+  {
+   "width": 16,
+   "slots": 4,
+   "probability": 0.25,
+   "loss": 0.7307199769785151,
+   "service": 3.269280023021485,
+   "variance": 11.82009781897058,
+   "predicted": 1.4775122273713226,
+   "mean_occupancy": 2.0
+  },
+  {
+   "width": 16,
+   "slots": 8,
+   "probability": 0.25,
+   "loss": 0.6531226791351988,
+   "service": 3.346877320864801,
+   "variance": 11.82009781897058,
+   "predicted": 1.4775122273713226,
+   "mean_occupancy": 2.6242397361996015
+  },
+  {
+   "width": 16,
+   "slots": 16,
+   "probability": 0.25,
+   "loss": 0.6530640953174472,
+   "service": 3.3469359046825526,
+   "variance": 11.82009781897058,
+   "predicted": 1.4775122273713226,
+   "mean_occupancy": 2.633681326136214
+  },
+  {
+   "width": 16,
+   "slots": 0,
+   "probability": 0.5,
+   "loss": 1.571044921875,
+   "service": 6.428955078125,
+   "variance": 16.0,
+   "predicted": null,
+   "mean_occupancy": 0.0
+  },
+  {
+   "width": 16,
+   "slots": 4,
+   "probability": 0.5,
+   "loss": 0.9108349802460354,
+   "service": 7.089165019753965,
+   "variance": 16.0,
+   "predicted": 2.0,
+   "mean_occupancy": 2.0
+  },
+  {
+   "width": 16,
+   "slots": 8,
+   "probability": 0.5,
+   "loss": 0.6254898271831416,
+   "service": 7.3745101728168585,
+   "variance": 16.0,
+   "predicted": 1.0,
+   "mean_occupancy": 4.0
+  },
+  {
+   "width": 16,
+   "slots": 16,
+   "probability": 0.5,
+   "loss": 0.5732852979755853,
+   "service": 7.426714702024415,
+   "variance": 16.0,
+   "predicted": 1.0,
+   "mean_occupancy": 4.704503611867421
+  },
+  {
+   "width": 16,
+   "slots": 0,
+   "probability": 0.75,
+   "loss": 1.3511943910270932,
+   "service": 10.648805608972907,
+   "variance": 11.820097818970684,
+   "predicted": null,
+   "mean_occupancy": 0.0
+  },
+  {
+   "width": 16,
+   "slots": 4,
+   "probability": 0.75,
+   "loss": 0.730719976978518,
+   "service": 11.269280023021482,
+   "variance": 11.820097818970684,
+   "predicted": 1.4775122273713355,
+   "mean_occupancy": 2.0
+  },
+  {
+   "width": 16,
+   "slots": 6,
+   "probability": 0.75,
+   "loss": 0.5863695366935422,
+   "service": 11.413630463306458,
+   "variance": 11.820097818970684,
+   "predicted": 0.9850081515808903,
+   "mean_occupancy": 3.000000000000001
+  },
+  {
+   "width": 16,
+   "slots": 8,
+   "probability": 0.75,
+   "loss": 0.4896547630879673,
+   "service": 11.510345236912032,
+   "variance": 11.820097818970684,
+   "predicted": 0.7387561136856677,
+   "mean_occupancy": 4.000000000000001
+  },
+  {
+   "width": 16,
+   "slots": 12,
+   "probability": 0.75,
+   "loss": 0.36788341259128216,
+   "service": 11.632116587408717,
+   "variance": 11.820097818970684,
+   "predicted": 0.49250407579044514,
+   "mean_occupancy": 6.0
+  },
+  {
+   "width": 16,
+   "slots": 16,
+   "probability": 0.75,
+   "loss": 0.34473041594159937,
+   "service": 11.6552695840584,
+   "variance": 11.820097818970684,
+   "predicted": 0.49250407579044514,
+   "mean_occupancy": 6.59506543452865
+  },
+  {
+   "width": 32,
+   "slots": 0,
+   "probability": 0.25,
+   "loss": 1.9324897109416308,
+   "service": 6.067510289058369,
+   "variance": 23.831314344291002,
+   "predicted": null,
+   "mean_occupancy": 0.0
+  },
+  {
+   "width": 32,
+   "slots": 4,
+   "probability": 0.25,
+   "loss": 1.2193975642905,
+   "service": 6.7806024357095005,
+   "variance": 23.831314344291002,
+   "predicted": 2.9789142930363752,
+   "mean_occupancy": 2.0
+  },
+  {
+   "width": 32,
+   "slots": 6,
+   "probability": 0.25,
+   "loss": 1.014439850186283,
+   "service": 6.9855601498137165,
+   "variance": 23.831314344291002,
+   "predicted": 1.98594286202425,
+   "mean_occupancy": 3.0
+  },
+  {
+   "width": 32,
+   "slots": 8,
+   "probability": 0.25,
+   "loss": 0.8670438465906531,
+   "service": 7.132956153409347,
+   "variance": 23.831314344291002,
+   "predicted": 1.4894571465181876,
+   "mean_occupancy": 4.0
+  },
+  {
+   "width": 32,
+   "slots": 14,
+   "probability": 0.25,
+   "loss": 0.7855477306111335,
+   "service": 7.214452269388866,
+   "variance": 23.831314344291002,
+   "predicted": 1.4894571465181876,
+   "mean_occupancy": 4.872214907542655
+  },
+  {
+   "width": 32,
+   "slots": 32,
+   "probability": 0.25,
+   "loss": 0.7855240572266192,
+   "service": 7.2144759427733804,
+   "variance": 23.831314344291002,
+   "predicted": 1.4894571465181876,
+   "mean_occupancy": 4.879120247702291
+  },
+  {
+   "width": 32,
+   "slots": 0,
+   "probability": 0.5,
+   "loss": 2.2391989454627015,
+   "service": 13.760801054537298,
+   "variance": 31.999999999999844,
+   "predicted": null,
+   "mean_occupancy": 0.0
+  },
+  {
+   "width": 32,
+   "slots": 6,
+   "probability": 0.5,
+   "loss": 1.2621949981718292,
+   "service": 14.737805001828171,
+   "variance": 31.999999999999844,
+   "predicted": 2.6666666666666536,
+   "mean_occupancy": 3.000000000000001
+  },
+  {
+   "width": 32,
+   "slots": 8,
+   "probability": 0.5,
+   "loss": 1.0903420863876607,
+   "service": 14.909657913612339,
+   "variance": 31.999999999999844,
+   "predicted": 1.9999999999999902,
+   "mean_occupancy": 4.000000000000001
+  },
+  {
+   "width": 32,
+   "slots": 14,
+   "probability": 0.5,
+   "loss": 0.7735551932614015,
+   "service": 15.226444806738598,
+   "variance": 31.999999999999844,
+   "predicted": 1.1428571428571372,
+   "mean_occupancy": 7.0000000000000036
+  },
+  {
+   "width": 32,
+   "slots": 16,
+   "probability": 0.5,
+   "loss": 0.7053557326364057,
+   "service": 15.294644267363594,
+   "variance": 31.999999999999844,
+   "predicted": 0.9999999999999951,
+   "mean_occupancy": 8.000000000000004
+  },
+  {
+   "width": 32,
+   "slots": 32,
+   "probability": 0.5,
+   "loss": 0.6563569628326678,
+   "service": 15.343643037167332,
+   "variance": 31.999999999999844,
+   "predicted": 0.9999999999999951,
+   "mean_occupancy": 8.978516597550822
+  },
+  {
+   "width": 32,
+   "slots": 0,
+   "probability": 0.75,
+   "loss": 1.9324897109416312,
+   "service": 22.06751028905837,
+   "variance": 23.831314344291044,
+   "predicted": null,
+   "mean_occupancy": 0.0
+  },
+  {
+   "width": 32,
+   "slots": 6,
+   "probability": 0.75,
+   "loss": 1.0144398501862832,
+   "service": 22.98556014981372,
+   "variance": 23.831314344291044,
+   "predicted": 1.9859428620242536,
+   "mean_occupancy": 2.999999999999999
+  },
+  {
+   "width": 32,
+   "slots": 12,
+   "probability": 0.75,
+   "loss": 0.6717990456704773,
+   "service": 23.32820095432952,
+   "variance": 23.831314344291044,
+   "predicted": 0.9929714310121268,
+   "mean_occupancy": 5.999999999999998
+  },
+  {
+   "width": 32,
+   "slots": 14,
+   "probability": 0.75,
+   "loss": 0.6037562970581587,
+   "service": 23.39624370294184,
+   "variance": 23.831314344291044,
+   "predicted": 0.8511183694389659,
+   "mean_occupancy": 6.999999999999997
+  },
+  {
+   "width": 32,
+   "slots": 24,
+   "probability": 0.75,
+   "loss": 0.40076292159517113,
+   "service": 23.59923707840483,
+   "variance": 23.831314344291044,
+   "predicted": 0.4964857155060634,
+   "mean_occupancy": 11.999999999999991
+  },
+  {
+   "width": 32,
+   "slots": 32,
+   "probability": 0.75,
+   "loss": 0.3811944274241205,
+   "service": 23.61880557257588,
+   "variance": 23.831314344291044,
+   "predicted": 0.4964857155060634,
+   "mean_occupancy": 12.827781222194334
+  },
+  {
+   "width": 64,
+   "slots": 0,
+   "probability": 0.25,
+   "loss": 2.7484037897595357,
+   "service": 13.251596210240464,
+   "variance": 47.8329453312685,
+   "predicted": null,
+   "mean_occupancy": 0.0
+  },
+  {
+   "width": 64,
+   "slots": 8,
+   "probability": 0.25,
+   "loss": 1.4856615564053588,
+   "service": 14.51433844359464,
+   "variance": 47.8329453312685,
+   "predicted": 2.989559083204281,
+   "mean_occupancy": 4.000000000000001
+  },
+  {
+   "width": 64,
+   "slots": 16,
+   "probability": 0.25,
+   "loss": 0.9925988315282069,
+   "service": 15.007401168471793,
+   "variance": 47.8329453312685,
+   "predicted": 1.4947795416021405,
+   "mean_occupancy": 8.0
+  },
+  {
+   "width": 64,
+   "slots": 23,
+   "probability": 0.25,
+   "loss": 0.9144335970874519,
+   "service": 15.085566402912548,
+   "variance": 47.8329453312685,
+   "predicted": 1.4947795416021405,
+   "mean_occupancy": 9.19361604967277
+  },
+  {
+   "width": 64,
+   "slots": 64,
+   "probability": 0.25,
+   "loss": 0.9142791661273835,
+   "service": 15.085720833872617,
+   "variance": 47.8329453312685,
+   "predicted": 1.4947795416021405,
+   "mean_occupancy": 9.215805593853958
+  },
+  {
+   "width": 64,
+   "slots": 0,
+   "probability": 0.5,
+   "loss": 3.179096119934912,
+   "service": 28.82090388006509,
+   "variance": 63.99999999999872,
+   "predicted": null,
+   "mean_occupancy": 0.0
+  },
+  {
+   "width": 64,
+   "slots": 8,
+   "probability": 0.5,
+   "loss": 1.840636796957571,
+   "service": 30.159363203042428,
+   "variance": 63.99999999999872,
+   "predicted": 3.99999999999992,
+   "mean_occupancy": 4.000000000000007
+  },
+  {
+   "width": 64,
+   "slots": 16,
+   "probability": 0.5,
+   "loss": 1.26060736090707,
+   "service": 30.73939263909293,
+   "variance": 63.99999999999872,
+   "predicted": 1.99999999999996,
+   "mean_occupancy": 8.00000000000002
+  },
+  {
+   "width": 64,
+   "slots": 23,
+   "probability": 0.5,
+   "loss": 0.9889936276624016,
+   "service": 31.011006372337597,
+   "variance": 63.99999999999872,
+   "predicted": 1.3913043478260592,
+   "mean_occupancy": 11.500000000000032
+  },
+  {
+   "width": 64,
+   "slots": 32,
+   "probability": 0.5,
+   "loss": 0.7731970773643221,
+   "service": 31.226802922635677,
+   "variance": 63.99999999999872,
+   "predicted": 0.99999999999998,
+   "mean_occupancy": 16.000000000000085
+  },
+  {
+   "width": 64,
+   "slots": 64,
+   "probability": 0.5,
+   "loss": 0.7303802827157642,
+   "service": 31.269619717284236,
+   "variance": 63.99999999999872,
+   "predicted": 0.99999999999998,
+   "mean_occupancy": 17.35508977150007
+  },
+  {
+   "width": 64,
+   "slots": 0,
+   "probability": 0.75,
+   "loss": 2.748403789759534,
+   "service": 45.251596210240464,
+   "variance": 47.83294533126865,
+   "predicted": null,
+   "mean_occupancy": 0.0
+  },
+  {
+   "width": 64,
+   "slots": 8,
+   "probability": 0.75,
+   "loss": 1.4856615564053561,
+   "service": 46.514338443594646,
+   "variance": 47.83294533126865,
+   "predicted": 2.9895590832042904,
+   "mean_occupancy": 4.000000000000003
+  },
+  {
+   "width": 64,
+   "slots": 23,
+   "probability": 0.75,
+   "loss": 0.76929089656945,
+   "service": 47.23070910343055,
+   "variance": 47.83294533126865,
+   "predicted": 1.039846637636275,
+   "mean_occupancy": 11.500000000000021
+  },
+  {
+   "width": 64,
+   "slots": 24,
+   "probability": 0.75,
+   "loss": 0.7452623528363417,
+   "service": 47.25473764716366,
+   "variance": 47.83294533126865,
+   "predicted": 0.9965196944014302,
+   "mean_occupancy": 12.000000000000018
+  },
+  {
+   "width": 64,
+   "slots": 48,
+   "probability": 0.75,
+   "loss": 0.4263924355992562,
+   "service": 47.573607564400746,
+   "variance": 47.83294533126865,
+   "predicted": 0.4982598472007151,
+   "mean_occupancy": 24.00000000000012
+  },
+  {
+   "width": 64,
+   "slots": 64,
+   "probability": 0.75,
+   "loss": 0.41062428590752775,
+   "service": 47.58937571409247,
+   "variance": 47.83294533126865,
+   "predicted": 0.4982598472007151,
+   "mean_occupancy": 25.149008277567273
+  },
+  {
+   "width": 128,
+   "slots": 0,
+   "probability": 0.25,
+   "loss": 3.897808486027972,
+   "service": 28.102191513972027,
+   "variance": 95.83170694570516,
+   "predicted": null,
+   "mean_occupancy": 0.0
+  },
+  {
+   "width": 128,
+   "slots": 12,
+   "probability": 0.25,
+   "loss": 2.04531281324758,
+   "service": 29.95468718675242,
+   "variance": 95.83170694570516,
+   "predicted": 3.9929877894043817,
+   "mean_occupancy": 5.999999999999998
+  },
+  {
+   "width": 128,
+   "slots": 16,
+   "probability": 0.25,
+   "loss": 1.7470157316264265,
+   "service": 30.252984268373574,
+   "variance": 95.83170694570516,
+   "predicted": 2.9947408420532864,
+   "mean_occupancy": 7.999999999999998
+  },
+  {
+   "width": 128,
+   "slots": 32,
+   "probability": 0.25,
+   "loss": 1.1032916452632329,
+   "service": 30.896708354736766,
+   "variance": 95.83170694570516,
+   "predicted": 1.4973704210266432,
+   "mean_occupancy": 15.99999999999999
+  },
+  {
+   "width": 128,
+   "slots": 39,
+   "probability": 0.25,
+   "loss": 1.0345626561468921,
+   "service": 30.965437343853107,
+   "variance": 95.83170694570516,
+   "predicted": 1.4973704210266432,
+   "mean_occupancy": 17.57589590447918
+  },
+  {
+   "width": 128,
+   "slots": 128,
+   "probability": 0.25,
+   "loss": 1.033057251251475,
+   "service": 30.966942748748526,
+   "variance": 95.83170694570516,
+   "predicted": 1.4973704210266432,
+   "mean_occupancy": 17.678981068279427
+  },
+  {
+   "width": 128,
+   "slots": 0,
+   "probability": 0.5,
+   "loss": 4.504709898880957,
+   "service": 59.49529010111904,
+   "variance": 128.00000000000253,
+   "predicted": null,
+   "mean_occupancy": 0.0
+  },
+  {
+   "width": 128,
+   "slots": 12,
+   "probability": 0.5,
+   "loss": 2.537348183901208,
+   "service": 61.46265181609879,
+   "variance": 128.00000000000253,
+   "predicted": 5.333333333333439,
+   "mean_occupancy": 6.000000000000008
+  },
+  {
+   "width": 128,
+   "slots": 32,
+   "probability": 0.5,
+   "loss": 1.4150135976368199,
+   "service": 62.58498640236318,
+   "variance": 128.00000000000253,
+   "predicted": 2.0000000000000395,
+   "mean_occupancy": 16.000000000000043
+  },
+  {
+   "width": 128,
+   "slots": 39,
+   "probability": 0.5,
+   "loss": 1.225828181909134,
+   "service": 62.77417181809086,
+   "variance": 128.00000000000253,
+   "predicted": 1.6410256410256734,
+   "mean_occupancy": 19.50000000000007
+  },
+  {
+   "width": 128,
+   "slots": 64,
+   "probability": 0.5,
+   "loss": 0.8287074133571112,
+   "service": 63.17129258664289,
+   "variance": 128.00000000000253,
+   "predicted": 1.0000000000000198,
+   "mean_occupancy": 32.0000000000002
+  },
+  {
+   "width": 128,
+   "slots": 128,
+   "probability": 0.5,
+   "loss": 0.7932508976312799,
+   "service": 63.20674910236872,
+   "variance": 128.00000000000253,
+   "predicted": 1.0000000000000198,
+   "mean_occupancy": 33.87768937526871
+  },
+  {
+   "width": 128,
+   "slots": 0,
+   "probability": 0.75,
+   "loss": 3.8978084860279787,
+   "service": 92.10219151397202,
+   "variance": 95.83170694570696,
+   "predicted": null,
+   "mean_occupancy": 0.0
+  },
+  {
+   "width": 128,
+   "slots": 12,
+   "probability": 0.75,
+   "loss": 2.0453128132475875,
+   "service": 93.95468718675241,
+   "variance": 95.83170694570696,
+   "predicted": 3.9929877894044563,
+   "mean_occupancy": 5.999999999999998
+  },
+  {
+   "width": 128,
+   "slots": 39,
+   "probability": 0.75,
+   "loss": 0.9501758910314144,
+   "service": 95.04982410896858,
+   "variance": 95.83170694570696,
+   "predicted": 1.2286116275090635,
+   "mean_occupancy": 19.49999999999999
+  },
+  {
+   "width": 128,
+   "slots": 48,
+   "probability": 0.75,
+   "loss": 0.8062718899347054,
+   "service": 95.1937281100653,
+   "variance": 95.83170694570696,
+   "predicted": 0.9982469473511141,
+   "mean_occupancy": 23.999999999999975
+  },
+  {
+   "width": 128,
+   "slots": 96,
+   "probability": 0.75,
+   "loss": 0.4460243308200079,
+   "service": 95.55397566917999,
+   "variance": 95.83170694570696,
+   "predicted": 0.49912347367555704,
+   "mean_occupancy": 47.99999999999992
+  },
+  {
+   "width": 128,
+   "slots": 128,
+   "probability": 0.75,
+   "loss": 0.4337580537029103,
+   "service": 95.56624194629708,
+   "variance": 95.83170694570696,
+   "predicted": 0.49912347367555704,
+   "mean_occupancy": 49.59684929167085
+  },
+  {
+   "width": 256,
+   "slots": 0,
+   "probability": 0.25,
+   "loss": 5.520114337302777,
+   "service": 58.47988566269722,
+   "variance": 191.83259895898496,
+   "predicted": null,
+   "mean_occupancy": 0.0
+  },
+  {
+   "width": 256,
+   "slots": 16,
+   "probability": 0.25,
+   "loss": 2.983502352456052,
+   "service": 61.01649764754395,
+   "variance": 191.83259895898496,
+   "predicted": 5.99476871746828,
+   "mean_occupancy": 7.999999999999998
+  },
+  {
+   "width": 256,
+   "slots": 32,
+   "probability": 0.25,
+   "loss": 1.9917684908778872,
+   "service": 62.00823150912211,
+   "variance": 191.83259895898496,
+   "predicted": 2.99738435873414,
+   "mean_occupancy": 15.999999999999993
+  },
+  {
+   "width": 256,
+   "slots": 64,
+   "probability": 0.25,
+   "loss": 1.1966454754437288,
+   "service": 62.80335452455627,
+   "variance": 191.83259895898496,
+   "predicted": 1.49869217936707,
+   "mean_occupancy": 31.99999999999997
+  },
+  {
+   "width": 256,
+   "slots": 256,
+   "probability": 0.25,
+   "loss": 1.1370396577155444,
+   "service": 62.86296034228445,
+   "variance": 191.83259895898496,
+   "predicted": 1.49869217936707,
+   "mean_occupancy": 34.32101311837981
+  },
+  {
+   "width": 256,
+   "slots": 0,
+   "probability": 0.5,
+   "loss": 6.376846071825909,
+   "service": 121.62315392817409,
+   "variance": 255.9999999999954,
+   "predicted": null,
+   "mean_occupancy": 0.0
+  },
+  {
+   "width": 256,
+   "slots": 16,
+   "probability": 0.5,
+   "loss": 3.6908825999271317,
+   "service": 124.30911740007286,
+   "variance": 255.9999999999954,
+   "predicted": 7.999999999999856,
+   "mean_occupancy": 7.999999999999999
+  },
+  {
+   "width": 256,
+   "slots": 64,
+   "probability": 0.5,
+   "loss": 1.548219185337526,
+   "service": 126.45178081466247,
+   "variance": 255.9999999999954,
+   "predicted": 1.999999999999964,
+   "mean_occupancy": 31.999999999999957
+  },
+  {
+   "width": 256,
+   "slots": 128,
+   "probability": 0.5,
+   "loss": 0.8726737072247228,
+   "service": 127.12732629277528,
+   "variance": 255.9999999999954,
+   "predicted": 0.999999999999982,
+   "mean_occupancy": 63.99999999999975
+  },
+  {
+   "width": 256,
+   "slots": 256,
+   "probability": 0.5,
+   "loss": 0.8444863610189175,
+   "service": 127.15551363898108,
+   "variance": 255.9999999999954,
+   "predicted": 0.999999999999982,
+   "mean_occupancy": 66.60805449702438
+  },
+  {
+   "width": 256,
+   "slots": 0,
+   "probability": 0.75,
+   "loss": 5.520114337302725,
+   "service": 186.47988566269728,
+   "variance": 191.83259895895802,
+   "predicted": null,
+   "mean_occupancy": 0.0
+  },
+  {
+   "width": 256,
+   "slots": 16,
+   "probability": 0.75,
+   "loss": 2.983502352456001,
+   "service": 189.01649764754399,
+   "variance": 191.83259895895802,
+   "predicted": 5.994768717467438,
+   "mean_occupancy": 8.0
+  },
+  {
+   "width": 256,
+   "slots": 64,
+   "probability": 0.75,
+   "loss": 1.1966454754436826,
+   "service": 190.8033545245563,
+   "variance": 191.83259895895802,
+   "predicted": 1.4986921793668595,
+   "mean_occupancy": 31.999999999999975
+  },
+  {
+   "width": 256,
+   "slots": 96,
+   "probability": 0.75,
+   "loss": 0.8552180192807542,
+   "service": 191.14478198071924,
+   "variance": 191.83259895895802,
+   "predicted": 0.9991281195779064,
+   "mean_occupancy": 47.99999999999993
+  },
+  {
+   "width": 256,
+   "slots": 192,
+   "probability": 0.75,
+   "loss": 0.46079444205875486,
+   "service": 191.53920555794124,
+   "variance": 191.83259895895802,
+   "predicted": 0.4995640597889532,
+   "mean_occupancy": 95.99999999999996
+  },
+  {
+   "width": 256,
+   "slots": 256,
+   "probability": 0.75,
+   "loss": 0.4514982985465924,
+   "service": 191.5485017014534,
+   "variance": 191.83259895895802,
+   "predicted": 0.4995640597889532,
+   "mean_occupancy": 98.22513918551152
+  },
+  {
+   "width": 512,
+   "slots": 0,
+   "probability": 0.25,
+   "loss": 7.81212840134301,
+   "service": 120.18787159865698,
+   "variance": 383.8331387572109,
+   "predicted": null,
+   "mean_occupancy": 0.0
+  },
+  {
+   "width": 512,
+   "slots": 23,
+   "probability": 0.25,
+   "loss": 4.189339584378908,
+   "service": 123.81066041562109,
+   "variance": 383.8331387572109,
+   "predicted": 8.34419866863502,
+   "mean_occupancy": 11.500000000000004
+  },
+  {
+   "width": 512,
+   "slots": 64,
+   "probability": 0.25,
+   "loss": 2.2100000682833465,
+   "service": 125.78999993171665,
+   "variance": 383.8331387572109,
+   "predicted": 2.9986963965407103,
+   "mean_occupancy": 32.00000000000001
+  },
+  {
+   "width": 512,
+   "slots": 108,
+   "probability": 0.25,
+   "loss": 1.4668107615648591,
+   "service": 126.53318923843514,
+   "variance": 383.8331387572109,
+   "predicted": 1.7770052720241247,
+   "mean_occupancy": 54.0
+  },
+  {
+   "width": 512,
+   "slots": 128,
+   "probability": 0.25,
+   "loss": 1.272324446629368,
+   "service": 126.72767555337063,
+   "variance": 383.8331387572109,
+   "predicted": 1.4993481982703551,
+   "mean_occupancy": 64.00000000000001
+  },
+  {
+   "width": 512,
+   "slots": 512,
+   "probability": 0.25,
+   "loss": 1.2239240842991388,
+   "service": 126.77607591570086,
+   "variance": 383.8331387572109,
+   "predicted": 1.4993481982703551,
+   "mean_occupancy": 67.21744593640986
+  },
+  {
+   "width": 512,
+   "slots": 0,
+   "probability": 0.5,
+   "loss": 9.022626684374655,
+   "service": 246.97737331562536,
+   "variance": 512.0000000000517,
+   "predicted": null,
+   "mean_occupancy": 0.0
+  },
+  {
+   "width": 512,
+   "slots": 23,
+   "probability": 0.5,
+   "loss": 5.184986072998428,
+   "service": 250.81501392700156,
+   "variance": 512.0000000000517,
+   "predicted": 11.13043478260982,
+   "mean_occupancy": 11.500000000000027
+  },
+  {
+   "width": 512,
+   "slots": 108,
+   "probability": 0.5,
+   "loss": 1.9049268495968954,
+   "service": 254.0950731504031,
+   "variance": 512.0000000000517,
+   "predicted": 2.37037037037061,
+   "mean_occupancy": 54.000000000000405
+  },
+  {
+   "width": 512,
+   "slots": 128,
+   "probability": 0.5,
+   "loss": 1.658156041357069,
+   "service": 254.34184395864293,
+   "variance": 512.0000000000517,
+   "predicted": 2.000000000000202,
+   "mean_occupancy": 64.00000000000058
+  },
+  {
+   "width": 512,
+   "slots": 256,
+   "probability": 0.5,
+   "loss": 0.9065529340809945,
+   "service": 255.093447065919,
+   "variance": 512.0000000000517,
+   "predicted": 1.000000000000101,
+   "mean_occupancy": 128.00000000000267
+  },
+  {
+   "width": 512,
+   "slots": 512,
+   "probability": 0.5,
+   "loss": 0.884829045962656,
+   "service": 255.11517095403735,
+   "variance": 512.0000000000517,
+   "predicted": 1.000000000000101,
+   "mean_occupancy": 131.63365833254173
+  },
+  {
+   "width": 512,
+   "slots": 0,
+   "probability": 0.75,
+   "loss": 7.812128401342944,
+   "service": 376.18787159865707,
+   "variance": 383.8331387571248,
+   "predicted": null,
+   "mean_occupancy": 0.0
+  },
+  {
+   "width": 512,
+   "slots": 23,
+   "probability": 0.75,
+   "loss": 4.189339584378842,
+   "service": 379.81066041562116,
+   "variance": 383.8331387571248,
+   "predicted": 8.344198668633148,
+   "mean_occupancy": 11.500000000000004
+  },
+  {
+   "width": 512,
+   "slots": 108,
+   "probability": 0.75,
+   "loss": 1.4668107615647863,
+   "service": 382.5331892384352,
+   "variance": 383.8331387571248,
+   "predicted": 1.777005272023726,
+   "mean_occupancy": 54.00000000000006
+  },
+  {
+   "width": 512,
+   "slots": 192,
+   "probability": 0.75,
+   "loss": 0.8933027935936649,
+   "service": 383.10669720640635,
+   "variance": 383.8331387571248,
+   "predicted": 0.9995654655133458,
+   "mean_occupancy": 96.00000000000043
+  },
+  {
+   "width": 512,
+   "slots": 384,
+   "probability": 0.75,
+   "loss": 0.47172570971531225,
+   "service": 383.5282742902847,
+   "variance": 383.8331387571248,
+   "predicted": 0.4997827327566729,
+   "mean_occupancy": 192.00000000000279
+  },
+  {
+   "width": 512,
+   "slots": 512,
+   "probability": 0.75,
+   "loss": 0.4648151596506347,
+   "service": 383.53518484034936,
+   "variance": 383.8331387571248,
+   "predicted": 0.4997827327566729,
+   "mean_occupancy": 195.10980634765224
+  },
+  {
+   "width": 1024,
+   "slots": 0,
+   "probability": 0.25,
+   "loss": 11.051914666816836,
+   "service": 244.94808533318317,
+   "variance": 767.8333073281235,
+   "predicted": null,
+   "mean_occupancy": 0.0
+  },
+  {
+   "width": 1024,
+   "slots": 32,
+   "probability": 0.25,
+   "loss": 5.973116708278864,
+   "service": 250.02688329172113,
+   "variance": 767.8333073281235,
+   "predicted": 11.99739542700193,
+   "mean_occupancy": 16.000000000000004
+  },
+  {
+   "width": 1024,
+   "slots": 128,
+   "probability": 0.25,
+   "loss": 2.395058542686345,
+   "service": 253.60494145731366,
+   "variance": 767.8333073281235,
+   "predicted": 2.9993488567504825,
+   "mean_occupancy": 64.00000000000004
+  },
+  {
+   "width": 1024,
+   "slots": 182,
+   "probability": 0.25,
+   "loss": 1.7915312077429548,
+   "service": 254.20846879225704,
+   "variance": 767.8333073281235,
+   "predicted": 2.1094321629893504,
+   "mean_occupancy": 91.00000000000013
+  },
+  {
+   "width": 1024,
+   "slots": 256,
+   "probability": 0.25,
+   "loss": 1.3316786885613239,
+   "service": 254.6683213114387,
+   "variance": 767.8333073281235,
+   "predicted": 1.4996744283752412,
+   "mean_occupancy": 128.0000000000001
+  },
+  {
+   "width": 1024,
+   "slots": 1024,
+   "probability": 0.25,
+   "loss": 1.2937291175803463,
+   "service": 254.70627088241966,
+   "variance": 767.8333073281235,
+   "predicted": 1.4996744283752412,
+   "mean_occupancy": 132.4752657095338
+  },
+  {
+   "width": 1024,
+   "slots": 0,
+   "probability": 0.5,
+   "loss": 12.763036617205017,
+   "service": 499.236963382795,
+   "variance": 1023.9999999999495,
+   "predicted": null,
+   "mean_occupancy": 0.0
+  },
+  {
+   "width": 1024,
+   "slots": 32,
+   "probability": 0.5,
+   "loss": 7.386585179682827,
+   "service": 504.6134148203172,
+   "variance": 1023.9999999999495,
+   "predicted": 15.999999999999211,
+   "mean_occupancy": 16.00000000000011
+  },
+  {
+   "width": 1024,
+   "slots": 182,
+   "probability": 0.5,
+   "loss": 2.3346746826762224,
+   "service": 509.6653253173238,
+   "variance": 1023.9999999999495,
+   "predicted": 2.8131868131866744,
+   "mean_occupancy": 91.00000000000281
+  },
+  {
+   "width": 1024,
+   "slots": 256,
+   "probability": 0.5,
+   "loss": 1.7456380283075354,
+   "service": 510.25436197169245,
+   "variance": 1023.9999999999495,
+   "predicted": 1.9999999999999014,
+   "mean_occupancy": 128.00000000000585
+  },
+  {
+   "width": 1024,
+   "slots": 512,
+   "probability": 0.5,
+   "loss": 0.9320911498261818,
+   "service": 511.0679088501738,
+   "variance": 1023.9999999999495,
+   "predicted": 0.9999999999999507,
+   "mean_occupancy": 256.00000000002524
+  },
+  {
+   "width": 1024,
+   "slots": 1024,
+   "probability": 0.5,
+   "loss": 0.9157349818834641,
+   "service": 511.0842650181165,
+   "variance": 1023.9999999999495,
+   "predicted": 0.9999999999999507,
+   "mean_occupancy": 261.07821636220797
+  },
+  {
+   "width": 1024,
+   "slots": 0,
+   "probability": 0.75,
+   "loss": 11.051914666816842,
+   "service": 756.9480853331831,
+   "variance": 767.8333073282728,
+   "predicted": null,
+   "mean_occupancy": 0.0
+  },
+  {
+   "width": 1024,
+   "slots": 32,
+   "probability": 0.75,
+   "loss": 5.973116708278866,
+   "service": 762.0268832917211,
+   "variance": 767.8333073282728,
+   "predicted": 11.997395427004262,
+   "mean_occupancy": 16.00000000000002
+  },
+  {
+   "width": 1024,
+   "slots": 182,
+   "probability": 0.75,
+   "loss": 1.79153120774295,
+   "service": 766.208468792257,
+   "variance": 767.8333073282728,
+   "predicted": 2.1094321629897603,
+   "mean_occupancy": 91.00000000000074
+  },
+  {
+   "width": 1024,
+   "slots": 384,
+   "probability": 0.75,
+   "loss": 0.9222220158197342,
+   "service": 767.0777779841802,
+   "variance": 767.8333073282728,
+   "predicted": 0.9997829522503552,
+   "mean_occupancy": 192.00000000000455
+  },
+  {
+   "width": 1024,
+   "slots": 768,
+   "probability": 0.75,
+   "loss": 0.4797187650001403,
+   "service": 767.5202812349999,
+   "variance": 767.8333073282728,
+   "predicted": 0.4998914761251776,
+   "mean_occupancy": 384.0000000000244
+  },
+  {
+   "width": 1024,
+   "slots": 1024,
+   "probability": 0.75,
+   "loss": 0.4746535790474012,
+   "service": 767.5253464209526,
+   "variance": 767.8333073282728,
+   "predicted": 0.4998914761251776,
+   "mean_occupancy": 388.35801127060813
+  },
+  {
+   "width": 2048,
+   "slots": 0,
+   "probability": 0.25,
+   "loss": 15.632523752448591,
+   "service": 496.3674762475514,
+   "variance": 1535.8334862203462,
+   "predicted": null,
+   "mean_occupancy": 0.0
+  },
+  {
+   "width": 2048,
+   "slots": 46,
+   "probability": 0.25,
+   "loss": 8.380321735017647,
+   "service": 503.6196782649823,
+   "variance": 1535.8334862203462,
+   "predicted": 16.693842241525502,
+   "mean_occupancy": 23.000000000000014
+  },
+  {
+   "width": 2048,
+   "slots": 256,
+   "probability": 0.25,
+   "loss": 2.545558469816825,
+   "service": 509.4544415301832,
+   "variance": 1535.8334862203462,
+   "predicted": 2.9996747777741137,
+   "mean_occupancy": 128.00000000000034
+  },
+  {
+   "width": 2048,
+   "slots": 305,
+   "probability": 0.25,
+   "loss": 2.1898604654411336,
+   "service": 509.81013953455886,
+   "variance": 1535.8334862203462,
+   "predicted": 2.5177598134759775,
+   "mean_occupancy": 152.50000000000085
+  },
+  {
+   "width": 2048,
+   "slots": 512,
+   "probability": 0.25,
+   "loss": 1.377011072590669,
+   "service": 510.6229889274093,
+   "variance": 1535.8334862203462,
+   "predicted": 1.4998373888870569,
+   "mean_occupancy": 256.0000000000017
+  },
+  {
+   "width": 2048,
+   "slots": 2048,
+   "probability": 0.25,
+   "loss": 1.3480532074023357,
+   "service": 510.65194679259764,
+   "variance": 1535.8334862203462,
+   "predicted": 1.4998373888870569,
+   "mean_occupancy": 262.2459226840074
+  },
+  {
+   "width": 2048,
+   "slots": 0,
+   "probability": 0.5,
+   "loss": 18.051862942562018,
+   "service": 1005.948137057438,
+   "variance": 2048.0000000002224,
+   "predicted": null,
+   "mean_occupancy": 0.0
+  },
+  {
+   "width": 2048,
+   "slots": 46,
+   "probability": 0.5,
+   "loss": 10.369461676411511,
+   "service": 1013.6305383235884,
+   "variance": 2048.0000000002224,
+   "predicted": 22.26086956521981,
+   "mean_occupancy": 23.00000000000013
+  },
+  {
+   "width": 2048,
+   "slots": 305,
+   "probability": 0.5,
+   "loss": 2.862418891018132,
+   "service": 1021.1375811089819,
+   "variance": 2048.0000000002224,
+   "predicted": 3.3573770491806925,
+   "mean_occupancy": 152.500000000005
+  },
+  {
+   "width": 2048,
+   "slots": 512,
+   "probability": 0.5,
+   "loss": 1.813216754143018,
+   "service": 1022.186783245857,
+   "variance": 2048.0000000002224,
+   "predicted": 2.000000000000217,
+   "mean_occupancy": 256.0000000000167
+  },
+  {
+   "width": 2048,
+   "slots": 1024,
+   "probability": 0.5,
+   "loss": 0.9510168820968693,
+   "service": 1023.0489831179032,
+   "variance": 2048.0000000002224,
+   "predicted": 1.0000000000001086,
+   "mean_occupancy": 512.0000000000754
+  },
+  {
+   "width": 2048,
+   "slots": 2048,
+   "probability": 0.5,
+   "loss": 0.938913980136725,
+   "service": 1023.0610860198633,
+   "variance": 2048.0000000002224,
+   "predicted": 1.0000000000001086,
+   "mean_occupancy": 519.1165614362552
+  },
+  {
+   "width": 2048,
+   "slots": 0,
+   "probability": 0.75,
+   "loss": 15.632523752448552,
+   "service": 1520.3674762475514,
+   "variance": 1535.8334862208574,
+   "predicted": null,
+   "mean_occupancy": 0.0
+  },
+  {
+   "width": 2048,
+   "slots": 46,
+   "probability": 0.75,
+   "loss": 8.380321735017601,
+   "service": 1527.6196782649824,
+   "variance": 1535.8334862208574,
+   "predicted": 16.69384224153106,
+   "mean_occupancy": 23.000000000000036
+  },
+  {
+   "width": 2048,
+   "slots": 305,
+   "probability": 0.75,
+   "loss": 2.189860465441092,
+   "service": 1533.8101395345589,
+   "variance": 1535.8334862208574,
+   "predicted": 2.5177598134768155,
+   "mean_occupancy": 152.50000000000205
+  },
+  {
+   "width": 2048,
+   "slots": 768,
+   "probability": 0.75,
+   "loss": 0.9437701321021916,
+   "service": 1535.0562298678979,
+   "variance": 1535.8334862208574,
+   "predicted": 0.999891592591704,
+   "mean_occupancy": 384.0000000000228
+  },
+  {
+   "width": 2048,
+   "slots": 1536,
+   "probability": 0.75,
+   "loss": 0.4855103171701508,
+   "service": 1535.51448968283,
+   "variance": 1535.8334862208574,
+   "predicted": 0.499945796295852,
+   "mean_occupancy": 768.0000000001367
+  },
+  {
+   "width": 2048,
+   "slots": 2048,
+   "probability": 0.75,
+   "loss": 0.481835509810636,
+   "service": 1535.5181644901893,
+   "variance": 1535.8334862208574,
+   "predicted": 0.499945796295852,
+   "mean_occupancy": 774.1210948311182
+  }
+ ]
+}

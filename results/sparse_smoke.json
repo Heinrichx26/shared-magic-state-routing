@@ -1,0 +1,125 @@
+{
+ "verified": true,
+ "samples": [
+  {
+   "width": 32,
+   "seed": 0,
+   "pattern": "independent",
+   "warmup": 64,
+   "slots": 16,
+   "offline": {
+    "random": 0,
+    "cyclic": 0
+   },
+   "oldest": {
+    "random": 0,
+    "cyclic": 0
+   },
+   "pooled": 0,
+   "deficits": {
+    "random_4": 49,
+    "random_5": 29,
+    "random_10": 3,
+    "random_20": 0,
+    "cyclic_10": 17
+   },
+   "maxima": {
+    "random_4": 6,
+    "random_5": 4,
+    "random_10": 1,
+    "random_20": 0,
+    "cyclic_10": 3
+   }
+  },
+  {
+   "width": 32,
+   "seed": 1,
+   "pattern": "independent",
+   "warmup": 64,
+   "slots": 16,
+   "offline": {
+    "random": 0,
+    "cyclic": 1
+   },
+   "oldest": {
+    "random": 0,
+    "cyclic": 2
+   },
+   "pooled": 0,
+   "deficits": {
+    "random_4": 43,
+    "random_5": 21,
+    "random_10": 1,
+    "random_20": 0,
+    "cyclic_10": 10
+   },
+   "maxima": {
+    "random_4": 5,
+    "random_5": 3,
+    "random_10": 1,
+    "random_20": 0,
+    "cyclic_10": 3
+   }
+  },
+  {
+   "width": 32,
+   "seed": 0,
+   "pattern": "opposite",
+   "warmup": 64,
+   "slots": 16,
+   "offline": {
+    "random": 8,
+    "cyclic": 8
+   },
+   "oldest": {
+    "random": 8,
+    "cyclic": 8
+   },
+   "pooled": 8,
+   "deficits": {
+    "random_4": 39,
+    "random_5": 28,
+    "random_10": 4,
+    "random_20": 0,
+    "cyclic_10": 35
+   },
+   "maxima": {
+    "random_4": 4,
+    "random_5": 3,
+    "random_10": 1,
+    "random_20": 0,
+    "cyclic_10": 6
+   }
+  },
+  {
+   "width": 32,
+   "seed": 1,
+   "pattern": "opposite",
+   "warmup": 64,
+   "slots": 16,
+   "offline": {
+    "random": 15,
+    "cyclic": 16
+   },
+   "oldest": {
+    "random": 15,
+    "cyclic": 16
+   },
+   "pooled": 14,
+   "deficits": {
+    "random_4": 39,
+    "random_5": 23,
+    "random_10": 5,
+    "random_20": 0,
+    "cyclic_10": 22
+   },
+   "maxima": {
+    "random_4": 4,
+    "random_5": 4,
+    "random_10": 1,
+    "random_20": 0,
+    "cyclic_10": 4
+   }
+  }
+ ]
+}

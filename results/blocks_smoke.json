@@ -1,0 +1,157 @@
+{
+ "verified": true,
+ "checks": 27,
+ "error": 1.7763568394002505e-15,
+ "cases": [
+  {
+   "width": 1,
+   "slots": 2,
+   "capacity": 0,
+   "risk": 0.15,
+   "law": "balanced",
+   "paths": 16,
+   "checks": 1,
+   "worst": 1.1102230246251565e-16
+  },
+  {
+   "width": 1,
+   "slots": 2,
+   "capacity": 0,
+   "risk": 0.15,
+   "law": "repeated",
+   "paths": 16,
+   "checks": 1,
+   "worst": 1.1102230246251565e-16
+  },
+  {
+   "width": 1,
+   "slots": 2,
+   "capacity": 0,
+   "risk": 0.15,
+   "law": "heterogeneous",
+   "paths": 16,
+   "checks": 1,
+   "worst": 2.220446049250313e-16
+  },
+  {
+   "width": 1,
+   "slots": 2,
+   "capacity": 1,
+   "risk": 0.15,
+   "law": "balanced",
+   "paths": 16,
+   "checks": 2,
+   "worst": 1.1102230246251565e-16
+  },
+  {
+   "width": 1,
+   "slots": 2,
+   "capacity": 1,
+   "risk": 0.15,
+   "law": "repeated",
+   "paths": 16,
+   "checks": 2,
+   "worst": 2.220446049250313e-16
+  },
+  {
+   "width": 1,
+   "slots": 2,
+   "capacity": 1,
+   "risk": 0.15,
+   "law": "heterogeneous",
+   "paths": 16,
+   "checks": 2,
+   "worst": 2.220446049250313e-16
+  },
+  {
+   "width": 2,
+   "slots": 3,
+   "capacity": 0,
+   "risk": 0.15,
+   "law": "balanced",
+   "paths": 729,
+   "checks": 1,
+   "worst": 4.440892098500626e-16
+  },
+  {
+   "width": 2,
+   "slots": 3,
+   "capacity": 0,
+   "risk": 0.15,
+   "law": "repeated",
+   "paths": 729,
+   "checks": 1,
+   "worst": 3.3306690738754696e-16
+  },
+  {
+   "width": 2,
+   "slots": 3,
+   "capacity": 0,
+   "risk": 0.15,
+   "law": "heterogeneous",
+   "paths": 729,
+   "checks": 1,
+   "worst": 4.440892098500626e-16
+  },
+  {
+   "width": 2,
+   "slots": 3,
+   "capacity": 1,
+   "risk": 0.15,
+   "law": "balanced",
+   "paths": 729,
+   "checks": 2,
+   "worst": 1.3322676295501878e-15
+  },
+  {
+   "width": 2,
+   "slots": 3,
+   "capacity": 1,
+   "risk": 0.15,
+   "law": "repeated",
+   "paths": 729,
+   "checks": 2,
+   "worst": 4.440892098500626e-16
+  },
+  {
+   "width": 2,
+   "slots": 3,
+   "capacity": 1,
+   "risk": 0.15,
+   "law": "heterogeneous",
+   "paths": 729,
+   "checks": 2,
+   "worst": 4.440892098500626e-16
+  },
+  {
+   "width": 2,
+   "slots": 3,
+   "capacity": 2,
+   "risk": 0.15,
+   "law": "balanced",
+   "paths": 729,
+   "checks": 3,
+   "worst": 8.881784197001252e-16
+  },
+  {
+   "width": 2,
+   "slots": 3,
+   "capacity": 2,
+   "risk": 0.15,
+   "law": "repeated",
+   "paths": 729,
+   "checks": 3,
+   "worst": 1.7763568394002505e-15
+  },
+  {
+   "width": 2,
+   "slots": 3,
+   "capacity": 2,
+   "risk": 0.15,
+   "law": "heterogeneous",
+   "paths": 729,
+   "checks": 3,
+   "worst": 1.7763568394002505e-15
+  }
+ ]
+}

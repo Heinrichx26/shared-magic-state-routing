@@ -1,0 +1,2525 @@
+{
+ "verified": true,
+ "records": [
+  {
+   "width": 16,
+   "shift": -2,
+   "hazard": 0,
+   "capacity": 0.25,
+   "loss": 2.2416686840160778,
+   "limit": 3.1639534137386525
+  },
+  {
+   "width": 16,
+   "shift": -1,
+   "hazard": 0,
+   "capacity": 0.25,
+   "loss": 1.5147094502755092,
+   "limit": 2.5414940825367984
+  },
+  {
+   "width": 16,
+   "shift": 0,
+   "hazard": 0,
+   "capacity": 0.25,
+   "loss": 0.9108349802460354,
+   "limit": 2.0
+  },
+  {
+   "width": 16,
+   "shift": 1,
+   "hazard": 0,
+   "capacity": 0.25,
+   "loss": 0.5147094502755077,
+   "limit": 1.5414940825367984
+  },
+  {
+   "width": 16,
+   "shift": 2,
+   "hazard": 0,
+   "capacity": 0.25,
+   "loss": 0.24166868401607844,
+   "limit": 1.1639534137386527
+  },
+  {
+   "width": 16,
+   "shift": -2,
+   "hazard": 1,
+   "capacity": 0.25,
+   "loss": 2.283768490934076,
+   "limit": 3.214131743430793
+  },
+  {
+   "width": 16,
+   "shift": -1,
+   "hazard": 1,
+   "capacity": 0.25,
+   "loss": 1.5642271234680174,
+   "limit": 2.5879734279150033
+  },
+  {
+   "width": 16,
+   "shift": 0,
+   "hazard": 1,
+   "capacity": 0.25,
+   "loss": 0.9641726902676035,
+   "limit": 2.041750638454251
+  },
+  {
+   "width": 16,
+   "shift": 1,
+   "hazard": 1,
+   "capacity": 0.25,
+   "loss": 0.5563099574313282,
+   "limit": 1.5778136559396259
+  },
+  {
+   "width": 16,
+   "shift": 2,
+   "hazard": 1,
+   "capacity": 0.25,
+   "loss": 0.27462091301965463,
+   "limit": 1.1945414287422007
+  },
+  {
+   "width": 16,
+   "shift": -2,
+   "hazard": 4,
+   "capacity": 0.25,
+   "loss": 2.397793594020409,
+   "limit": 3.363799457322187
+  },
+  {
+   "width": 16,
+   "shift": -1,
+   "hazard": 4,
+   "capacity": 0.25,
+   "loss": 1.7032255056680878,
+   "limit": 2.7274366323965613
+  },
+  {
+   "width": 16,
+   "shift": 0,
+   "hazard": 4,
+   "capacity": 0.25,
+   "loss": 1.108421251914995,
+   "limit": 2.167875950012815
+  },
+  {
+   "width": 16,
+   "shift": 1,
+   "hazard": 4,
+   "capacity": 0.25,
+   "loss": 0.6818409836184469,
+   "limit": 1.6883434874716463
+  },
+  {
+   "width": 16,
+   "shift": 2,
+   "hazard": 4,
+   "capacity": 0.25,
+   "loss": 0.3709005665121036,
+   "limit": 1.2883498398647257
+  },
+  {
+   "width": 16,
+   "shift": -2,
+   "hazard": 0,
+   "capacity": 0.5,
+   "loss": 2.0860205521823216,
+   "limit": 2.3130352854993315
+  },
+  {
+   "width": 16,
+   "shift": -1,
+   "hazard": 0,
+   "capacity": 0.5,
+   "loss": 1.2577856747062601,
+   "limit": 1.5819767068693262
+  },
+  {
+   "width": 16,
+   "shift": 0,
+   "hazard": 0,
+   "capacity": 0.5,
+   "loss": 0.6254898271831416,
+   "limit": 1.0
+  },
+  {
+   "width": 16,
+   "shift": 1,
+   "hazard": 0,
+   "capacity": 0.5,
+   "loss": 0.25755598942242025,
+   "limit": 0.5819767068693263
+  },
+  {
+   "width": 16,
+   "shift": 2,
+   "hazard": 0,
+   "capacity": 0.5,
+   "loss": 0.0804971194523597,
+   "limit": 0.31303528549933135
+  },
+  {
+   "width": 16,
+   "shift": -2,
+   "hazard": 1,
+   "capacity": 0.5,
+   "loss": 2.152124532559409,
+   "limit": 2.419578041102319
+  },
+  {
+   "width": 16,
+   "shift": -1,
+   "hazard": 1,
+   "capacity": 0.5,
+   "loss": 1.3475253442064457,
+   "limit": 1.6818997286610935
+  },
+  {
+   "width": 16,
+   "shift": 0,
+   "hazard": 1,
+   "capacity": 0.5,
+   "loss": 0.7155285521234013,
+   "limit": 1.0839379750064075
+  },
+  {
+   "width": 16,
+   "shift": 1,
+   "hazard": 1,
+   "capacity": 0.5,
+   "loss": 0.3186854329799658,
+   "limit": 0.6441749199323629
+  },
+  {
+   "width": 16,
+   "shift": 2,
+   "hazard": 1,
+   "capacity": 0.5,
+   "loss": 0.11270410376596604,
+   "limit": 0.35367939044402164
+  },
+  {
+   "width": 16,
+   "shift": -2,
+   "hazard": 4,
+   "capacity": 0.5,
+   "loss": 2.317851028649864,
+   "limit": 2.7198499122867728
+  },
+  {
+   "width": 16,
+   "shift": -1,
+   "hazard": 4,
+   "capacity": 0.5,
+   "loss": 1.572011017482061,
+   "limit": 1.972109938407162
+  },
+  {
+   "width": 16,
+   "shift": 0,
+   "hazard": 4,
+   "capacity": 0.5,
+   "loss": 0.9467144639614199,
+   "limit": 1.3390033289820868
+  },
+  {
+   "width": 16,
+   "shift": 1,
+   "hazard": 4,
+   "capacity": 0.5,
+   "loss": 0.5080618553870696,
+   "limit": 0.8441717437358232
+  },
+  {
+   "width": 16,
+   "shift": 2,
+   "hazard": 4,
+   "capacity": 0.5,
+   "loss": 0.22774146430876352,
+   "limit": 0.4925917963926311
+  },
+  {
+   "width": 16,
+   "shift": -2,
+   "hazard": 0,
+   "capacity": 1.0,
+   "loss": 2.076620535150512,
+   "limit": 2.3130352854993315
+  },
+  {
+   "width": 16,
+   "shift": -1,
+   "hazard": 0,
+   "capacity": 1.0,
+   "loss": 1.2284158791212676,
+   "limit": 1.5819767068693262
+  },
+  {
+   "width": 16,
+   "shift": 0,
+   "hazard": 0,
+   "capacity": 1.0,
+   "loss": 0.5732852979755853,
+   "limit": 1.0
+  },
+  {
+   "width": 16,
+   "shift": 1,
+   "hazard": 0,
+   "capacity": 1.0,
+   "loss": 0.19566983156248838,
+   "limit": 0.5819767068693263
+  },
+  {
+   "width": 16,
+   "shift": 2,
+   "hazard": 0,
+   "capacity": 1.0,
+   "loss": 0.04462565967426281,
+   "limit": 0.31303528549933135
+  },
+  {
+   "width": 16,
+   "shift": -2,
+   "hazard": 1,
+   "capacity": 1.0,
+   "loss": 2.1427134229831193,
+   "limit": 2.419578041102319
+  },
+  {
+   "width": 16,
+   "shift": -1,
+   "hazard": 1,
+   "capacity": 1.0,
+   "loss": 1.3194510918523412,
+   "limit": 1.6818997286610935
+  },
+  {
+   "width": 16,
+   "shift": 0,
+   "hazard": 1,
+   "capacity": 1.0,
+   "loss": 0.6629990548677352,
+   "limit": 1.0839379750064075
+  },
+  {
+   "width": 16,
+   "shift": 1,
+   "hazard": 1,
+   "capacity": 1.0,
+   "loss": 0.2551655224708185,
+   "limit": 0.6441749199323629
+  },
+  {
+   "width": 16,
+   "shift": 2,
+   "hazard": 1,
+   "capacity": 1.0,
+   "loss": 0.06833768299196154,
+   "limit": 0.35367939044402164
+  },
+  {
+   "width": 16,
+   "shift": -2,
+   "hazard": 4,
+   "capacity": 1.0,
+   "loss": 2.311090680392417,
+   "limit": 2.7198499122867728
+  },
+  {
+   "width": 16,
+   "shift": -1,
+   "hazard": 4,
+   "capacity": 1.0,
+   "loss": 1.5537106744314155,
+   "limit": 1.972109938407162
+  },
+  {
+   "width": 16,
+   "shift": 0,
+   "hazard": 4,
+   "capacity": 1.0,
+   "loss": 0.9126569086060612,
+   "limit": 1.3390033289820868
+  },
+  {
+   "width": 16,
+   "shift": 1,
+   "hazard": 4,
+   "capacity": 1.0,
+   "loss": 0.45945809883283817,
+   "limit": 0.8441717437358232
+  },
+  {
+   "width": 16,
+   "shift": 2,
+   "hazard": 4,
+   "capacity": 1.0,
+   "loss": 0.18035877966922176,
+   "limit": 0.4925917963926311
+  },
+  {
+   "width": 32,
+   "shift": -2,
+   "hazard": 0,
+   "capacity": 0.25,
+   "loss": 2.3777664510972647,
+   "limit": 3.1639534137386525
+  },
+  {
+   "width": 32,
+   "shift": -1,
+   "hazard": 0,
+   "capacity": 0.25,
+   "loss": 1.6735424020061025,
+   "limit": 2.5414940825367984
+  },
+  {
+   "width": 32,
+   "shift": 0,
+   "hazard": 0,
+   "capacity": 0.25,
+   "loss": 1.0903420863876607,
+   "limit": 2.0
+  },
+  {
+   "width": 32,
+   "shift": 1,
+   "hazard": 0,
+   "capacity": 0.25,
+   "loss": 0.6735424020061038,
+   "limit": 1.5414940825367984
+  },
+  {
+   "width": 32,
+   "shift": 2,
+   "hazard": 0,
+   "capacity": 0.25,
+   "loss": 0.37776645109726564,
+   "limit": 1.1639534137386527
+  },
+  {
+   "width": 32,
+   "shift": -2,
+   "hazard": 1,
+   "capacity": 0.25,
+   "loss": 2.4231116854374477,
+   "limit": 3.214131743430793
+  },
+  {
+   "width": 32,
+   "shift": -1,
+   "hazard": 1,
+   "capacity": 0.25,
+   "loss": 1.7211457857465087,
+   "limit": 2.5879734279150033
+  },
+  {
+   "width": 32,
+   "shift": 0,
+   "hazard": 1,
+   "capacity": 0.25,
+   "loss": 1.1381451178792137,
+   "limit": 2.041750638454251
+  },
+  {
+   "width": 32,
+   "shift": 1,
+   "hazard": 1,
+   "capacity": 0.25,
+   "loss": 0.712230933103664,
+   "limit": 1.5778136559396259
+  },
+  {
+   "width": 32,
+   "shift": 2,
+   "hazard": 1,
+   "capacity": 0.25,
+   "loss": 0.4091003713593152,
+   "limit": 1.1945414287422007
+  },
+  {
+   "width": 32,
+   "shift": -2,
+   "hazard": 4,
+   "capacity": 0.25,
+   "loss": 2.548355490947808,
+   "limit": 3.363799457322187
+  },
+  {
+   "width": 32,
+   "shift": -1,
+   "hazard": 4,
+   "capacity": 0.25,
+   "loss": 1.8571766145492126,
+   "limit": 2.7274366323965613
+  },
+  {
+   "width": 32,
+   "shift": 0,
+   "hazard": 4,
+   "capacity": 0.25,
+   "loss": 1.272204346236363,
+   "limit": 2.167875950012815
+  },
+  {
+   "width": 32,
+   "shift": 1,
+   "hazard": 4,
+   "capacity": 0.25,
+   "loss": 0.8287094477641007,
+   "limit": 1.6883434874716463
+  },
+  {
+   "width": 32,
+   "shift": 2,
+   "hazard": 4,
+   "capacity": 0.25,
+   "loss": 0.5018275600253889,
+   "limit": 1.2883498398647257
+  },
+  {
+   "width": 32,
+   "shift": -2,
+   "hazard": 0,
+   "capacity": 0.5,
+   "loss": 2.1259742984585137,
+   "limit": 2.3130352854993315
+  },
+  {
+   "width": 32,
+   "shift": -1,
+   "hazard": 0,
+   "capacity": 0.5,
+   "loss": 1.3221726502120243,
+   "limit": 1.5819767068693262
+  },
+  {
+   "width": 32,
+   "shift": 0,
+   "hazard": 0,
+   "capacity": 0.5,
+   "loss": 0.7053557326364057,
+   "limit": 1.0
+  },
+  {
+   "width": 32,
+   "shift": 1,
+   "hazard": 0,
+   "capacity": 0.5,
+   "loss": 0.3221251661642878,
+   "limit": 0.5819767068693263
+  },
+  {
+   "width": 32,
+   "shift": 2,
+   "hazard": 0,
+   "capacity": 0.5,
+   "loss": 0.12323112718889197,
+   "limit": 0.31303528549933135
+  },
+  {
+   "width": 32,
+   "shift": -2,
+   "hazard": 1,
+   "capacity": 0.5,
+   "loss": 2.2041961987645,
+   "limit": 2.419578041102319
+  },
+  {
+   "width": 32,
+   "shift": -1,
+   "hazard": 1,
+   "capacity": 0.5,
+   "loss": 1.4129462034701712,
+   "limit": 1.6818997286610935
+  },
+  {
+   "width": 32,
+   "shift": 0,
+   "hazard": 1,
+   "capacity": 0.5,
+   "loss": 0.7898839150088568,
+   "limit": 1.0839379750064075
+  },
+  {
+   "width": 32,
+   "shift": 1,
+   "hazard": 1,
+   "capacity": 0.5,
+   "loss": 0.38072151799003967,
+   "limit": 0.6441749199323629
+  },
+  {
+   "width": 32,
+   "shift": 2,
+   "hazard": 1,
+   "capacity": 0.5,
+   "loss": 0.1560990282618797,
+   "limit": 0.35367939044402164
+  },
+  {
+   "width": 32,
+   "shift": -2,
+   "hazard": 4,
+   "capacity": 0.5,
+   "loss": 2.4029681767869002,
+   "limit": 2.7198499122867728
+  },
+  {
+   "width": 32,
+   "shift": -1,
+   "hazard": 4,
+   "capacity": 0.5,
+   "loss": 1.6483067961584847,
+   "limit": 1.972109938407162
+  },
+  {
+   "width": 32,
+   "shift": 0,
+   "hazard": 4,
+   "capacity": 0.5,
+   "loss": 1.0198032065473954,
+   "limit": 1.3390033289820868
+  },
+  {
+   "width": 32,
+   "shift": 1,
+   "hazard": 4,
+   "capacity": 0.5,
+   "loss": 0.5635739233032632,
+   "limit": 0.8441717437358232
+  },
+  {
+   "width": 32,
+   "shift": 2,
+   "hazard": 4,
+   "capacity": 0.5,
+   "loss": 0.2712878082025467,
+   "limit": 0.4925917963926311
+  },
+  {
+   "width": 32,
+   "shift": -2,
+   "hazard": 0,
+   "capacity": 1.0,
+   "loss": 2.111927972914024,
+   "limit": 2.3130352854993315
+  },
+  {
+   "width": 32,
+   "shift": -1,
+   "hazard": 0,
+   "capacity": 1.0,
+   "loss": 1.2904095986342285,
+   "limit": 1.5819767068693262
+  },
+  {
+   "width": 32,
+   "shift": 0,
+   "hazard": 0,
+   "capacity": 1.0,
+   "loss": 0.6563569628326678,
+   "limit": 1.0
+  },
+  {
+   "width": 32,
+   "shift": 1,
+   "hazard": 0,
+   "capacity": 1.0,
+   "loss": 0.2679348992744551,
+   "limit": 0.5819767068693263
+  },
+  {
+   "width": 32,
+   "shift": 2,
+   "hazard": 0,
+   "capacity": 1.0,
+   "loss": 0.0857881334445568,
+   "limit": 0.31303528549933135
+  },
+  {
+   "width": 32,
+   "shift": -2,
+   "hazard": 1,
+   "capacity": 1.0,
+   "loss": 2.1910979233765775,
+   "limit": 2.419578041102319
+  },
+  {
+   "width": 32,
+   "shift": -1,
+   "hazard": 1,
+   "capacity": 1.0,
+   "loss": 1.383551699307058,
+   "limit": 1.6818997286610935
+  },
+  {
+   "width": 32,
+   "shift": 0,
+   "hazard": 1,
+   "capacity": 1.0,
+   "loss": 0.7418664576909967,
+   "limit": 1.0839379750064075
+  },
+  {
+   "width": 32,
+   "shift": 1,
+   "hazard": 1,
+   "capacity": 1.0,
+   "loss": 0.32566378526618944,
+   "limit": 0.6441749199323629
+  },
+  {
+   "width": 32,
+   "shift": 2,
+   "hazard": 1,
+   "capacity": 1.0,
+   "loss": 0.11344063861842271,
+   "limit": 0.35367939044402164
+  },
+  {
+   "width": 32,
+   "shift": -2,
+   "hazard": 4,
+   "capacity": 1.0,
+   "loss": 2.3942391572161097,
+   "limit": 2.7198499122867728
+  },
+  {
+   "width": 32,
+   "shift": -1,
+   "hazard": 4,
+   "capacity": 1.0,
+   "loss": 1.6288704402504484,
+   "limit": 1.972109938407162
+  },
+  {
+   "width": 32,
+   "shift": 0,
+   "hazard": 4,
+   "capacity": 1.0,
+   "loss": 0.9858167004836869,
+   "limit": 1.3390033289820868
+  },
+  {
+   "width": 32,
+   "shift": 1,
+   "hazard": 4,
+   "capacity": 1.0,
+   "loss": 0.517750598174713,
+   "limit": 0.8441717437358232
+  },
+  {
+   "width": 32,
+   "shift": 2,
+   "hazard": 4,
+   "capacity": 1.0,
+   "loss": 0.22579669136678143,
+   "limit": 0.4925917963926311
+  },
+  {
+   "width": 64,
+   "shift": -2,
+   "hazard": 0,
+   "capacity": 0.25,
+   "loss": 2.513973370435768,
+   "limit": 3.1639534137386525
+  },
+  {
+   "width": 64,
+   "shift": -1,
+   "hazard": 0,
+   "capacity": 0.25,
+   "loss": 1.8297979136351792,
+   "limit": 2.5414940825367984
+  },
+  {
+   "width": 64,
+   "shift": 0,
+   "hazard": 0,
+   "capacity": 0.25,
+   "loss": 1.26060736090707,
+   "limit": 2.0
+  },
+  {
+   "width": 64,
+   "shift": 1,
+   "hazard": 0,
+   "capacity": 0.25,
+   "loss": 0.8297979136351781,
+   "limit": 1.5414940825367984
+  },
+  {
+   "width": 64,
+   "shift": 2,
+   "hazard": 0,
+   "capacity": 0.25,
+   "loss": 0.5139733704357635,
+   "limit": 1.1639534137386527
+  },
+  {
+   "width": 64,
+   "shift": -2,
+   "hazard": 1,
+   "capacity": 0.25,
+   "loss": 2.560072667942251,
+   "limit": 3.214131743430793
+  },
+  {
+   "width": 64,
+   "shift": -1,
+   "hazard": 1,
+   "capacity": 0.25,
+   "loss": 1.8755915650944461,
+   "limit": 2.5879734279150033
+  },
+  {
+   "width": 64,
+   "shift": 0,
+   "hazard": 1,
+   "capacity": 0.25,
+   "loss": 1.3044444843609027,
+   "limit": 2.041750638454251
+  },
+  {
+   "width": 64,
+   "shift": 1,
+   "hazard": 1,
+   "capacity": 0.25,
+   "loss": 0.8660771387874462,
+   "limit": 1.5778136559396259
+  },
+  {
+   "width": 64,
+   "shift": 2,
+   "hazard": 1,
+   "capacity": 0.25,
+   "loss": 0.5434218498439346,
+   "limit": 1.1945414287422007
+  },
+  {
+   "width": 64,
+   "shift": -2,
+   "hazard": 4,
+   "capacity": 0.25,
+   "loss": 2.6900524532692796,
+   "limit": 3.363799457322187
+  },
+  {
+   "width": 64,
+   "shift": -1,
+   "hazard": 4,
+   "capacity": 0.25,
+   "loss": 2.008207608437815,
+   "limit": 2.7274366323965613
+  },
+  {
+   "width": 64,
+   "shift": 0,
+   "hazard": 4,
+   "capacity": 0.25,
+   "loss": 1.430490035128491,
+   "limit": 2.167875950012815
+  },
+  {
+   "width": 64,
+   "shift": 1,
+   "hazard": 4,
+   "capacity": 0.25,
+   "loss": 0.9752758946393953,
+   "limit": 1.6883434874716463
+  },
+  {
+   "width": 64,
+   "shift": 2,
+   "hazard": 4,
+   "capacity": 0.25,
+   "loss": 0.6315538477605159,
+   "limit": 1.2883498398647257
+  },
+  {
+   "width": 64,
+   "shift": -2,
+   "hazard": 0,
+   "capacity": 0.5,
+   "loss": 2.163634310669703,
+   "limit": 2.3130352854993315
+  },
+  {
+   "width": 64,
+   "shift": -1,
+   "hazard": 0,
+   "capacity": 0.5,
+   "loss": 1.3792771438016147,
+   "limit": 1.5819767068693262
+  },
+  {
+   "width": 64,
+   "shift": 0,
+   "hazard": 0,
+   "capacity": 0.5,
+   "loss": 0.7731970773643221,
+   "limit": 1.0
+  },
+  {
+   "width": 64,
+   "shift": 1,
+   "hazard": 0,
+   "capacity": 0.5,
+   "loss": 0.37926754032226895,
+   "limit": 0.5819767068693263
+  },
+  {
+   "width": 64,
+   "shift": 2,
+   "hazard": 0,
+   "capacity": 0.5,
+   "loss": 0.1623947146805982,
+   "limit": 0.31303528549933135
+  },
+  {
+   "width": 64,
+   "shift": -2,
+   "hazard": 1,
+   "capacity": 0.5,
+   "loss": 2.249572223749083,
+   "limit": 2.419578041102319
+  },
+  {
+   "width": 64,
+   "shift": -1,
+   "hazard": 1,
+   "capacity": 0.5,
+   "loss": 1.4710646741163178,
+   "limit": 1.6818997286610935
+  },
+  {
+   "width": 64,
+   "shift": 0,
+   "hazard": 1,
+   "capacity": 0.5,
+   "loss": 0.8548950508401836,
+   "limit": 1.0839379750064075
+  },
+  {
+   "width": 64,
+   "shift": 1,
+   "hazard": 1,
+   "capacity": 0.5,
+   "loss": 0.4368515376588652,
+   "limit": 0.6441749199323629
+  },
+  {
+   "width": 64,
+   "shift": 2,
+   "hazard": 1,
+   "capacity": 0.5,
+   "loss": 0.19591367979084723,
+   "limit": 0.35367939044402164
+  },
+  {
+   "width": 64,
+   "shift": -2,
+   "hazard": 4,
+   "capacity": 0.5,
+   "loss": 2.4730187305004563,
+   "limit": 2.7198499122867728
+  },
+  {
+   "width": 64,
+   "shift": -1,
+   "hazard": 4,
+   "capacity": 0.5,
+   "loss": 1.716743041521981,
+   "limit": 1.972109938407162
+  },
+  {
+   "width": 64,
+   "shift": 0,
+   "hazard": 4,
+   "capacity": 0.5,
+   "loss": 1.086032236990968,
+   "limit": 1.3390033289820868
+  },
+  {
+   "width": 64,
+   "shift": 1,
+   "hazard": 4,
+   "capacity": 0.5,
+   "loss": 0.6180631832125559,
+   "limit": 0.8441717437358232
+  },
+  {
+   "width": 64,
+   "shift": 2,
+   "hazard": 4,
+   "capacity": 0.5,
+   "loss": 0.3125391511306946,
+   "limit": 0.4925917963926311
+  },
+  {
+   "width": 64,
+   "shift": -2,
+   "hazard": 0,
+   "capacity": 1.0,
+   "loss": 2.1472528322812177,
+   "limit": 2.3130352854993315
+  },
+  {
+   "width": 64,
+   "shift": -1,
+   "hazard": 0,
+   "capacity": 1.0,
+   "loss": 1.3485763250546954,
+   "limit": 1.5819767068693262
+  },
+  {
+   "width": 64,
+   "shift": 0,
+   "hazard": 0,
+   "capacity": 1.0,
+   "loss": 0.7303802827157642,
+   "limit": 1.0
+  },
+  {
+   "width": 64,
+   "shift": 1,
+   "hazard": 0,
+   "capacity": 1.0,
+   "loss": 0.33422204331927163,
+   "limit": 0.5819767068693263
+  },
+  {
+   "width": 64,
+   "shift": 2,
+   "hazard": 0,
+   "capacity": 1.0,
+   "loss": 0.12875311718691176,
+   "limit": 0.31303528549933135
+  },
+  {
+   "width": 64,
+   "shift": -2,
+   "hazard": 1,
+   "capacity": 1.0,
+   "loss": 2.2349349731859878,
+   "limit": 2.419578041102319
+  },
+  {
+   "width": 64,
+   "shift": -1,
+   "hazard": 1,
+   "capacity": 1.0,
+   "loss": 1.4431797301931863,
+   "limit": 1.6818997286610935
+  },
+  {
+   "width": 64,
+   "shift": 0,
+   "hazard": 1,
+   "capacity": 1.0,
+   "loss": 0.8137916748725499,
+   "limit": 1.0839379750064075
+  },
+  {
+   "width": 64,
+   "shift": 1,
+   "hazard": 1,
+   "capacity": 1.0,
+   "loss": 0.39161944204920546,
+   "limit": 0.6441749199323629
+  },
+  {
+   "width": 64,
+   "shift": 2,
+   "hazard": 1,
+   "capacity": 1.0,
+   "loss": 0.1592339341923906,
+   "limit": 0.35367939044402164
+  },
+  {
+   "width": 64,
+   "shift": -2,
+   "hazard": 4,
+   "capacity": 1.0,
+   "loss": 2.4637281124529444,
+   "limit": 2.7198499122867728
+  },
+  {
+   "width": 64,
+   "shift": -1,
+   "hazard": 4,
+   "capacity": 1.0,
+   "loss": 1.698243576401457,
+   "limit": 1.972109938407162
+  },
+  {
+   "width": 64,
+   "shift": 0,
+   "hazard": 4,
+   "capacity": 1.0,
+   "loss": 1.0559342730284498,
+   "limit": 1.3390033289820868
+  },
+  {
+   "width": 64,
+   "shift": 1,
+   "hazard": 4,
+   "capacity": 1.0,
+   "loss": 0.5793256853617504,
+   "limit": 0.8441717437358232
+  },
+  {
+   "width": 64,
+   "shift": 2,
+   "hazard": 4,
+   "capacity": 1.0,
+   "loss": 0.2741344440432129,
+   "limit": 0.4925917963926311
+  },
+  {
+   "width": 128,
+   "shift": -2,
+   "hazard": 0,
+   "capacity": 0.25,
+   "loss": 2.6429974836536845,
+   "limit": 3.1639534137386525
+  },
+  {
+   "width": 128,
+   "shift": -1,
+   "hazard": 0,
+   "capacity": 0.25,
+   "loss": 1.9751545335608554,
+   "limit": 2.5414940825367984
+  },
+  {
+   "width": 128,
+   "shift": 0,
+   "hazard": 0,
+   "capacity": 0.25,
+   "loss": 1.4150135976368199,
+   "limit": 2.0
+  },
+  {
+   "width": 128,
+   "shift": 1,
+   "hazard": 0,
+   "capacity": 0.25,
+   "loss": 0.9751545335608501,
+   "limit": 1.5414940825367984
+  },
+  {
+   "width": 128,
+   "shift": 2,
+   "hazard": 0,
+   "capacity": 0.25,
+   "loss": 0.6429974836536834,
+   "limit": 1.1639534137386527
+  },
+  {
+   "width": 128,
+   "shift": -2,
+   "hazard": 1,
+   "capacity": 0.25,
+   "loss": 2.689283633392386,
+   "limit": 3.214131743430793
+  },
+  {
+   "width": 128,
+   "shift": -1,
+   "hazard": 1,
+   "capacity": 0.25,
+   "loss": 2.0198517177804214,
+   "limit": 2.5879734279150033
+  },
+  {
+   "width": 128,
+   "shift": 0,
+   "hazard": 1,
+   "capacity": 0.25,
+   "loss": 1.4565208715123887,
+   "limit": 2.041750638454251
+  },
+  {
+   "width": 128,
+   "shift": 1,
+   "hazard": 1,
+   "capacity": 0.25,
+   "loss": 1.0100396279909583,
+   "limit": 1.5778136559396259
+  },
+  {
+   "width": 128,
+   "shift": 2,
+   "hazard": 1,
+   "capacity": 0.25,
+   "loss": 0.67137684655226,
+   "limit": 1.1945414287422007
+  },
+  {
+   "width": 128,
+   "shift": -2,
+   "hazard": 4,
+   "capacity": 0.25,
+   "loss": 2.8221440748190143,
+   "limit": 3.363799457322187
+  },
+  {
+   "width": 128,
+   "shift": -1,
+   "hazard": 4,
+   "capacity": 0.25,
+   "loss": 2.150659058932075,
+   "limit": 2.7274366323965613
+  },
+  {
+   "width": 128,
+   "shift": 0,
+   "hazard": 4,
+   "capacity": 0.25,
+   "loss": 1.5780550992079783,
+   "limit": 2.167875950012815
+  },
+  {
+   "width": 128,
+   "shift": 1,
+   "hazard": 4,
+   "capacity": 0.25,
+   "loss": 1.1152644969809633,
+   "limit": 1.6883434874716463
+  },
+  {
+   "width": 128,
+   "shift": 2,
+   "hazard": 4,
+   "capacity": 0.25,
+   "loss": 0.7571338683072742,
+   "limit": 1.2883498398647257
+  },
+  {
+   "width": 128,
+   "shift": -2,
+   "hazard": 0,
+   "capacity": 0.5,
+   "loss": 2.197047780153127,
+   "limit": 2.3130352854993315
+  },
+  {
+   "width": 128,
+   "shift": -1,
+   "hazard": 0,
+   "capacity": 0.5,
+   "loss": 1.4274301582299478,
+   "limit": 1.5819767068693262
+  },
+  {
+   "width": 128,
+   "shift": 0,
+   "hazard": 0,
+   "capacity": 0.5,
+   "loss": 0.8287074133571112,
+   "limit": 1.0
+  },
+  {
+   "width": 128,
+   "shift": 1,
+   "hazard": 0,
+   "capacity": 0.5,
+   "loss": 0.42742826056082794,
+   "limit": 0.5819767068693263
+  },
+  {
+   "width": 128,
+   "shift": 2,
+   "hazard": 0,
+   "capacity": 0.5,
+   "loss": 0.19652600597853642,
+   "limit": 0.31303528549933135
+  },
+  {
+   "width": 128,
+   "shift": -2,
+   "hazard": 1,
+   "capacity": 0.5,
+   "loss": 2.2883477606804354,
+   "limit": 2.419578041102319
+  },
+  {
+   "width": 128,
+   "shift": -1,
+   "hazard": 1,
+   "capacity": 0.5,
+   "loss": 1.5203955509344407,
+   "limit": 1.6818997286610935
+  },
+  {
+   "width": 128,
+   "shift": 0,
+   "hazard": 1,
+   "capacity": 0.5,
+   "loss": 0.9093534344342924,
+   "limit": 1.0839379750064075
+  },
+  {
+   "width": 128,
+   "shift": 1,
+   "hazard": 1,
+   "capacity": 0.5,
+   "loss": 0.4849904767389161,
+   "limit": 0.6441749199323629
+  },
+  {
+   "width": 128,
+   "shift": 2,
+   "hazard": 1,
+   "capacity": 0.5,
+   "loss": 0.23097808797929512,
+   "limit": 0.35367939044402164
+  },
+  {
+   "width": 128,
+   "shift": -2,
+   "hazard": 4,
+   "capacity": 0.5,
+   "loss": 2.5308569612190053,
+   "limit": 2.7198499122867728
+  },
+  {
+   "width": 128,
+   "shift": -1,
+   "hazard": 4,
+   "capacity": 0.5,
+   "loss": 1.775335875756136,
+   "limit": 1.972109938407162
+  },
+  {
+   "width": 128,
+   "shift": 0,
+   "hazard": 4,
+   "capacity": 0.5,
+   "loss": 1.143345963335207,
+   "limit": 1.3390033289820868
+  },
+  {
+   "width": 128,
+   "shift": 1,
+   "hazard": 4,
+   "capacity": 0.5,
+   "loss": 0.6673500890090548,
+   "limit": 0.8441717437358232
+  },
+  {
+   "width": 128,
+   "shift": 2,
+   "hazard": 4,
+   "capacity": 0.5,
+   "loss": 0.35034811763263907,
+   "limit": 0.4925917963926311
+  },
+  {
+   "width": 128,
+   "shift": -2,
+   "hazard": 0,
+   "capacity": 1.0,
+   "loss": 2.1805944638880983,
+   "limit": 2.3130352854993315
+  },
+  {
+   "width": 128,
+   "shift": -1,
+   "hazard": 0,
+   "capacity": 1.0,
+   "loss": 1.400116567463828,
+   "limit": 1.5819767068693262
+  },
+  {
+   "width": 128,
+   "shift": 0,
+   "hazard": 0,
+   "capacity": 1.0,
+   "loss": 0.7932508976312799,
+   "limit": 1.0
+  },
+  {
+   "width": 128,
+   "shift": 1,
+   "hazard": 0,
+   "capacity": 1.0,
+   "loss": 0.39147247634134885,
+   "limit": 0.5819767068693263
+  },
+  {
+   "width": 128,
+   "shift": 2,
+   "hazard": 0,
+   "capacity": 1.0,
+   "loss": 0.16870849230878504,
+   "limit": 0.31303528549933135
+  },
+  {
+   "width": 128,
+   "shift": -2,
+   "hazard": 1,
+   "capacity": 1.0,
+   "loss": 2.2739871152699123,
+   "limit": 2.419578041102319
+  },
+  {
+   "width": 128,
+   "shift": -1,
+   "hazard": 1,
+   "capacity": 1.0,
+   "loss": 1.4958721523920733,
+   "limit": 1.6818997286610935
+  },
+  {
+   "width": 128,
+   "shift": 0,
+   "hazard": 1,
+   "capacity": 1.0,
+   "loss": 0.8758185630356893,
+   "limit": 1.0839379750064075
+  },
+  {
+   "width": 128,
+   "shift": 1,
+   "hazard": 1,
+   "capacity": 1.0,
+   "loss": 0.4492860937903296,
+   "limit": 0.6441749199323629
+  },
+  {
+   "width": 128,
+   "shift": 2,
+   "hazard": 1,
+   "capacity": 1.0,
+   "loss": 0.2014719888495191,
+   "limit": 0.35367939044402164
+  },
+  {
+   "width": 128,
+   "shift": -2,
+   "hazard": 4,
+   "capacity": 1.0,
+   "loss": 2.522009613191021,
+   "limit": 2.7198499122867728
+  },
+  {
+   "width": 128,
+   "shift": -1,
+   "hazard": 4,
+   "capacity": 1.0,
+   "loss": 1.7591221469023055,
+   "limit": 1.972109938407162
+  },
+  {
+   "width": 128,
+   "shift": 0,
+   "hazard": 4,
+   "capacity": 1.0,
+   "loss": 1.118550832183197,
+   "limit": 1.3390033289820868
+  },
+  {
+   "width": 128,
+   "shift": 1,
+   "hazard": 4,
+   "capacity": 1.0,
+   "loss": 0.6366651087315456,
+   "limit": 0.8441717437358232
+  },
+  {
+   "width": 128,
+   "shift": 2,
+   "hazard": 4,
+   "capacity": 1.0,
+   "loss": 0.32015670614560804,
+   "limit": 0.4925917963926311
+  },
+  {
+   "width": 256,
+   "shift": -2,
+   "hazard": 0,
+   "capacity": 0.25,
+   "loss": 2.7577719357874177,
+   "limit": 3.1639534137386525
+  },
+  {
+   "width": 256,
+   "shift": -1,
+   "hazard": 0,
+   "capacity": 0.25,
+   "loss": 2.102433135974699,
+   "limit": 2.5414940825367984
+  },
+  {
+   "width": 256,
+   "shift": 0,
+   "hazard": 0,
+   "capacity": 0.25,
+   "loss": 1.548219185337526,
+   "limit": 2.0
+  },
+  {
+   "width": 256,
+   "shift": 1,
+   "hazard": 0,
+   "capacity": 0.25,
+   "loss": 1.1024331359747124,
+   "limit": 1.5414940825367984
+  },
+  {
+   "width": 256,
+   "shift": 2,
+   "hazard": 0,
+   "capacity": 0.25,
+   "loss": 0.7577719357874281,
+   "limit": 1.1639534137386527
+  },
+  {
+   "width": 256,
+   "shift": -2,
+   "hazard": 1,
+   "capacity": 0.25,
+   "loss": 2.8043269243121483,
+   "limit": 3.214131743430793
+  },
+  {
+   "width": 256,
+   "shift": -1,
+   "hazard": 1,
+   "capacity": 0.25,
+   "loss": 2.1466963163924073,
+   "limit": 2.5879734279150033
+  },
+  {
+   "width": 256,
+   "shift": 0,
+   "hazard": 1,
+   "capacity": 0.25,
+   "loss": 1.5886042576705601,
+   "limit": 2.041750638454251
+  },
+  {
+   "width": 256,
+   "shift": 1,
+   "hazard": 1,
+   "capacity": 0.25,
+   "loss": 1.1367451003312676,
+   "limit": 1.5778136559396259
+  },
+  {
+   "width": 256,
+   "shift": 2,
+   "hazard": 1,
+   "capacity": 0.25,
+   "loss": 0.785791189340482,
+   "limit": 1.1945414287422007
+  },
+  {
+   "width": 256,
+   "shift": -2,
+   "hazard": 4,
+   "capacity": 0.25,
+   "loss": 2.939748331965691,
+   "limit": 3.363799457322187
+  },
+  {
+   "width": 256,
+   "shift": -1,
+   "hazard": 4,
+   "capacity": 0.25,
+   "loss": 2.2772366002601503,
+   "limit": 2.7274366323965613
+  },
+  {
+   "width": 256,
+   "shift": 0,
+   "hazard": 4,
+   "capacity": 0.25,
+   "loss": 1.7083147951395896,
+   "limit": 2.167875950012815
+  },
+  {
+   "width": 256,
+   "shift": 1,
+   "hazard": 4,
+   "capacity": 0.25,
+   "loss": 1.2404804113682277,
+   "limit": 1.6883434874716463
+  },
+  {
+   "width": 256,
+   "shift": 2,
+   "hazard": 4,
+   "capacity": 0.25,
+   "loss": 0.8710536965654397,
+   "limit": 1.2883498398647257
+  },
+  {
+   "width": 256,
+   "shift": -2,
+   "hazard": 0,
+   "capacity": 0.5,
+   "loss": 2.2250918798846024,
+   "limit": 2.3130352854993315
+  },
+  {
+   "width": 256,
+   "shift": -1,
+   "hazard": 0,
+   "capacity": 0.5,
+   "loss": 1.4663548458232754,
+   "limit": 1.5819767068693262
+  },
+  {
+   "width": 256,
+   "shift": 0,
+   "hazard": 0,
+   "capacity": 0.5,
+   "loss": 0.8726737072247228,
+   "limit": 1.0
+  },
+  {
+   "width": 256,
+   "shift": 1,
+   "hazard": 0,
+   "capacity": 0.5,
+   "loss": 0.4663544797716865,
+   "limit": 0.5819767068693263
+  },
+  {
+   "width": 256,
+   "shift": 2,
+   "hazard": 0,
+   "capacity": 0.5,
+   "loss": 0.2248830738573137,
+   "limit": 0.31303528549933135
+  },
+  {
+   "width": 256,
+   "shift": -2,
+   "hazard": 1,
+   "capacity": 0.5,
+   "loss": 2.320339678931298,
+   "limit": 2.419578041102319
+  },
+  {
+   "width": 256,
+   "shift": -1,
+   "hazard": 1,
+   "capacity": 0.5,
+   "loss": 1.5605781235164669,
+   "limit": 1.6818997286610935
+  },
+  {
+   "width": 256,
+   "shift": 0,
+   "hazard": 1,
+   "capacity": 0.5,
+   "loss": 0.9532659659253426,
+   "limit": 1.0839379750064075
+  },
+  {
+   "width": 256,
+   "shift": 1,
+   "hazard": 1,
+   "capacity": 0.5,
+   "loss": 0.5244230081097432,
+   "limit": 0.6441749199323629
+  },
+  {
+   "width": 256,
+   "shift": 2,
+   "hazard": 1,
+   "capacity": 0.5,
+   "loss": 0.2604202669715532,
+   "limit": 0.35367939044402164
+  },
+  {
+   "width": 256,
+   "shift": -2,
+   "hazard": 4,
+   "capacity": 0.5,
+   "loss": 2.577606528047611,
+   "limit": 2.7198499122867728
+  },
+  {
+   "width": 256,
+   "shift": -1,
+   "hazard": 4,
+   "capacity": 0.5,
+   "loss": 1.8234960709065695,
+   "limit": 1.972109938407162
+  },
+  {
+   "width": 256,
+   "shift": 0,
+   "hazard": 4,
+   "capacity": 0.5,
+   "loss": 1.1908316322332153,
+   "limit": 1.3390033289820868
+  },
+  {
+   "width": 256,
+   "shift": 1,
+   "hazard": 4,
+   "capacity": 0.5,
+   "loss": 0.7092708100109995,
+   "limit": 0.8441717437358232
+  },
+  {
+   "width": 256,
+   "shift": 2,
+   "hazard": 4,
+   "capacity": 0.5,
+   "loss": 0.38313600446760626,
+   "limit": 0.4925917963926311
+  },
+  {
+   "width": 256,
+   "shift": -2,
+   "hazard": 0,
+   "capacity": 1.0,
+   "loss": 2.2101530595696364,
+   "limit": 2.3130352854993315
+  },
+  {
+   "width": 256,
+   "shift": -1,
+   "hazard": 0,
+   "capacity": 1.0,
+   "loss": 1.4434955944116483,
+   "limit": 1.5819767068693262
+  },
+  {
+   "width": 256,
+   "shift": 0,
+   "hazard": 0,
+   "capacity": 1.0,
+   "loss": 0.8444863610189175,
+   "limit": 1.0
+  },
+  {
+   "width": 256,
+   "shift": 1,
+   "hazard": 0,
+   "capacity": 1.0,
+   "loss": 0.4385273800360159,
+   "limit": 0.5819767068693263
+  },
+  {
+   "width": 256,
+   "shift": 2,
+   "hazard": 0,
+   "capacity": 1.0,
+   "loss": 0.2030254347318504,
+   "limit": 0.31303528549933135
+  },
+  {
+   "width": 256,
+   "shift": -2,
+   "hazard": 1,
+   "capacity": 1.0,
+   "loss": 2.3074565540453476,
+   "limit": 2.419578041102319
+  },
+  {
+   "width": 256,
+   "shift": -1,
+   "hazard": 1,
+   "capacity": 1.0,
+   "loss": 1.5401998922084705,
+   "limit": 1.6818997286610935
+  },
+  {
+   "width": 256,
+   "shift": 0,
+   "hazard": 1,
+   "capacity": 1.0,
+   "loss": 0.92687789679551,
+   "limit": 1.0839379750064075
+  },
+  {
+   "width": 256,
+   "shift": 1,
+   "hazard": 1,
+   "capacity": 1.0,
+   "loss": 0.4970549189995251,
+   "limit": 0.6441749199323629
+  },
+  {
+   "width": 256,
+   "shift": 2,
+   "hazard": 1,
+   "capacity": 1.0,
+   "loss": 0.23766280866315764,
+   "limit": 0.35367939044402164
+  },
+  {
+   "width": 256,
+   "shift": -2,
+   "hazard": 4,
+   "capacity": 1.0,
+   "loss": 2.5697987808421088,
+   "limit": 2.7198499122867728
+  },
+  {
+   "width": 256,
+   "shift": -1,
+   "hazard": 4,
+   "capacity": 1.0,
+   "loss": 1.810083626031838,
+   "limit": 1.972109938407162
+  },
+  {
+   "width": 256,
+   "shift": 0,
+   "hazard": 4,
+   "capacity": 1.0,
+   "loss": 1.1713256252290987,
+   "limit": 1.3390033289820868
+  },
+  {
+   "width": 256,
+   "shift": 1,
+   "hazard": 4,
+   "capacity": 1.0,
+   "loss": 0.6859008859973632,
+   "limit": 0.8441717437358232
+  },
+  {
+   "width": 256,
+   "shift": 2,
+   "hazard": 4,
+   "capacity": 1.0,
+   "loss": 0.3603682303098968,
+   "limit": 0.4925917963926311
+  },
+  {
+   "width": 512,
+   "shift": -2,
+   "hazard": 0,
+   "capacity": 0.25,
+   "loss": 2.8544895073533976,
+   "limit": 3.1639534137386525
+  },
+  {
+   "width": 512,
+   "shift": -1,
+   "hazard": 0,
+   "capacity": 0.25,
+   "loss": 2.2084242711718525,
+   "limit": 2.5414940825367984
+  },
+  {
+   "width": 512,
+   "shift": 0,
+   "hazard": 0,
+   "capacity": 0.25,
+   "loss": 1.658156041357069,
+   "limit": 2.0
+  },
+  {
+   "width": 512,
+   "shift": 1,
+   "hazard": 0,
+   "capacity": 0.25,
+   "loss": 1.2084242711718585,
+   "limit": 1.5414940825367984
+  },
+  {
+   "width": 512,
+   "shift": 2,
+   "hazard": 0,
+   "capacity": 0.25,
+   "loss": 0.8544895073534169,
+   "limit": 1.1639534137386527
+  },
+  {
+   "width": 512,
+   "shift": -2,
+   "hazard": 1,
+   "capacity": 0.25,
+   "loss": 2.901491118164442,
+   "limit": 3.214131743430793
+  },
+  {
+   "width": 512,
+   "shift": -1,
+   "hazard": 1,
+   "capacity": 0.25,
+   "loss": 2.2526960172804382,
+   "limit": 2.5879734279150033
+  },
+  {
+   "width": 512,
+   "shift": 0,
+   "hazard": 1,
+   "capacity": 0.25,
+   "loss": 1.6981792977478873,
+   "limit": 2.041750638454251
+  },
+  {
+   "width": 512,
+   "shift": 1,
+   "hazard": 1,
+   "capacity": 0.25,
+   "loss": 1.24267333672029,
+   "limit": 1.5778136559396259
+  },
+  {
+   "width": 512,
+   "shift": 2,
+   "hazard": 1,
+   "capacity": 0.25,
+   "loss": 0.8826013430423486,
+   "limit": 1.1945414287422007
+  },
+  {
+   "width": 512,
+   "shift": -2,
+   "hazard": 4,
+   "capacity": 0.25,
+   "loss": 3.039429675283384,
+   "limit": 3.363799457322187
+  },
+  {
+   "width": 512,
+   "shift": -1,
+   "hazard": 4,
+   "capacity": 0.25,
+   "loss": 2.38396870399653,
+   "limit": 2.7274366323965613
+  },
+  {
+   "width": 512,
+   "shift": 0,
+   "hazard": 4,
+   "capacity": 0.25,
+   "loss": 1.8177169474173176,
+   "limit": 2.167875950012815
+  },
+  {
+   "width": 512,
+   "shift": 1,
+   "hazard": 4,
+   "capacity": 0.25,
+   "loss": 1.3464144569670593,
+   "limit": 1.6883434874716463
+  },
+  {
+   "width": 512,
+   "shift": 2,
+   "hazard": 4,
+   "capacity": 0.25,
+   "loss": 0.9684959515165713,
+   "limit": 1.2883498398647257
+  },
+  {
+   "width": 512,
+   "shift": -2,
+   "hazard": 0,
+   "capacity": 0.5,
+   "loss": 2.2475801927591283,
+   "limit": 2.3130352854993315
+  },
+  {
+   "width": 512,
+   "shift": -1,
+   "hazard": 0,
+   "capacity": 0.5,
+   "loss": 1.4967495674448517,
+   "limit": 1.5819767068693262
+  },
+  {
+   "width": 512,
+   "shift": 0,
+   "hazard": 0,
+   "capacity": 0.5,
+   "loss": 0.9065529340809945,
+   "limit": 1.0
+  },
+  {
+   "width": 512,
+   "shift": 1,
+   "hazard": 0,
+   "capacity": 0.5,
+   "loss": 0.49674949829861764,
+   "limit": 0.5819767068693263
+  },
+  {
+   "width": 512,
+   "shift": 2,
+   "hazard": 0,
+   "capacity": 0.5,
+   "loss": 0.2474995888733493,
+   "limit": 0.31303528549933135
+  },
+  {
+   "width": 512,
+   "shift": -2,
+   "hazard": 1,
+   "capacity": 0.5,
+   "loss": 2.3457994802870528,
+   "limit": 2.419578041102319
+  },
+  {
+   "width": 512,
+   "shift": -1,
+   "hazard": 1,
+   "capacity": 0.5,
+   "loss": 1.5921742464432873,
+   "limit": 1.6818997286610935
+  },
+  {
+   "width": 512,
+   "shift": 0,
+   "hazard": 1,
+   "capacity": 0.5,
+   "loss": 0.9875476508170571,
+   "limit": 1.0839379750064075
+  },
+  {
+   "width": 512,
+   "shift": 1,
+   "hazard": 1,
+   "capacity": 0.5,
+   "loss": 0.5555282856317032,
+   "limit": 0.6441749199323629
+  },
+  {
+   "width": 512,
+   "shift": 2,
+   "hazard": 1,
+   "capacity": 0.5,
+   "loss": 0.284103231890236,
+   "limit": 0.35367939044402164
+  },
+  {
+   "width": 512,
+   "shift": -2,
+   "hazard": 4,
+   "capacity": 0.5,
+   "loss": 2.614379748431734,
+   "limit": 2.7198499122867728
+  },
+  {
+   "width": 512,
+   "shift": -1,
+   "hazard": 4,
+   "capacity": 0.5,
+   "loss": 1.86169668792517,
+   "limit": 1.972109938407162
+  },
+  {
+   "width": 512,
+   "shift": 0,
+   "hazard": 4,
+   "capacity": 0.5,
+   "loss": 1.2287050478285388,
+   "limit": 1.3390033289820868
+  },
+  {
+   "width": 512,
+   "shift": 1,
+   "hazard": 4,
+   "capacity": 0.5,
+   "loss": 0.7432485209622411,
+   "limit": 0.8441717437358232
+  },
+  {
+   "width": 512,
+   "shift": 2,
+   "hazard": 4,
+   "capacity": 0.5,
+   "loss": 0.41015563847601305,
+   "limit": 0.4925917963926311
+  },
+  {
+   "width": 512,
+   "shift": -2,
+   "hazard": 0,
+   "capacity": 1.0,
+   "loss": 2.2349505741731868,
+   "limit": 2.3130352854993315
+  },
+  {
+   "width": 512,
+   "shift": -1,
+   "hazard": 0,
+   "capacity": 1.0,
+   "loss": 1.4784726852566334,
+   "limit": 1.5819767068693262
+  },
+  {
+   "width": 512,
+   "shift": 0,
+   "hazard": 0,
+   "capacity": 1.0,
+   "loss": 0.884829045962656,
+   "limit": 1.0
+  },
+  {
+   "width": 512,
+   "shift": 1,
+   "hazard": 0,
+   "capacity": 1.0,
+   "loss": 0.47571897528353724,
+   "limit": 0.5819767068693263
+  },
+  {
+   "width": 512,
+   "shift": 2,
+   "hazard": 0,
+   "capacity": 1.0,
+   "loss": 0.2308860397589205,
+   "limit": 0.31303528549933135
+  },
+  {
+   "width": 512,
+   "shift": -2,
+   "hazard": 1,
+   "capacity": 1.0,
+   "loss": 2.3349727251303105,
+   "limit": 2.419578041102319
+  },
+  {
+   "width": 512,
+   "shift": -1,
+   "hazard": 1,
+   "capacity": 1.0,
+   "loss": 1.57595297301846,
+   "limit": 1.6818997286610935
+  },
+  {
+   "width": 512,
+   "shift": 0,
+   "hazard": 1,
+   "capacity": 1.0,
+   "loss": 0.9673520490938889,
+   "limit": 1.0839379750064075
+  },
+  {
+   "width": 512,
+   "shift": 1,
+   "hazard": 1,
+   "capacity": 1.0,
+   "loss": 0.5350046442557196,
+   "limit": 0.6441749199323629
+  },
+  {
+   "width": 512,
+   "shift": 2,
+   "hazard": 1,
+   "capacity": 1.0,
+   "loss": 0.26703027402238605,
+   "limit": 0.35367939044402164
+  },
+  {
+   "width": 512,
+   "shift": -2,
+   "hazard": 4,
+   "capacity": 1.0,
+   "loss": 2.6078740677531105,
+   "limit": 2.7198499122867728
+  },
+  {
+   "width": 512,
+   "shift": -1,
+   "hazard": 4,
+   "capacity": 1.0,
+   "loss": 1.851061135592627,
+   "limit": 1.972109938407162
+  },
+  {
+   "width": 512,
+   "shift": 0,
+   "hazard": 4,
+   "capacity": 1.0,
+   "loss": 1.213832852089238,
+   "limit": 1.3390033289820868
+  },
+  {
+   "width": 512,
+   "shift": 1,
+   "hazard": 4,
+   "capacity": 1.0,
+   "loss": 0.7258870140949896,
+   "limit": 0.8441717437358232
+  },
+  {
+   "width": 512,
+   "shift": 2,
+   "hazard": 4,
+   "capacity": 1.0,
+   "loss": 0.3934119368132229,
+   "limit": 0.4925917963926311
+  },
+  {
+   "width": 1024,
+   "shift": -2,
+   "hazard": 0,
+   "capacity": 0.25,
+   "loss": 2.9325498352392003,
+   "limit": 3.1639534137386525
+  },
+  {
+   "width": 1024,
+   "shift": -1,
+   "hazard": 0,
+   "capacity": 0.25,
+   "loss": 2.2932413983243274,
+   "limit": 2.5414940825367984
+  },
+  {
+   "width": 1024,
+   "shift": 0,
+   "hazard": 0,
+   "capacity": 0.25,
+   "loss": 1.7456380283075354,
+   "limit": 2.0
+  },
+  {
+   "width": 1024,
+   "shift": 1,
+   "hazard": 0,
+   "capacity": 0.25,
+   "loss": 1.2932413983243611,
+   "limit": 1.5414940825367984
+  },
+  {
+   "width": 1024,
+   "shift": 2,
+   "hazard": 0,
+   "capacity": 0.25,
+   "loss": 0.9325498352392426,
+   "limit": 1.1639534137386527
+  },
+  {
+   "width": 1024,
+   "shift": -2,
+   "hazard": 1,
+   "capacity": 0.25,
+   "loss": 2.9800969834986586,
+   "limit": 3.214131743430793
+  },
+  {
+   "width": 1024,
+   "shift": -1,
+   "hazard": 1,
+   "capacity": 0.25,
+   "loss": 2.3377624592494235,
+   "limit": 2.5879734279150033
+  },
+  {
+   "width": 1024,
+   "shift": 0,
+   "hazard": 1,
+   "capacity": 0.25,
+   "loss": 1.7857141873432998,
+   "limit": 2.041750638454251
+  },
+  {
+   "width": 1024,
+   "shift": 1,
+   "hazard": 1,
+   "capacity": 0.25,
+   "loss": 1.3276973462483919,
+   "limit": 1.5778136559396259
+  },
+  {
+   "width": 1024,
+   "shift": 2,
+   "hazard": 1,
+   "capacity": 0.25,
+   "loss": 0.960987028362176,
+   "limit": 1.1945414287422007
+  },
+  {
+   "width": 1024,
+   "shift": -2,
+   "hazard": 4,
+   "capacity": 0.25,
+   "loss": 3.12041908852534,
+   "limit": 3.363799457322187
+  },
+  {
+   "width": 1024,
+   "shift": -1,
+   "hazard": 4,
+   "capacity": 0.25,
+   "loss": 2.470264846440279,
+   "limit": 2.7274366323965613
+  },
+  {
+   "width": 1024,
+   "shift": 0,
+   "hazard": 4,
+   "capacity": 0.25,
+   "loss": 1.9059346424313703,
+   "limit": 2.167875950012815
+  },
+  {
+   "width": 1024,
+   "shift": 1,
+   "hazard": 4,
+   "capacity": 0.25,
+   "loss": 1.4322130860277171,
+   "limit": 1.6883434874716463
+  },
+  {
+   "width": 1024,
+   "shift": 2,
+   "hazard": 4,
+   "capacity": 0.25,
+   "loss": 1.0480514781922714,
+   "limit": 1.2883498398647257
+  },
+  {
+   "width": 1024,
+   "shift": -2,
+   "hazard": 0,
+   "capacity": 0.5,
+   "loss": 2.2649973436021607,
+   "limit": 2.3130352854993315
+  },
+  {
+   "width": 1024,
+   "shift": -1,
+   "hazard": 0,
+   "capacity": 0.5,
+   "loss": 1.519858965167525,
+   "limit": 1.5819767068693262
+  },
+  {
+   "width": 1024,
+   "shift": 0,
+   "hazard": 0,
+   "capacity": 0.5,
+   "loss": 0.9320911498261818,
+   "limit": 1.0
+  },
+  {
+   "width": 1024,
+   "shift": 1,
+   "hazard": 0,
+   "capacity": 0.5,
+   "loss": 0.5198589523259703,
+   "limit": 0.5819767068693263
+  },
+  {
+   "width": 1024,
+   "shift": 2,
+   "hazard": 0,
+   "capacity": 0.5,
+   "loss": 0.26496701546982826,
+   "limit": 0.31303528549933135
+  },
+  {
+   "width": 1024,
+   "shift": -2,
+   "hazard": 1,
+   "capacity": 0.5,
+   "loss": 2.3654537207682327,
+   "limit": 2.419578041102319
+  },
+  {
+   "width": 1024,
+   "shift": -1,
+   "hazard": 1,
+   "capacity": 0.5,
+   "loss": 1.6163347527240401,
+   "limit": 1.6818997286610935
+  },
+  {
+   "width": 1024,
+   "shift": 0,
+   "hazard": 1,
+   "capacity": 0.5,
+   "loss": 1.0136313656447236,
+   "limit": 1.0839379750064075
+  },
+  {
+   "width": 1024,
+   "shift": 1,
+   "hazard": 1,
+   "capacity": 0.5,
+   "loss": 0.5793586990771604,
+   "limit": 0.6441749199323629
+  },
+  {
+   "width": 1024,
+   "shift": 2,
+   "hazard": 1,
+   "capacity": 0.5,
+   "loss": 0.302512546379837,
+   "limit": 0.35367939044402164
+  },
+  {
+   "width": 1024,
+   "shift": -2,
+   "hazard": 4,
+   "capacity": 0.5,
+   "loss": 2.6425881672879625,
+   "limit": 2.7198499122867728
+  },
+  {
+   "width": 1024,
+   "shift": -1,
+   "hazard": 4,
+   "capacity": 0.5,
+   "loss": 1.8911306380718056,
+   "limit": 1.972109938407162
+  },
+  {
+   "width": 1024,
+   "shift": 0,
+   "hazard": 4,
+   "capacity": 0.5,
+   "loss": 1.2579968193613156,
+   "limit": 1.3390033289820868
+  },
+  {
+   "width": 1024,
+   "shift": 1,
+   "hazard": 4,
+   "capacity": 0.5,
+   "loss": 0.76979670771895,
+   "limit": 0.8441717437358232
+  },
+  {
+   "width": 1024,
+   "shift": 2,
+   "hazard": 4,
+   "capacity": 0.5,
+   "loss": 0.4315355328370745,
+   "limit": 0.4925917963926311
+  },
+  {
+   "width": 1024,
+   "shift": -2,
+   "hazard": 0,
+   "capacity": 1.0,
+   "loss": 2.2548515049522764,
+   "limit": 2.3130352854993315
+  },
+  {
+   "width": 1024,
+   "shift": -1,
+   "hazard": 0,
+   "capacity": 1.0,
+   "loss": 1.5057329715666385,
+   "limit": 1.5819767068693262
+  },
+  {
+   "width": 1024,
+   "shift": 0,
+   "hazard": 0,
+   "capacity": 1.0,
+   "loss": 0.9157349818834641,
+   "limit": 1.0
+  },
+  {
+   "width": 1024,
+   "shift": 1,
+   "hazard": 0,
+   "capacity": 1.0,
+   "loss": 0.504248340639038,
+   "limit": 0.5819767068693263
+  },
+  {
+   "width": 1024,
+   "shift": 2,
+   "hazard": 0,
+   "capacity": 1.0,
+   "loss": 0.2526173486343135,
+   "limit": 0.31303528549933135
+  },
+  {
+   "width": 1024,
+   "shift": -2,
+   "hazard": 1,
+   "capacity": 1.0,
+   "loss": 2.356781923679935,
+   "limit": 2.419578041102319
+  },
+  {
+   "width": 1024,
+   "shift": -1,
+   "hazard": 1,
+   "capacity": 1.0,
+   "loss": 1.6038323757750994,
+   "limit": 1.6818997286610935
+  },
+  {
+   "width": 1024,
+   "shift": 0,
+   "hazard": 1,
+   "capacity": 1.0,
+   "loss": 0.998498584984001,
+   "limit": 1.0839379750064075
+  },
+  {
+   "width": 1024,
+   "shift": 1,
+   "hazard": 1,
+   "capacity": 1.0,
+   "loss": 0.5642157116972,
+   "limit": 0.6441749199323629
+  },
+  {
+   "width": 1024,
+   "shift": 2,
+   "hazard": 1,
+   "capacity": 1.0,
+   "loss": 0.28993959440316025,
+   "limit": 0.35367939044402164
+  },
+  {
+   "width": 1024,
+   "shift": -2,
+   "hazard": 4,
+   "capacity": 1.0,
+   "loss": 2.637399135695671,
+   "limit": 2.7198499122867728
+  },
+  {
+   "width": 1024,
+   "shift": -1,
+   "hazard": 4,
+   "capacity": 1.0,
+   "loss": 1.882956835052873,
+   "limit": 1.972109938407162
+  },
+  {
+   "width": 1024,
+   "shift": 0,
+   "hazard": 4,
+   "capacity": 1.0,
+   "loss": 1.2469027032601787,
+   "limit": 1.3390033289820868
+  },
+  {
+   "width": 1024,
+   "shift": 1,
+   "hazard": 4,
+   "capacity": 1.0,
+   "loss": 0.7571052087332707,
+   "limit": 0.8441717437358232
+  },
+  {
+   "width": 1024,
+   "shift": 2,
+   "hazard": 4,
+   "capacity": 1.0,
+   "loss": 0.4194078240076802,
+   "limit": 0.4925917963926311
+  }
+ ]
+}

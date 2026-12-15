@@ -1,167 +1,114 @@
-# Shared magic-state routing
+# Memory Placement and Admission Control in Quantum Switches With Shared Links
 
-The MIT license covers the original software in this repository. Third-party circuits, code, and protocol data retain their upstream licenses and notices.
+Yanhong Lu, Independent Researcher, Chengdu, China
 
-**Certifying magic-state delivery in lattice surgery from partially synchronized factory records**
+This repository contains the code and results for a quantum switch that shares links between remote gates and magic-state injections. The [default branch](https://github.com/Heinrichx26/shared-magic-state-routing) contains the latest code, inputs and saved results.
 
-Description: code, simulated factory records and saved results that regenerate every table and figure of the article, with commands for the smoke and full runs.
-
-The article uses simulated batches, public quantum circuits and the published implementations listed below. An epoch in the capacity calculation, a completed compiler time step and an attempt in the cultivation simulator are different units. Sections S5 and S6 of the supplementary material define the measurements.
-
-## Reconstruct the numerical comparisons
-
-Use Python 3.11 and the packages in `requirements-assessment.txt`. The commands below run from the root of the extracted archive. The first two commands reconstruct capacity, circuit, queue and protocol totals from the saved records and check the exact transport certificates. The figure program reads the saved totals without rerunning an experiment.
-
-```powershell
-python -m pip install -r requirements-assessment.txt
-python -X utf8 src/assessment_summary.py smoke
-python -X utf8 src/assessment_summary.py full
-python -X utf8 src/frontier_study.py smoke
-python -X utf8 src/frontier_study.py full
-python -X utf8 src/manuscript_figures.py
-python -X utf8 src/workflow_diagram.py
-```
-
-| Measurement | Saved records in `results/assessment/full/` |
+| Resource | Contents |
 | --- | --- |
-| Capacity by layout, group and supply distribution | `telemetry.json`, `bank_validation.json`, `bank_benchmarks.json` |
-| Two-output transport reduction and candidate counts | `asymmetric_pairs.json`, `pair_capacity.json`, `coupling_comparison.json` |
-| Factory choices and validation means from independent splits | `decision_samples.json` |
-| Paired arrivals, selected sites, coupling and queue counts | `decision_queues.json` |
-| Physical plans, original program checks and timing | `physical.json`, `physical_input_repair.json`, `physical_plans/` |
-| MiniFlash injection windows and single-batch rank tables | `compiled_banks.json` |
-| DasCot layer selections and disjoint paths | `dascot.json` |
-| PureMagic occupancy, readiness and conditional service | `puremagic_traces/`, `arithmetic_traces/`, `trace_ports.json` |
-| Cultivation stage parameters, acceptances and reference counts | `protocol_yields.json`, `protocol_acceptance/` |
-| Rate matching, block-moment and enumeration comparisons, scaling | `frontier.json` |
-| Fixed stationary laws with persistent readiness, 24 paired seeds per condition | `markov_stress.json` |
-| Multi-bank rank, distance budgets and 48 initial evaluation schedules | `flat_validation.json`, `recording_choice.json`, `recording_audit.json` |
-| Frozen recording choices and 192 new schedules | `frozen_runs.json`, `frozen_traces/`, `frozen_replay.json` |
-| Rotating pair counters and a second independent 192 schedules | `partial_calibration.json`, `rotating_runs.json`, `rotating_traces/`, `rotating_replay.json` |
+| [Source code](src/) | Placement, admission control, circuit simulation and checks |
+| [Data](data/) | Public QASMBench circuits and compiled inputs |
+| [Results](results/) | Paired simulation records, numerical bounds and timing comparisons |
+| [Table I](results/mixed_service_full.json) | Service protection and completion times on 16 and 32 ports |
+| [Table II and Fig. 3](results/validation_full.json) | Test streams for the assignment and scheduling comparisons |
+| [Figures](article/figures/) | Vector plots and editable sources |
 
-The article numbers factory sites starting at one. Arrays and lists of site indices in the numerical records start at zero. To check the five-factory case, select the layouts `(0,1,2,4,5)` and `(0,1,3,4,5)` in `decision_queues.json`. The right-port cut admits an independent check directly on the grid as described in section S5.
+The link and factory traces are simulated. The [QASMBench license](data/qasmbench/LICENSE) applies to the public circuits. The [input manifest](data/qasmbench/provenance.json) and [large-circuit records](results/public_inputs_full.json) identify the source revision and file digests.
 
-### Check the new cohorts using the supplied traces
+## Check the saved results
 
-These commands start from the supplied original 96 schedules and the two sets of raw, newly generated schedules. They compute ranks, rational primal/dual objectives, recording choices, finite counts, paired intervals and the weak result at the minimum-distance budget. No compiler checkout is needed for this replay. First generate both splits of `recording_choice`, since the smaller frozen-replay test deliberately exercises policies learned on the full calibration split. Time measurements in the output can vary between machines.
+From the repository root, run `python -B src/recount.py smoke` followed by `python -B src/recount.py full`. These checks use only the Python standard library. To regenerate the plots and tables from the saved results, install the dependencies below and run `python -B src/figures.py` and `python -B src/placement_table.py`.
 
-```powershell
-foreach ($scale in @('smoke','full')) {
-    foreach ($study in @('markov_stress','flat_validation','recording_choice','recording_audit')) {
-        python -X utf8 "src/$study.py" $scale
-        if ($LASTEXITCODE) { throw $study }
-    }
-}
-foreach ($scale in @('smoke','full')) {
-    python -X utf8 src/frozen_replay.py $scale
-    if ($LASTEXITCODE) { throw 'fixed recording replay' }
-    python -X utf8 src/partial_calibration.py $scale
-    if ($LASTEXITCODE) { throw 'rotating calibration' }
-    python -X utf8 src/frozen_replay.py $scale --rotating
-    if ($LASTEXITCODE) { throw 'rotating recording replay' }
-}
-python -X utf8 src/manuscript_figures.py
+## Reproduce the experiments
+
+Use Python 3.11 and the packages listed in `requirements.txt`. Run from the extracted directory, with assertions enabled. Use a separate working copy to preserve the archived results. `SHA256SUMS` covers all supplied files except itself. The test runs exercise smaller parameter sets. Run each test before its full calculation.
+
+```text
+python -m pip install -r requirements.txt
+python -B src/certify.py smoke
+python -B src/certify.py full
+python -B src/scaling.py smoke
+python -B src/scaling.py full
+python -B src/erasure.py smoke
+python -B src/erasure.py full
+python -B src/imbalance.py smoke
+python -B src/imbalance.py full
+python -B src/replay.py smoke
+python -B src/replay.py full
+python -B src/analyse.py smoke
+python -B src/analyse.py full
+python -B src/sparse.py smoke
+python -B src/sparse.py full
+python -B src/distributed.py smoke
+python -B src/distributed.py full
+python -B src/persistence.py smoke
+python -B src/persistence.py full
+python -B src/deadlines.py smoke
+python -B src/deadlines.py full
+python -B src/allocation.py smoke
+python -B src/allocation.py full
+python -B src/dependency.py smoke
+python -B src/dependency.py full
+python -B src/blocks.py smoke
+python -B src/blocks.py full
+python -B src/design.py smoke
+python -B src/design.py full
+python -B src/heldout.py smoke
+python -B src/heldout.py full
+python -B src/calibration.py smoke
+python -B src/calibration.py full
+python -B src/public_inputs.py smoke
+python -B src/public_inputs.py full
+python -B src/admission.py smoke
+python -B src/admission.py full
+python -B src/mixed_service.py smoke
+python -B src/mixed_service.py full
+python -B src/frontier.py smoke
+python -B src/frontier.py full
+python -B src/validation.py smoke
+python -B src/validation.py full
+python -B src/alternating.py smoke
+python -B src/alternating.py full
+python -B src/recount.py smoke
+python -B src/recount.py full
+python -B src/placement_table.py
+python -B src/figures.py
 ```
 
-The fast checks `python -X utf8 src/verify_delivery.py smoke` and `python -X utf8 src/verify_delivery.py full` re-aggregate run totals, verify the native checker logs, recompute the bootstrap intervals and verify that the two cohorts have disjoint seeds. To generate the cohorts from the pinned native scheduler itself, add `--checkout $Pure --instrumented $Observed --native $Native` to each `frozen_replay.py` command. Each cohort has its own seed range, policy checksum and run manifest. All comparisons share arrivals or scheduler trajectories within a run; confidence intervals for delivery ratios resample entire runs within circuit and routing mode. The package includes the raw readiness and topology for independent recalculation. The rotating selector uses pair histograms alone, conditional on routing geometry; it reads only the four scheduled pairs on each calibration cycle.
+For a clean replay, use an empty `results` directory alongside the supplied `data` and `src` directories. Follow the order shown: several tests need the preceding full calculation. Compare the new JSON digests with `SHA256SUMS` in the original download. Plotting reads the saved records. `placement_table.py` produces both main tables and the small-circuit supplemental tables. Contrasts use unrounded means. The accompanying journal supplement also provides the supplementary document and its LaTeX source.
 
-## Batch deadlines and time to a measured output
+## Main paper
 
-All durations are simulated logical steps or injection epochs as identified in each record. The gradient uses synchronized fresh batches and one in-flight shot per port. The compiled workloads retain outputs and restart immediately on failure or consumption. `data/gradient_design.json` and `data/latency_design.json` give their clocks, seeds, demand and calibration settings. `data/gradient_inputs/`, `data/search_inputs/` and `data/spin_inputs/` hold the OpenQASM circuits. The deployment records preserve whole run pairs for the intervals.
+`public_inputs.py` checks six larger circuits and their exact Toffoli expansions offline. Original and expanded files are in `data/large`, under the QASMBench license in `data/qasmbench/LICENSE`. URLs, revision and SHA-256 digests are recorded in `results/public_inputs_full.json`. The optional `--download` flag for retrieving missing source files requires requests. All normal reproduction commands use local files only.
 
-From the supplied records, run the smoke calculation first and then the full calculation. The first group reconstructs the batch and gradient applications, including the matched-precision port swap, the ensemble of 256 sampled supply laws and the erasure sensitivity. The second group recomputes compiled results and validates the two clock implementations. Each command uses the locally installed Python environment.
+`admission.py` checks the reduction to matching by enumeration, verifies the inventory invariant, and simulates concurrent service with backlogged destinations. Per-record methods are unrestricted, strict injection priority, zero deficit, and the integer allowance from service slack. Entries are completed gates, injections, reference injections, violating prefixes and peak deficit. These are frame totals. `mixed_service.py` contains the larger public-circuit replays. Its `methods`, `measures` and `comparisons` arrays specify all column orders. The mean ratio reduction uses six complete streams per circuit mapping and rate assignment. Table I reverses the sign of the cost column. Injections are compared with the reference on the ready sets generated by each method.
 
-```powershell
-foreach ($scale in @('smoke','full')) {
-    foreach ($study in @('completion_fluctuations','layout_dominance','batch_completion','gradient_task','gradient_sensitivity','gradient_ensemble','gradient_retries','renewal_validation','dispatch_validation')) {
-        python -X utf8 "src/$study.py" $scale
-        if ($LASTEXITCODE) { throw $study }
-    }
-    python -X utf8 src/latency_analysis.py $scale
-    python -X utf8 src/latency_analysis.py $scale --search
-    python -X utf8 src/latency_analysis.py $scale --spin
-    python -X utf8 src/application_summary.py $scale
-    if ($LASTEXITCODE) { throw 'application summary' }
-}
-python -X utf8 src/latency_figure.py
-```
+`frontier.py` builds assignments from the five separately implemented decision procedures in `uniq_mapping.py`, `lar_mapping.py`, `chen_partition.py`, `chehimi_search.py` and `prielinger_search.py`. Section V of the supplementary results describes the interfaces and adaptations. The first three produce initial assignments. The last two use the same feasible set, score, seeds and evaluation limit as the joint search on the balanced partition. `joint_layout.py` constructs and evaluates candidates; `wire_exchange.py` recomputes the score after incremental exchanges. The `exact` entry refers to the eight-port configuration score before wire refinement. The `history` field contains search evaluations or accepted exchanges. The first twelve streams are exploratory comparisons of these unweighted designs.
 
-To regenerate fresh supply records with the published seeds and invoke the physical checker, set `$Mini` to the pinned MiniFlash checkout described below. Its documented Python and external dependencies must be installed. `--compile-inputs` rebuilds route catalogues and checks their instructions; omit that flag to reuse the supplied physical programs. A physical-check count is recorded when a checkout is supplied. `renewal_v2_suite`, `renewal_v2_search` and `renewal_v2_spin` contain the fixed-dispatch runs. The corresponding `dispatch_*` directories contain the eight-policy comparisons. `application_summary.json` gives model and replay totals separately, including campaign-level intervals and one-time charges. `gradient_task.json` and `gradient_sensitivity.json` use different random streams. `gradient_ensemble.json` resamples entire laws. `gradient_retries.json` uses the nominal requested quotas during all retries.
+`critical_path.py` weights gates using dependency slack. In `validation.py`, `portfolio` selects the best of six unweighted candidates using eight pilot streams; `critical` selects the unweighted joint design or one of its five reweighted layouts. The 32 new streams measure completion time. In `validation_full.json`, each `times` entry is a vector of integer slot counts. Table II and Fig. 3 use 100 times one minus the ratio of the two within-setting means. The 48 settings at each width are equally weighted. `alternating.py` runs the depth comparison on separate draws. Its contrast numerator is the twice-updated design. `recount.py` uses only the Python standard library and reconstructs the selection from pilot durations, validates the group sizes and hashes and independently recalculates timing contrasts. The bootstrap uses common stream indices across circuits and repeat probabilities within each rate assignment. Reported intervals condition on the selected layouts and four rate assignments.
 
-```powershell
-foreach ($scale in @('smoke','full')) {
-    python -X utf8 src/grover_inputs.py $scale
-    python -X utf8 src/spin_inputs.py $scale
-    foreach ($group in @('suite','search','spin')) {
-        $options = @()
-        if ($group -ne 'suite') { $options = @("--$group") }
-        python -X utf8 src/runtime_closed_loop.py $scale --checkout $Mini --compile-inputs @options
-        if ($LASTEXITCODE) { throw 'buffered replay' }
-        python -X utf8 src/latency_analysis.py $scale @options
-        python -X utf8 src/dispatch_study.py $scale $group --checkout $Mini
-        if ($LASTEXITCODE) { throw 'adaptive dispatch' }
-    }
-    python -X utf8 src/application_summary.py $scale
-}
-```
+`design.py` computes 64-slot worst-case injection curves for each integer reserve. Each array is ordered by number of central positions, starting at zero. It also checks pathwise midpoint comparisons and enumerates four-slot arrival histories. The records contain base waiting time, saving, fractional upper bound, number of fractional positions, greedy and remote-count gains, and enumerated optima through 12 ports. For the 144 random graph experiments, the mean improvement over remote count is the arithmetic mean of `(gain-degree)/(base-degree)` times 100. The `dense` array separates the 15 complete graphs. Fig. 2 uses the archived eight-port curves and the analytic isolated-gate saving of 0.8 times the mean geometric block length.
 
-## Upstream implementations
+## Small-circuit supplementary results
 
-The physical compiler is [MiniFlash, revision 8b04907](https://github.com/Nozidoali/MiniFlash/tree/8b049079af54453c53bc96b43358a3945a4866e2). The layer-selection comparison uses the original annealing routine from [WISQ, revision 97c12a5](https://github.com/qqq-wisc/wisq/tree/97c12a5e22cf16e37288c60a0a5735c58c6fe8ca). The two-port traces use [PureMagic, revision 8cd7ecc](https://github.com/BQSKit/PureMagic/tree/8cd7ecca0850f0714932963af1ed4ef760a0fea6) and the `cyclosynth` submodule at `7e7acd624ec8844d8b42685527f448b198e3ab95`. Its cultivation-time model follows the survival curve used by that revision. `src/puremagic_observe.patch` records readiness immediately before routing. The protocol comparison uses the authors' published [surface-code cultivation simulator, revision ec28f6b](https://github.com/tomirendo/surface-code-magic-state-cultivation/tree/ec28f6b95d7e7dad30f01e2ac8f37e9ed6c69dbc). The arithmetic inputs and their licence are in `data/qasmbench/`.
+`heldout.py` enumerates all layouts recovering at least half the available injection benefit. Each `masks` entry encodes equipped spokes by bits, with -1 for immediate service. The 24 training streams select the full and local search designs. The 96 independent test streams evaluate all designs. The best observed test layout gives the descriptive hindsight comparison. The same indices apply to all cases of the same width. `analytic_regret` measures percent excess time relative to the minimum test mean in each setting.
 
-For a calculation from scratch, build the upstream programs at the specified revisions. MiniFlash's `scripts/download_lassynth.py` retrieves its synthesis tables. Install the ZX interface to Stim from its pinned source. In PureMagic build its `puremagic` and `transpile` executables with `cargo build --locked --bin puremagic --bin transpile`. Preserve the native executable, apply the observation patch with `git apply`, and rebuild the instrumented executable. The PureMagic runners accept paths to these three executables in a local Linux environment. Results from generated circuits include all data used by the analysis.
+`calibration.py` holds the aggregate count law fixed for reserve sizing and estimates individual rates for placement. The first entry of `policies` is the reference ranking by remote gate count. Subsequent entries use equal, estimated and known link rates. In each deployment, the savings are the mean across circuits of the relative reduction in mean duration compared with this ranking. The 48 independent deployments per width form the sampling units for the percentile intervals in Fig. 3. The eight-port circuits use public arithmetic inputs. The 32-port parity circuits are generated in the script. Seeds are fixed separately for rates, refresh observations and test streams.
 
-```powershell
-python -m pip install "stimzx @ git+https://github.com/quantumlib/Stim.git@0fdddef863cfe777f3f2086a092ba99785725c07#subdirectory=glue/zx"
-```
+## Supplementary results
 
-Assign the four repository locations to `$Mini`, `$Wisq`, `$Pure` and `$High`. Assign the PureMagic transpiler, observed executable and native executable to `$Trans`, `$Observed` and `$Native`. Run a small instance of each calculation before the full run.
+`blocks.py` enumerates complete count paths and optimizes their joint probabilities over all slot marginals. Its error is the largest marginal residual, dual violation, primal-dual difference or absolute discrepancy from the common quantile value. `persistence.py` checks repeated counts within blocks and evaluates geometric block lengths using the increment span. In Table I use coefficient zero and mean duration `1/(1-repeat)`.
 
-```powershell
-foreach ($scale in @('smoke','full')) {
-    foreach ($study in @('telemetry_study','bank_validation','decision_samples','decision_queues','bank_benchmarks','pair_study','asymmetric_study','coupling_comparison','layout_holdout')) {
-        python -X utf8 "src/$study.py" $scale
-        if ($LASTEXITCODE) { throw $study }
-    }
-    python -X utf8 src/physical_study.py $scale $Mini
-    python -X utf8 src/physical_input_repair.py $scale $Mini
-    python -X utf8 src/compiled_banks.py $scale $Mini
-    python -X utf8 src/dascot_study.py $scale $Wisq
-    python -X utf8 src/puremagic_study.py $scale $Pure $Observed $Native
-    python -X utf8 src/public_arithmetic.py $scale $Pure $Trans $Observed $Native
-    python -X utf8 src/trace_ports.py $scale
-    python -X utf8 src/protocol_yields.py $scale $High
-    python -X utf8 src/assessment_summary.py $scale
-}
-```
+`deadlines.py` compares the two-slot formula with exhaustive enumeration, then checks the marginal rule against every feasible capacity at 101 mixture weights. `allocation.py` uses separate generation registers. Fixed placements require one dedicated memory qubit per equipped endpoint and one at the hub. The primary estimates use `states`, `fixed_pairs` and `fixed_split`; `pooled_pairs` and `pooled_split` allow changing equipped endpoints each slot, and `all_spokes` has double the memory. For arithmetic circuits, `layout_totals` contains sums across streams in lexicographic combination order. For each pair layout subtract its total from the state total, divide by the immediate total and multiply by 100 for the percentage-point contrasts. The phase schedules use eight alternating or random matchings with a local layer per round.
 
-The factory-site study on the compiled floorplan reads layout files copied from the [Lattice Surgery Compiler, revision 82a1cbe](https://github.com/latticesurgery-com/liblsqecc/tree/82a1cbe64717a64a289dd4b0d02e3dc38cae3890). Their hashes and licence are in `data/compiler_layouts/`, so no compiler checkout is needed. The plot reads only the stored results.
+`dependency.py` retains qubit order and explicit synchronization, releasing ready gates after their last prerequisite. The first trace of each design is also run with forced layer synchronization and checked against `allocation.py`. Each of the six settings uses 14 arithmetic cells. The aggregate arrays contain the time reductions for states, fixed pairs, split placement and the paired difference between fixed pairs and states. Supplementary Fig. 2 uses the layered arithmetic results; supplementary Table IV uses the dependency results. Both compare to immediate service under the corresponding timing model. Intervals resample complete streams, keeping all placements and circuits paired within each width.
 
-```powershell
-foreach ($scale in @('smoke','full')) {
-    python -X utf8 src/compiler_decisions.py $scale
-    python -X utf8 src/compiler_queues.py $scale
-}
-python -X utf8 src/compiler_figure.py
-```
+`network.py` defines the switching graphs, matching and transport calculation. Each bit mask lists available inputs or links in ascending bit order. `certify.py` evaluates the inventory game for small restricted fabrics. It checks the pooled result independently at uniform yield, and also tests the single-lane assignment against offline matching on short traces. The `stationary_upper` field is an upper bound from one fixed adverse law; the reported robust intervals use `lower` and `upper`. The additional one-lane checks concern binary traces and varying deadlines. `scaling.py` performs the independent finite-horizon control checks and stationary inventory calculations. `erasure.py` adds binomial thinning. `imbalance.py` varies mean factory production relative to link supply. Numerical checks are floating-point comparisons, including residual checks on stationary and transport solutions.
 
-For the six-port diagram, `src/six_port_diagram.py` uses diagrams.net and Inkscape. Its `.drawio`, `.svg`, selectable PDF and editable PDF/LaTeX overlay accompany the manuscript sources. The plots retain editable SVG files and plotting code. The typesetting sources include the IOP Publishing class. Compile `main.tex` and `supplementary.tex` independently twice with pdfLaTeX from the manuscript source directory.
+`distributed.py` replays one circuit across four modules with block and cyclic assignments. Local gates occupy one slot. Each remote controlled-NOT consumes two spoke pairs before injection matching. Layers follow qubit order and barriers. Results include the placement, remote-gate counts, raw times, slots with overlapping demands, and grouped resampling estimates. Each policy is run on the same stream within a cell. These runs use a separate seed from the independent jobs.
 
-## Completion through readout, geometry records and protected storage
+`replay.py` handles job completion and the offline comparison. Numeric scenario identifiers index the ordered `cases` array in `certificate_full.json` starting from zero. For a fixed switch and supply process, all rules and workloads use the same simulated sequence for each replicate. Each saturation record appends the offline matching count after the five causal policies. The clocks use tenths of a slot; the column `local` is either 1 or 10. `analyse.py` resamples streams as blocks and reports percentages. Alternative solver versions can choose different optimal couplings under ties; the exact versions used are listed in the requirements.
 
-The following calculations use the archived full compiler and scheduler records. Run both scales for each calculation before starting the next. The first two controls in the storage comparison use independent depolarizing errors on data qubits with ideal syndrome extraction. The separate detector simulation adds noise to the syndrome circuit and samples the ages from fresh complete jobs. The latter uses Stim 1.15.0 and PyMatching 2.4.0. The six bounds in its output share a familywise error allowance of 0.05. The experimental unit is one circuit execution.
+`python -B src/figures.py` regenerates the editable SVG and PDF plots from the archived results without running simulations. Supplementary Fig. 1 uses scaling, erasure and persistence records. Main Fig. 1 has a separate diagrams.net source, `article/figures/switch.drawio`. After editing it, run `python -B src/schematic.py` with diagrams.net Desktop and Inkscape installed to export SVG, PDF and the LaTeX text overlay. The optional environment variables `DRAWIO` and `INKSCAPE` specify the executables. The exported files are included for direct compilation.
 
-```powershell
-foreach ($study in @('geometry_records','validation_scores','interleaved_shots','persistent_jobs','buffer_models','domain_transfer','storage_channel','storage_execution','noisy_storage_jobs')) {
-    foreach ($scale in @('smoke','full')) {
-        python -X utf8 "src/$study.py" $scale
-        if ($LASTEXITCODE) { throw $study }
-    }
-}
-python -X utf8 src/verify_workload.py
-python -X utf8 src/latency_figure.py
-```
-
-`buffer_models.json` contains the five-law, 31-circuit comparison, aggregate times by calibration campaign and the ceiling over allowed actions. `interleaved_shots.json` contains the paired final readouts, last injection epochs and occupied data-patch lifetimes. `storage_channel.json` gives the enumerated Pauli weight spectra. `storage_execution.json` contains paired expiry-policy trajectories. `noisy_storage_jobs.json` includes per-age fault counts and whole-circuit counts, including age-zero outputs separately. All are under `results/assessment/full/`.
-
-`persistent_jobs.json` contains four persistence levels, paired complete-job durations, the parameters of the uniform Markov completion bound, and rational positive-vector certificates for the competing layout. `domain_transfer.json` compares the controllers on a fresh set of equal- and unequal-yield site profiles, including a site-specific fit of shared dependence.
+`sparse.py` generates fixed random and cyclic wiring for larger switches. Each trace uses the same initial pool inventory for its online and offline matches. The `deficits` field counts additional missing grants beyond the pooled loss. The `oldest` and `offline` fields record total missing grants, including that loss. Subtract `pooled` before comparing additional misses. Only links to input labels in the wiring are admitted; either age can be used. The horizon is 256 measured slots after twice the width in warmup slots. The preselection rule uses lowest-numbered survivors and links, then highest-numbered fresh inputs. The adaptive rule orders tokens by age and rotates the first input index each slot. The offline solution uses the open-source OR-Tools integer maximum flow algorithm. Every solution is checked against the capacity of its minimum cut. The smoke test also compares with an independent bipartite matching algorithm.
