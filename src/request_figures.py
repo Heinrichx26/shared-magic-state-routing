@@ -167,6 +167,43 @@ def horizon(data):
     store(chart,'horizon')
 
 
+def phase_comparisons(data):
+    rows = data['records']
+    families = [('distance','Distance'),('reed','Decoding'),('prefix','Prefix'),('fenwick','Fenwick'),
+                ('occupation','Occupation'),('ising','Ising'),('qft','Fourier')]
+    costs = []
+    speeds = []
+    for family,label in families:
+        group = [row for row in rows if row['family'].startswith(family)]
+        pairs = np.array([row['traffic'] for row in group])
+        duration = np.array([row['runs'] for row in group]).mean(1)[:,5,:]
+        assert np.all(pairs[:,5]<=pairs[:,:5].min(1))
+        costs.append(100*(1-pairs[:,5:6]/pairs[:,[2,4]]).mean(0))
+        assert data['clocks'][5:9]==['chain','frame','overlap','immediate_parallel']
+        speeds.append(100*(1-duration[:,7:8]/duration[:,[8,5]]).mean(0))
+    for scores,labels,axis_label,limit,name in [
+            (costs,['Distinct parities','Fixed sites'],'Bell pairs saved (%)',65,'phase-cost'),
+            (speeds,['Forward only','Full schedule'],'Block time saved (%)',25,'phase-time')]:
+        chart,axis = plt.subplots(figsize=(3.28,2.23))
+        chart.subplots_adjust(left=.27,right=.97,bottom=.22,top=.83)
+        grid(axis)
+        levels = np.arange(len(families))
+        values = np.array(scores)
+        for index,shade in enumerate([BLUE,AMBER]):
+            axis.barh(levels+(index-.5)*.32,values[:,index],height=.27,color=shade,label=labels[index],zorder=3)
+        axis.set(xlim=(0,limit),ylim=(len(families)-.5,-.5),xlabel=axis_label)
+        axis.set_yticks(levels,[label for family,label in families])
+        axis.set_xticks(np.arange(0,limit+1,15 if limit==65 else 5))
+        axis.tick_params(axis='y',length=0,pad=4)
+        axis.legend(loc='lower center',bbox_to_anchor=(.42,1.01),frameon=False,ncol=2,
+                    columnspacing=1.1,handlelength=1.1,handletextpad=.5,fontsize=7.4,borderaxespad=.1)
+        if name=='phase-cost':
+            for level in levels:
+                if not values[level].any():
+                    axis.text(1.2,level,'0',va='center',fontsize=7.2,color=RULE)
+        store(chart,name)
+
+
 def build():
     TARGET.mkdir(parents=True,exist_ok=True)
     data = records('request_study')
@@ -177,6 +214,7 @@ def build():
     concentration(summary)
     schedule(records('schedule_study'))
     horizon(records('horizon_study'))
+    phase_comparisons(records('phase_service'))
 
 
 if __name__=='__main__':

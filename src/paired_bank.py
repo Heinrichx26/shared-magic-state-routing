@@ -14,7 +14,7 @@ from request_study import supply_trace
 
 
 @njit(cache=True)
-def oracle(masks, release, capacity, installed, supply, links, survival, intact, lifetime=1):
+def oracle(masks, release, capacity, installed, supply, links, survival, intact, lifetime=1, duplicate=None):
     ports = survival.shape[1]
     expiry = np.full(ports,-1,np.int64)
     heads = np.full(ports,-1,np.int32)
@@ -61,6 +61,8 @@ def oracle(masks, release, capacity, installed, supply, links, survival, intact,
             heads[first] = successor[served]
             ready[first] = False
             renewed = expiry[first]>=tick and (links[tick] & (1<<first))!=0
+            if duplicate is not None and duplicate[tick] & (1<<first):
+                renewed = True
             expiry[first] = tick+lifetime if renewed else -1
         for port in range(ports):
             if ready[port] and (installed & links[tick]) & (1<<port):

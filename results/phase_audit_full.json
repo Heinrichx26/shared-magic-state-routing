@@ -1,0 +1,83 @@
+{
+ "verified": true,
+ "forest": [
+  {
+   "name": "ising_n26",
+   "blocks": 1,
+   "instances": 36,
+   "cuts": 180,
+   "pairs": 955
+  },
+  {
+   "name": "ising_n34",
+   "blocks": 1,
+   "instances": 36,
+   "cuts": 180,
+   "pairs": 1266
+  },
+  {
+   "name": "qft_n18",
+   "blocks": 17,
+   "instances": 36,
+   "cuts": 3060,
+   "pairs": 2636
+  },
+  {
+   "name": "qft_n29",
+   "blocks": 28,
+   "instances": 36,
+   "cuts": 5040,
+   "pairs": 4524
+  }
+ ],
+ "timing": {
+  "names": [
+   "fixed",
+   "portfolio",
+   "increment",
+   "local_start",
+   "forward_only"
+  ],
+  "estimates": [
+   15.440828,
+   20.061173,
+   0.449757,
+   0.517524,
+   7.457839
+  ],
+  "intervals": [
+   [
+    15.128722,
+    15.72585
+   ],
+   [
+    19.719204,
+    20.386982
+   ],
+   [
+    0.395154,
+    0.499701
+   ],
+   [
+    0.462902,
+    0.579187
+   ],
+   [
+    7.139192,
+    7.740571
+   ]
+  ],
+  "slot_premium": {
+   "0.05": 11.2128693237006,
+   "0.1": 6.984910720067291,
+   "0.15": 2.756952116434002,
+   "0.2": -1.4710064871993058
+  },
+  "break_even": 0.1826038210741326,
+  "forward_break_even": 0.08058855009892885,
+  "best_pairs": 1.9242372234326526,
+  "strict": 143,
+  "fixed_pairs": 10.001253557390404
+ },
+ "requests": 8670534
+}

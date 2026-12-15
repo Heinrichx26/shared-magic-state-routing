@@ -1,8 +1,10 @@
-# Protecting Magic-State Delivery in Quantum Switches With Shared Links
+# Sharing Entanglement Between Distributed Phase Gates and Magic-State Delivery
 
 Yanhong Lu, Independent Researcher, Chengdu, China
 
-This archive contains the code and results for a quantum switch that shares links between remote gates and magic-state injections. [Project repository](https://github.com/Heinrichx26/shared-magic-state-routing).
+This archive contains the code and results for quantum processors sharing entanglement between phase gates and magic-state injections. [Project repository](https://github.com/Heinrichx26/shared-magic-state-routing).
+
+For the matched forward-correction comparison in Fig. 6, `phase_audit.py` compares timing columns 7 and 8 of plan 5 on each test calendar. Both allow independent starts and parallel cleanup. `results/phase_audit_full.json` also reports conditional intervals, slot overhead sensitivities and the fixed-angle matching certificates.
 
 | Resource | Contents |
 | --- | --- |
@@ -13,9 +15,11 @@ This archive contains the code and results for a quantum switch that shares link
 | [Table I](results/service_summary_full.json) | Savings and paired intervals over conservative prediction, second contrast in each cell |
 | [Fig. 3](results/horizon_study_full.json) | Pair lifetimes, absolute completion times and matched release shifts |
 | [Fig. 4](results/fixed_arrivals_full.json) | Identical external releases and concentrated demand |
-| [Table II and Fig. 5](results/request_study_full.json) | Fresh-pair service and delay on ten workloads |
-| [Table III](results/validation_full.json) | Assignment comparisons with common test streams |
-| [Fig. 6](results/schedule_study_full.json) | Joint assignment and gate-order comparisons |
+| [Table II and Figs. 5–6](results/phase_service_full.json) | Per-edge traffic, paired block times and injection calendars |
+| [Verification](results/phase_checks_full.json) | Exhaustive cut and quantum measurement checks |
+| [Memory limits](results/phase_memory_full.json) | Capacity-constrained batching and sensitivity to the operation clock |
+| [Tree placements](results/phase_study_full.json) | Communication plans, working registers and rotation loads |
+| [Public input records](results/network_inputs_full.json) | Source digests, decomposition checks and rotation synthesis errors |
 | [Two-operation optimum](results/service_frontier_full.json) | Rational policy evaluation and 5,187 risk-budget comparisons |
 | [Figures](article/figures/) | Vector plots and editable sources |
 
@@ -91,10 +95,24 @@ python -B src/service_frontier.py smoke
 python -B src/service_frontier.py full
 python -B src/horizon_study.py smoke
 python -B src/horizon_study.py full
+python -B src/network_inputs.py smoke
+python -B src/network_inputs.py full
+python -B src/phase_checks.py smoke
+python -B src/phase_checks.py full
+python -B src/phase_study.py smoke
+python -B src/phase_study.py full
+python -B src/phase_memory.py smoke
+python -B src/phase_memory.py full
+python -B src/phase_service.py smoke
+python -B src/phase_service.py full
+python -B src/phase_audit.py smoke
+python -B src/phase_audit.py full
 python -B src/request_figures.py
 python -B src/placement_table.py
 python -B src/figures.py
 ```
+
+`phase_tree.py` produces the two cut certificates and the forwarding instructions. `phase_network.py` forms the diagonal blocks directly from the public inputs; the shared-link studies use logical rotations. The optional regeneration of the independent rotation library uses pygridsynth 2.0.0. `phase_service.py` applies the test calendars to all seven plans and nine timing settings, in the order recorded in `policies` and `clocks`. The test records have axes draw, plan, clock. Average the twelve times before calculating each percentage reduction, then average over configurations. Plan 5 uses the minimum traffic. Compare clocks 5 and 7 to isolate tracked corrections and local starts. Compare plans 4 and 5 for the fixed-site traffic comparison, and compare with the minimum over plans 0 through 4 for the best traffic comparison. The four pilot calendars are kept separate from the twelve evaluation calendars. Traffic comparisons use the same inputs and topology. `phase_dispatch.py` verifies precedence during dispatch. The injection audit counts each edge calendar once. The matrix of pilot-selected times uses columns 0, 4 and 5 for the immediate schedules and 7 for the independent starts with tracked corrections.
 
 For a clean replay, use an empty `results` directory alongside the supplied `data` and `src` directories. Follow the order shown: several tests need the preceding full calculation. Compare the new JSON digests with `SHA256SUMS` in the original download. Plotting reads the saved records. `placement_table.py` produces both main tables and the small-circuit supplemental tables. Contrasts use unrounded means. The accompanying journal supplement also provides the supplementary document and its LaTeX source.
 

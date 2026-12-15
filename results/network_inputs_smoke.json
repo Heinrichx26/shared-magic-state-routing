@@ -1,0 +1,38 @@
+{
+ "verified": true,
+ "records": [
+  {
+   "name": "sat_n11",
+   "width": 11,
+   "source": "https://raw.githubusercontent.com/pnnl/QASMBench/357b942396d5c2b7cbc1c229c585a6ef5ccaebac/medium/sat_n11/sat_n11.qasm",
+   "digest": "a876bce6261e0c6b2eff07cca8606a6937fe37ba46d8b1c28cc735d9c8fa325e",
+   "rotations": 0,
+   "error_sum": 0,
+   "max_error": 0.0,
+   "injections": 294,
+   "controlled": 252
+  },
+  {
+   "name": "ising_n26",
+   "width": 26,
+   "source": "https://raw.githubusercontent.com/pnnl/QASMBench/357b942396d5c2b7cbc1c229c585a6ef5ccaebac/medium/ising_n26/ising_n26.qasm",
+   "digest": "ac0dc5f6af55575ad454ce16f78820fa7e1aa16b027a6ab8e49af82b276054ba",
+   "rotations": 152,
+   "error_sum": 3.83474e-05,
+   "max_error": 4.995e-07,
+   "injections": 6248,
+   "controlled": 50
+  },
+  {
+   "name": "qft_n18",
+   "width": 18,
+   "source": "https://raw.githubusercontent.com/pnnl/QASMBench/357b942396d5c2b7cbc1c229c585a6ef5ccaebac/medium/qft_n18/qft_n18.qasm",
+   "digest": "5ed6ee804a7067160294d7db81859886788ae56e853286e7307e9c74d5c35ab3",
+   "rotations": 459,
+   "error_sum": 0.000149776,
+   "max_error": 4.997e-07,
+   "injections": 29802,
+   "controlled": 306
+  }
+ ]
+}

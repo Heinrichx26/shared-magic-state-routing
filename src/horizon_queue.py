@@ -55,7 +55,7 @@ def conflict(active, count, committed, pending, risk, lifetime, conservative,
 
 @njit(cache=True)
 def schedule(masks, degrees, offsets, children, width, capacity, installed,
-             supply, links, survival, intact, lifetime, rule):
+             supply, links, survival, intact, lifetime, rule, routes=None):
     assert lifetime>=1
     ports = survival.shape[1]
     left = degrees.copy()
@@ -111,6 +111,16 @@ def schedule(masks, degrees, offsets, children, width, capacity, installed,
             need = masks[node]
             if need<=0 or ready & need != need or used & need:
                 continue
+            trunk = 0
+            if routes is not None:
+                trunk = -1
+                for option in range(routes.shape[1]):
+                    path = routes[need,option]
+                    if path>=0 and path & ready == path and not path & used:
+                        trunk = path
+                        break
+                if trunk<0:
+                    continue
             committed[node] = True
             for port in range(ports):
                 bit = 1<<port
@@ -128,7 +138,7 @@ def schedule(masks, degrees, offsets, children, width, capacity, installed,
                 for depth in range(1,lifetime+1):
                     risk[depth] &= ~need
             else:
-                used |= need
+                used |= need | trunk
         for port in range(ports):
             bit = 1<<port
             if not installed & bit:
