@@ -1,23 +1,29 @@
-# Memory Placement and Admission Control in Quantum Switches With Shared Links
+# Protecting Magic-State Delivery in Quantum Switches With Shared Links
 
 Yanhong Lu, Independent Researcher, Chengdu, China
 
-This repository contains the code and results for a quantum switch that shares links between remote gates and magic-state injections. The [default branch](https://github.com/Heinrichx26/shared-magic-state-routing) contains the latest code, inputs and saved results.
+This archive contains the code and results for a quantum switch that shares links between remote gates and magic-state injections. [Project repository](https://github.com/Heinrichx26/shared-magic-state-routing).
 
 | Resource | Contents |
 | --- | --- |
 | [Source code](src/) | Placement, admission control, circuit simulation and checks |
 | [Data](data/) | Public QASMBench circuits and compiled inputs |
 | [Results](results/) | Paired simulation records, numerical bounds and timing comparisons |
-| [Table I](results/mixed_service_full.json) | Service protection and completion times on 16 and 32 ports |
-| [Table II and Fig. 3](results/validation_full.json) | Test streams for the assignment and scheduling comparisons |
+| [Fig. 2](results/paired_bank_full.json) | Matched pair storage, reservations and reference departures |
+| [Table I](results/service_summary_full.json) | Savings and paired intervals over conservative prediction, second contrast in each cell |
+| [Fig. 3](results/horizon_study_full.json) | Pair lifetimes, absolute completion times and matched release shifts |
+| [Fig. 4](results/fixed_arrivals_full.json) | Identical external releases and concentrated demand |
+| [Table II and Fig. 5](results/request_study_full.json) | Fresh-pair service and delay on ten workloads |
+| [Table III](results/validation_full.json) | Assignment comparisons with common test streams |
+| [Fig. 6](results/schedule_study_full.json) | Joint assignment and gate-order comparisons |
+| [Two-operation optimum](results/service_frontier_full.json) | Rational policy evaluation and 5,187 risk-budget comparisons |
 | [Figures](article/figures/) | Vector plots and editable sources |
 
 The link and factory traces are simulated. The [QASMBench license](data/qasmbench/LICENSE) applies to the public circuits. The [input manifest](data/qasmbench/provenance.json) and [large-circuit records](results/public_inputs_full.json) identify the source revision and file digests.
 
 ## Check the saved results
 
-From the repository root, run `python -B src/recount.py smoke` followed by `python -B src/recount.py full`. These checks use only the Python standard library. To regenerate the plots and tables from the saved results, install the dependencies below and run `python -B src/figures.py` and `python -B src/placement_table.py`.
+From the repository root, run `python -B src/recount.py smoke` followed by `python -B src/recount.py full` to verify assignment selection. For request statistics run `python -B src/service_summary.py smoke` and then `python -B src/service_summary.py full`. To regenerate the figures and tables from the saved results, install the dependencies below and run `python -B src/figures.py`, `python -B src/request_figures.py` and `python -B src/placement_table.py`.
 
 ## Reproduce the experiments
 
@@ -71,6 +77,21 @@ python -B src/alternating.py smoke
 python -B src/alternating.py full
 python -B src/recount.py smoke
 python -B src/recount.py full
+python -B src/request_study.py smoke
+python -B src/request_study.py full
+python -B src/fixed_arrivals.py smoke
+python -B src/fixed_arrivals.py full
+python -B src/schedule_study.py smoke
+python -B src/schedule_study.py full
+python -B src/paired_bank.py smoke
+python -B src/paired_bank.py full
+python -B src/service_summary.py smoke
+python -B src/service_summary.py full
+python -B src/service_frontier.py smoke
+python -B src/service_frontier.py full
+python -B src/horizon_study.py smoke
+python -B src/horizon_study.py full
+python -B src/request_figures.py
 python -B src/placement_table.py
 python -B src/figures.py
 ```
@@ -79,21 +100,27 @@ For a clean replay, use an empty `results` directory alongside the supplied `dat
 
 ## Main paper
 
+`horizon_queue.py` uses relative lifetime counters and optimistic dependency depths. `horizon_study.py` compares the resulting schedules with the absolute-expiry queue in `paired_bank.py`. The one-slot schedule is checked operation by operation against `request_queue.py`. Fields in `changes` are in the order given by `fields`. Each row compares selective reservation against full reservation, a conservative depth calculation, and (at one slot) injection priority. Shifts are selective minus comparison in slots, summed over injections. `matched` aggregates these values. `saved` reports the mean and 95% interval for circuit-time savings over full reservation and conservative depth prediction. The 1,536 one-slot runs are shared with the one-slot analysis. `service_frontier.py` evaluates all eight deterministic actions on nonempty pair inventories and their feasible mixtures using exact fractions.
+
+`request_queue.py` records releases by identifier, serves each identifier once per controller, and drains the reference after the last circuit operation. `paired_bank.py` reconstructs equal-memory departures with independent queues. `fixed_arrivals.py` holds arrival times and destinations common across policies. `request_study.py` measures delay against a fresh-pair reference and uses `queue_optimum.py` to check small schedules. `schedule_study.py` compares the two gate orders on separate streams. `service_summary.py` aggregates the paired contrasts. The denominators for late fractions are individual requests. Circuit-time changes use paired runs. The assignment comparison uses ratios of mean durations within each setting.
+
+## Placement and aggregate service
+
 `public_inputs.py` checks six larger circuits and their exact Toffoli expansions offline. Original and expanded files are in `data/large`, under the QASMBench license in `data/qasmbench/LICENSE`. URLs, revision and SHA-256 digests are recorded in `results/public_inputs_full.json`. The optional `--download` flag for retrieving missing source files requires requests. All normal reproduction commands use local files only.
 
-`admission.py` checks the reduction to matching by enumeration, verifies the inventory invariant, and simulates concurrent service with backlogged destinations. Per-record methods are unrestricted, strict injection priority, zero deficit, and the integer allowance from service slack. Entries are completed gates, injections, reference injections, violating prefixes and peak deficit. These are frame totals. `mixed_service.py` contains the larger public-circuit replays. Its `methods`, `measures` and `comparisons` arrays specify all column orders. The mean ratio reduction uses six complete streams per circuit mapping and rate assignment. Table I reverses the sign of the cost column. Injections are compared with the reference on the ready sets generated by each method.
+`admission.py` checks the reduction to matching by enumeration, verifies the inventory invariant, and simulates concurrent service with backlogged destinations. Per-record methods are unrestricted, strict injection priority, zero deficit, and the integer allowance from service slack. Entries are completed gates, injections, reference injections, violating prefixes and peak deficit. These are frame totals. `mixed_service.py` contains the larger public-circuit replays. Its `methods`, `measures` and `comparisons` arrays specify all column orders. The mean ratio reduction uses six complete streams per circuit mapping and rate assignment. The supplementary completion-time table reverses the sign of the cost column. Injections are compared with the reference on the ready sets generated by each method.
 
 `frontier.py` builds assignments from the five separately implemented decision procedures in `uniq_mapping.py`, `lar_mapping.py`, `chen_partition.py`, `chehimi_search.py` and `prielinger_search.py`. Section V of the supplementary results describes the interfaces and adaptations. The first three produce initial assignments. The last two use the same feasible set, score, seeds and evaluation limit as the joint search on the balanced partition. `joint_layout.py` constructs and evaluates candidates; `wire_exchange.py` recomputes the score after incremental exchanges. The `exact` entry refers to the eight-port configuration score before wire refinement. The `history` field contains search evaluations or accepted exchanges. The first twelve streams are exploratory comparisons of these unweighted designs.
 
-`critical_path.py` weights gates using dependency slack. In `validation.py`, `portfolio` selects the best of six unweighted candidates using eight pilot streams; `critical` selects the unweighted joint design or one of its five reweighted layouts. The 32 new streams measure completion time. In `validation_full.json`, each `times` entry is a vector of integer slot counts. Table II and Fig. 3 use 100 times one minus the ratio of the two within-setting means. The 48 settings at each width are equally weighted. `alternating.py` runs the depth comparison on separate draws. Its contrast numerator is the twice-updated design. `recount.py` uses only the Python standard library and reconstructs the selection from pilot durations, validates the group sizes and hashes and independently recalculates timing contrasts. The bootstrap uses common stream indices across circuits and repeat probabilities within each rate assignment. Reported intervals condition on the selected layouts and four rate assignments.
+`critical_path.py` weights gates using dependency slack. In `validation.py`, `portfolio` selects the best of six unweighted candidates using eight pilot streams; `critical` selects the unweighted joint design or one of its five reweighted layouts. The 32 new streams measure completion time. In `validation_full.json`, each `times` entry is a vector of integer slot counts. Table III uses 100 times one minus the ratio of the two within-setting means. The 48 settings at each width are equally weighted. `alternating.py` runs the depth comparison on separate draws. Its contrast numerator is the twice-updated design. `recount.py` uses only the Python standard library and reconstructs the selection from pilot durations, validates the group sizes and hashes and independently recalculates timing contrasts. The bootstrap uses common stream indices across circuits and repeat probabilities within each rate assignment. Reported intervals condition on the selected layouts and four rate assignments.
 
-`design.py` computes 64-slot worst-case injection curves for each integer reserve. Each array is ordered by number of central positions, starting at zero. It also checks pathwise midpoint comparisons and enumerates four-slot arrival histories. The records contain base waiting time, saving, fractional upper bound, number of fractional positions, greedy and remote-count gains, and enumerated optima through 12 ports. For the 144 random graph experiments, the mean improvement over remote count is the arithmetic mean of `(gain-degree)/(base-degree)` times 100. The `dense` array separates the 15 complete graphs. Fig. 2 uses the archived eight-port curves and the analytic isolated-gate saving of 0.8 times the mean geometric block length.
+`design.py` computes 64-slot worst-case injection curves for each integer reserve. Each array is ordered by number of central positions, starting at zero. It also checks pathwise midpoint comparisons and enumerates four-slot arrival histories. The records contain base waiting time, saving, fractional upper bound, number of fractional positions, greedy and remote-count gains, and enumerated optima through 12 ports. For the 144 random graph experiments, the mean improvement over remote count is the arithmetic mean of `(gain-degree)/(base-degree)` times 100. The `dense` array separates the 15 complete graphs. The supplementary reserve figure uses the archived eight-port curves and the analytic isolated-gate saving of 0.8 times the mean geometric block length.
 
 ## Small-circuit supplementary results
 
 `heldout.py` enumerates all layouts recovering at least half the available injection benefit. Each `masks` entry encodes equipped spokes by bits, with -1 for immediate service. The 24 training streams select the full and local search designs. The 96 independent test streams evaluate all designs. The best observed test layout gives the descriptive hindsight comparison. The same indices apply to all cases of the same width. `analytic_regret` measures percent excess time relative to the minimum test mean in each setting.
 
-`calibration.py` holds the aggregate count law fixed for reserve sizing and estimates individual rates for placement. The first entry of `policies` is the reference ranking by remote gate count. Subsequent entries use equal, estimated and known link rates. In each deployment, the savings are the mean across circuits of the relative reduction in mean duration compared with this ranking. The 48 independent deployments per width form the sampling units for the percentile intervals in Fig. 3. The eight-port circuits use public arithmetic inputs. The 32-port parity circuits are generated in the script. Seeds are fixed separately for rates, refresh observations and test streams.
+`calibration.py` holds the aggregate count law fixed for reserve sizing and estimates individual rates for placement. The first entry of `policies` is the reference ranking by remote gate count. Subsequent entries use equal, estimated and known link rates. In each deployment, the savings are the mean across circuits of the relative reduction in mean duration compared with this ranking. The 48 independent deployments per width form the sampling units for the percentile intervals in the supplementary calibration figure. The eight-port circuits use public arithmetic inputs. The 32-port parity circuits are generated in the script. Seeds are fixed separately for rates, refresh observations and test streams.
 
 ## Supplementary results
 

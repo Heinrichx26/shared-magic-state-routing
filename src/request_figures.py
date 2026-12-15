@@ -1,0 +1,183 @@
+"""Rebuild service and scheduling plots from archived records only."""
+
+import numpy as np
+from matplotlib.lines import Line2D
+
+from figures import AMBER, BLUE, GREEN, GRID, INK, RULE, TARGET, plt, records, store
+
+
+def grid(axis, direction='x'):
+    axis.set_axisbelow(True)
+    axis.grid(axis=direction,linewidth=.5,color=GRID)
+    axis.tick_params(pad=2.8)
+    if direction=='x':
+        axis.tick_params(axis='y',length=0,pad=4)
+        axis.spines['left'].set_visible(False)
+
+
+def bridge(axis, left, right, labels, colors, names):
+    positions = np.arange(len(left))[::-1]
+    axis.set_yticks(positions,labels)
+    axis.set_ylim(-.65,len(left)-.35)
+    axis.hlines(positions,left,right,color='#92A9B8',linewidth=1.4)
+    handles = []
+    for values, shade, marker, fill, label in zip((left,right),colors,('o','s'),('white',colors[1]),names):
+        axis.plot(values,positions,ls='none',marker=marker,ms=4.6,mew=1.15,mec=shade,mfc=fill)
+        handles.append(Line2D([],[],ls='none',marker=marker,ms=4.6,mew=1.15,mec=shade,mfc=fill,label=label))
+    axis.legend(handles=handles,loc='lower left',bbox_to_anchor=(-.04,1.005),frameon=False,ncol=2,
+                fontsize=7.55,handletextpad=.4,handlelength=1,columnspacing=1.25,borderaxespad=0)
+    grid(axis)
+
+
+def delivery(data):
+    chart, axes = plt.subplots(1,2,figsize=(6.5,2.55))
+    chart.subplots_adjust(left=.165,right=.985,bottom=.19,top=.78,wspace=.51)
+    series = {(row['regime'],row['life'],row['policy']):row['tail'][1] for row in data['summary']}
+    regimes = [('branches',1),('independent',3),('independent',1),('opposite',1),('phased',1)]
+    tails = [[series[regime+(label,)] for regime in regimes] for label in ('deadline','gate')]
+    axis = axes[0]
+    bridge(axis,*tails,['Branch loss','Long storage','Independent','Opposite','Phased'],
+           (GREEN,AMBER),('Per request','Gates first'))
+    axis.set(xlim=(25,80),xticks=[30,40,50,60,70,80],xlabel='99th percentile (slots)')
+    for index,(low,high) in enumerate(zip(*tails)):
+        for value,delta,color,anchor in ((low,-4.5,GREEN,'right'),(high,4.5,AMBER,'left')):
+            axis.annotate(str(value),(value,4-index),xytext=(delta,0),textcoords='offset points',
+                          color=color,ha=anchor,va='center',size=7.3)
+    workloads = [('adder_n28','Add 28'),('adder_n64','Add 64'),('adder_n118','Add 118'),('adder_n433','Add 433'),
+                 ('multiplier_n45','Mul 45'),('multiplier_n75','Mul 75'),('checks','Checks'),('ising','Ising'),
+                 ('mix','Matching'),('parity','Parity')]
+    rates = []
+    for name, label in workloads:
+        rows = [row for row in data['records'] if row['policy']=='aggregate' and row['name']==name]
+        rates.append([100*np.mean([row['late']/row['requests'] for row in rows]),
+                      100*np.mean([max(part[2]/part[1] for part in row['modules']) for row in rows])])
+    axis = axes[1]
+    bridge(axis,*np.array(rates).T,[item[1] for item in workloads],(BLUE,INK),('All ports','Worst port'))
+    axis.set(xlim=(0,15),xticks=[0,3,6,9,12,15],xlabel='Late under aggregate protection (%)')
+    axis.axhline(3.5,color=GRID,lw=.65)
+    for axis,label in zip(axes,['(a)  Injection delay','(b)  Uneven service']):
+        axis.set_title(label,loc='left',fontsize=8.8,weight='semibold',pad=19)
+    store(chart,'requests')
+
+
+def reservation(data):
+    chart,axis = plt.subplots(figsize=(3.18,1.92))
+    chart.subplots_adjust(left=.342,right=.935,bottom=.235,top=.955)
+    grid(axis)
+    positions = [3.5,2.5,1,0]
+    for position,row in zip(positions,data['cells']):
+        mean,lower,upper = row['saving'][0]
+        shade = BLUE if row['law']=='independent' else GREEN
+        axis.hlines(position,0,mean,color=shade,lw=2.6,alpha=.19)
+        axis.hlines(position,lower,upper,color=shade,lw=1.7)
+        axis.vlines([lower,upper],position-.09,position+.09,color=shade,lw=.82)
+        axis.plot(mean,position,'o' if row['law']=='independent' else 's',ms=4.3,mfc='white',mec=shade,mew=1.25)
+        axis.annotate(f'{mean:.2f}',(upper,position),xytext=(4,0),textcoords='offset points',va='center',size=7.5,color=shade)
+    axis.set(xlim=(0,12.2),ylim=(-.6,4.1),xticks=[0,2,4,6,8,10,12],xlabel='Circuit time saved (%)')
+    axis.set_yticks(positions,['8   Independent','8   Branch loss','16   Independent','16   Branch loss'])
+    axis.axhline(1.75,color=GRID,lw=.6)
+    store(chart,'reservation')
+
+
+def concentration(data):
+    levels = [row['share'] for row in data['fixed']]
+    means,lower,upper = np.array([row['late'] for row in data['fixed']]).transpose(2,0,1)
+    chart,axis = plt.subplots(figsize=(3.18,1.98))
+    chart.subplots_adjust(left=.16,right=.72,bottom=.24,top=.966)
+    grid(axis,'y')
+    axis.set(xlim=(-1,41),ylim=(-2,41),xticks=[0,10,20,30,40],yticks=[0,10,20,30,40],
+             xlabel='Redirection probability (%)',ylabel='Late requests (%)')
+    positions = 100*np.array(levels)
+    for index,label,shade,style,marker in [(0,'Aggregate',BLUE,'-','s'),(1,'Priority',AMBER,'--','^'),(2,'Selective',GREEN,'-','o')]:
+        mean = means[:,index]
+        axis.fill_between(positions,lower[:,index],upper[:,index],color=shade,alpha=.14,linewidth=0)
+        axis.plot(positions,mean,ls=style,color=shade,lw=1.3,marker=marker,ms=4,mew=.95,
+                  mfc='white' if index!=2 else shade,clip_on=False)
+        axis.annotate(label,(40,mean[-1]),xytext=(5,[0,3,-2][index]),textcoords='offset points',size=7.5,va='center',color=shade)
+    store(chart,'concentration')
+
+
+def schedule(data):
+    chart,axis = plt.subplots(figsize=(3.18,2.09))
+    chart.subplots_adjust(left=.34,right=.957,bottom=.23,top=.818)
+    grid(axis)
+    axis.axvline(0,color=RULE,lw=.85)
+    random = np.random.default_rng(837274)
+    positions = np.array([3.55,2.55,1,0])
+    for width_index,width in enumerate((8,16)):
+        draws = random.integers(8,size=(3000,4,8))
+        for law_index,law in enumerate(('independent','branches')):
+            rows = [row for row in data['records'] if row['ports']==width and row['regime']==law]
+            estimates = []
+            for start in range(0,len(rows),8):
+                batch = rows[start:start+8]
+                assert [row['draw'] for row in batch]==list(range(8))
+                values = np.array([row['times'][2:5] for row in batch])
+                means = np.vstack([values.mean(0),values[draws[:,batch[0]['trial']]].mean(axis=1)])
+                estimates.append(100*(1-means[:,2:3]/means[:,:2]))
+            pooled = np.mean(estimates,axis=0)
+            point = pooled[0]
+            row_index = 2*width_index+law_index
+            assert np.allclose(point,data['contrasts'][row_index]['average'][2:4])
+            print('Paired savings',width,law,point.round(3),np.quantile(pooled[1:],[.025,.975],axis=0).round(3))
+            for variant,shade,marker,label in [(0,BLUE,'o','Circuit order'),(1,GREEN,'s','Nominal time')]:
+                level = positions[row_index]+(.145 if not variant else -.145)
+                left,right = np.quantile(pooled[1:,variant],[.025,.975])
+                axis.hlines(level,left,right,color=shade,lw=1.55)
+                axis.plot(point[variant],level,marker,ms=4.3,mec=shade,mew=.95,mfc='white' if not variant else shade,
+                          label=label if not row_index else None)
+    axis.set(xlim=(-1.5,7.6),ylim=(-.55,4.12),xticks=[0,2,4,6],xlabel='Circuit time saved (%)')
+    axis.set_yticks(positions,['8   Independent','8   Branch loss','16   Independent','16   Branch loss'])
+    axis.axhline(1.775,color=GRID,lw=.65)
+    axis.legend(loc='lower center',bbox_to_anchor=(.29,1.015),frameon=False,ncol=2,borderaxespad=0,
+                fontsize=7.55,handletextpad=.4,handlelength=1,columnspacing=1.4)
+    store(chart,'schedule')
+
+
+def overlap(data):
+    rows = np.array(data['overlap'])
+    chart,axis = plt.subplots(figsize=(3.18,2.02))
+    chart.subplots_adjust(left=.155,right=.948,bottom=.22,top=.825)
+    grid(axis,'y')
+    for rate,shade,marker,line in zip(np.unique(rows[:,0]),[INK,BLUE,GREEN,AMBER],['o','s','^','D'],['-','--','-.',':']):
+        _,skew,rank,optimal,_ = rows[rows[:,0]==rate].T
+        axis.plot(skew,100*(1-optimal/rank),line,color=shade,marker=marker,mfc='white',ms=3.5,lw=1.2,label=f'{rate:g}')
+    axis.set(xlim=(.99,2.03),ylim=(-.8,18),xticks=[1,1.25,1.5,1.75,2],yticks=[0,4,8,12,16],
+             xlabel='Heavy-to-light traffic ratio',ylabel='Wait saved (%)')
+    axis.legend(loc='lower center',bbox_to_anchor=(.49,1),frameon=False,ncol=4,columnspacing=.95,
+                borderaxespad=0,fontsize=7.5,handletextpad=.35,handlelength=1.4)
+    store(chart,'overlap')
+
+
+def horizon(data):
+    chart,axis = plt.subplots(figsize=(3.18,1.67))
+    chart.subplots_adjust(left=.19,right=.96,bottom=.29,top=.95)
+    grid(axis)
+    labels = []
+    for position,row in enumerate(data['summary']):
+        mean,lower,upper = row['saved'][0]
+        labels.append(str(row['life']))
+        axis.hlines(position,lower,upper,color=BLUE,lw=1.6)
+        axis.vlines([lower,upper],position-.08,position+.08,color=BLUE,lw=.9)
+        axis.plot(mean,position,'o',ms=4.4,mfc='white',mec=BLUE,mew=1.2)
+        axis.annotate(f'{mean:.2f}',(upper,position),xytext=(4,0),textcoords='offset points',va='center',size=7.5,color=INK)
+    axis.set(ylim=(2.52,-.52),xlim=(5.9,7.83),xticks=[6,6.5,7,7.5],
+             xlabel='Circuit time saved (%)',ylabel='Extra slots')
+    axis.set_yticks(range(len(labels)),labels)
+    store(chart,'horizon')
+
+
+def build():
+    TARGET.mkdir(parents=True,exist_ok=True)
+    data = records('request_study')
+    delivery(data)
+    overlap(data)
+    summary = records('service_summary')
+    reservation(summary)
+    concentration(summary)
+    schedule(records('schedule_study'))
+    horizon(records('horizon_study'))
+
+
+if __name__=='__main__':
+    build()
