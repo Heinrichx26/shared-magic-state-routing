@@ -6,7 +6,9 @@ This archive contains the code and results for quantum processors sharing entang
 
 For the matched forward-correction comparison, `phase_audit.py` compares timing columns 7 and 8 of plan 5 on each test calendar. Both allow independent starts and parallel cleanup. `results/phase_audit_full.json` also reports conditional intervals, slot overhead sensitivities and the fixed-angle matching certificates.
 
-`phase_pipeline.py` replays physical pair inventories for the six policies listed in `variants`. `phase_overlap.py` tracks which registers can be used between transmissions. The `block` clock reproduces the earlier tracked schedule under discarding. `logical` and `synthesis` include all interleaved local operations and final measurements; `weighted` changes hosts within the same message plan using the synthesis lengths. The public circuits have local elementary gates and independent background injection queues. A load of 0.35 or 0.70 multiplies the edge generation probability. The full study uses layouts 2–7 and a separate 8–13 series for the synthesis comparison. The 12 test calendars for each layout use trials 4–15. In `checks` each row holds load, clock, size, layout, test index, and the distinct departures before the shortest run and the longest overlapping run. Matched resampling retains the workload and topology groups on each calendar. The first three rows of Fig. 6 use `overlap_vs_reserved`; the fourth uses `vs_original_reserved` on the initial layouts. `holdout_all` compares the same policies on the additional layouts.
+`phase_interval_study.py` produces Table II and Fig. 6 from complete circuits. Each of 504 configurations contains the same placement, batch order and synthesized gate costs for `reference` and `interval`. The first holds both endpoints until the sender measures and erases all controls after the batch. The second releases the receiver after the grant and retains eligible controls. For each record, take one minus the ratio of mean times over trials 4–15, then average across records. The ratio of summed times is in `totals`. The ordered `comparisons` field maps each contrast to the numerator and denominator positions in `arms`. `audit` stores counts by delay in slots for distinct requests through the longest interval run on each shared record. Layout, size, trial, edge and release order identify a request. The group `QASMBench` covers the unmodified source files, and `SATLIB` covers separately constructed circuits.
+
+`phase_pipeline.py` replays physical pair inventories for the six policies listed in `variants`. `phase_overlap.py` tracks which registers can be used between transmissions. The `block` clock reproduces the earlier tracked schedule under discarding. `logical` and `synthesis` include all interleaved local operations and final measurements; `weighted` changes hosts within the same message plan using the synthesis lengths. The public circuits have local elementary gates and independent background injection streams. A load of 0.35 or 0.70 multiplies the edge generation probability. The full study uses layouts 2–7 and a separate 8–13 series for the synthesis comparison. The 12 test calendars for each layout use trials 4–15. Matched resampling retains the workload and topology groups on each calendar. The first three rows of the supplementary `phase-end` figure use `overlap_vs_reserved`; the fourth uses `vs_original_reserved` on the initial layouts. `holdout_all` compares the same policies on the additional layouts.
 
 | Resource | Contents |
 | --- | --- |
@@ -17,8 +19,11 @@ For the matched forward-correction comparison, `phase_audit.py` compares timing 
 | [Table I](results/service_summary_full.json) | Savings and paired intervals over conservative prediction, second contrast in each cell |
 | [Fig. 3](results/horizon_study_full.json) | Pair lifetimes, absolute completion times and matched release shifts |
 | [Fig. 4](results/fixed_arrivals_full.json) | Identical external releases and concentrated demand |
-| [Table II and Fig. 5](results/phase_service_full.json) | Per-edge traffic, paired block times and injection calendars |
-| [Fig. 6](results/phase_pipeline_full.json) | Physical inventory replay, complete public circuits and synthesis costs |
+| [Fig. 5](results/phase_service_full.json) | Per-edge traffic, paired block times and injection calendars |
+| [Table II and Fig. 6](results/phase_interval_study_full.json) | Fixed placements with 8 or 16 working qubits, interval selection, matched controls and injection audit |
+| [Complete circuits](results/phase_pipeline_full.json) | Physical inventory replay, complete public circuits and synthesis costs |
+| [Schedule choices](results/phase_limits_full.json) | Development layouts 14–16, formulas 01–03, all 14 feasible schedules |
+| [Per-link limits](results/phase_bound_full.json) | Layouts 17–19, formulas 04–06, with and without matched protocol choices |
 | [Verification](results/phase_checks_full.json) | Exhaustive cut and quantum measurement checks |
 | [Memory limits](results/phase_memory_full.json) | Capacity-constrained batching and sensitivity to the operation clock |
 | [Tree placements](results/phase_study_full.json) | Communication plans, working registers and rotation loads |
@@ -26,7 +31,9 @@ For the matched forward-correction comparison, `phase_audit.py` compares timing 
 | [Two-operation optimum](results/service_frontier_full.json) | Rational policy evaluation and 5,187 risk-budget comparisons |
 | [Figures](article/figures/) | Vector plots and editable sources |
 
-The link and factory traces are simulated. The [QASMBench license](data/qasmbench/LICENSE) applies to the public circuits. The [input manifest](data/qasmbench/provenance.json) and [large-circuit records](results/public_inputs_full.json) identify the source revision and file digests.
+The link and factory traces are simulated. The [QASMBench license](data/qasmbench/LICENSE) applies to the public circuit files. The [input manifest](data/qasmbench/provenance.json), [network inputs](results/network_inputs_full.json) and [large-circuit records](results/public_inputs_full.json) identify the source revision and file digests.
+
+The [SATLIB](https://www.cs.ubc.ca/~hoos/SATLIB/benchm.html) uniform satisfiable 3-SAT sets UF20-91 and UF50-218 supply formulas 01–09 per size. [Derived phase masks](data/network/satlib_costs.json) include source URLs, archive members and member digests. To regenerate only these masks online, run `python -B src/phase_inputs.py`; it verifies both archive digests and the truth table of each clause. Ordinary experiments use the saved masks offline. Layouts 20–22 use formulas 07–09, the same eight QASMBench circuits and new link draws. `phase_intervals.py` checks interval selection by enumeration and evaluates feedback maps. `phase_reuse.py` schedules retained paths. `phase_budget.py` and `phase_packing.py` construct the ordered and reordered batches. Each processor needs one additional working qubit per retained message during intervening batches.
 
 ## Check the saved results
 
@@ -112,6 +119,12 @@ python -B src/phase_audit.py smoke
 python -B src/phase_audit.py full
 python -B src/phase_pipeline.py smoke
 python -B src/phase_pipeline.py full
+python -B src/phase_limits.py smoke
+python -B src/phase_limits.py full
+python -B src/phase_bound.py smoke
+python -B src/phase_bound.py full
+python -B src/phase_interval_study.py smoke
+python -B src/phase_interval_study.py full
 python -B src/request_figures.py
 python -B src/placement_table.py
 python -B src/figures.py

@@ -225,6 +225,36 @@ def circuit_times(data):
     store(chart,'phase-end')
 
 
+def memory_savings(data):
+    chart,axis = plt.subplots(figsize=(3.27,1.88))
+    chart.subplots_adjust(left=.246,right=.968,bottom=.259,top=.83)
+    grid(axis)
+    names = ('Boolean','Fourier','Ising','SATLIB')
+    rows = [data['summary'][name] for name in names]
+    centers = np.arange(len(names))
+    duration = np.array([row['mean'][0] for row in rows])
+    interval = np.array([np.array(row['ci'])[:,0] for row in rows]).T
+    pairs = np.array([row['traffic'][0] for row in rows])
+    assert data['comparisons']['full']==[4,0] and sum(row['cases'] for row in rows)==504
+    axis.axhline(2.5,lw=.7,color=GRID)
+    axis.barh(centers+.165,pairs,height=.25,color=AMBER,zorder=3)
+    axis.barh(centers-.165,duration,height=.25,color=BLUE,zorder=3)
+    axis.errorbar(duration,centers-.165,xerr=np.abs(interval-duration),fmt='none',ecolor=INK,
+                  elinewidth=.9,capsize=2.2,capthick=.8,zorder=4)
+    for index in range(3):
+        values,offset,shade = (duration,-.165,BLUE) if index==1 else (pairs,.165,AMBER)
+        if values[index]<1:
+            axis.annotate(f'{values[index]:.2f}',(values[index],centers[index]+offset),xytext=(4,0),
+                          textcoords='offset points',va='center',fontsize=7.0,color=shade)
+    axis.set(xlim=(0,20.6),ylim=(3.54,-.54),xticks=[0,5,10,15,20],xlabel='Reduction (%)')
+    axis.set_yticks(centers,names)
+    handles = [Line2D([],[],color=shade,lw=3.5,solid_capstyle='butt',label=label)
+               for shade,label in [(BLUE,'Circuit time'),(AMBER,'Bell pairs')]]
+    axis.legend(handles=handles,loc='lower center',bbox_to_anchor=(.42,1.015),frameon=False,ncol=2,
+                fontsize=7.6,columnspacing=1.4,handlelength=1.1,handletextpad=.45,borderaxespad=0)
+    store(chart,'phase-memory')
+
+
 def build():
     TARGET.mkdir(parents=True,exist_ok=True)
     data = records('request_study')
@@ -237,6 +267,7 @@ def build():
     horizon(records('horizon_study'))
     phase_comparisons(records('phase_service'))
     circuit_times(records('phase_pipeline'))
+    memory_savings(records('phase_interval_study'))
 
 
 if __name__=='__main__':

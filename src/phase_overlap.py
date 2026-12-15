@@ -29,7 +29,7 @@ def instructions(row,angles=None):
 
 
 @njit(cache=True)
-def finish_block(jobs,offsets,sources,rotation,local,required,messages,targets,uses,sends,log,start,rule):
+def finish_block(jobs,offsets,sources,rotation,local,required,messages,targets,uses,sends,log,start,rule,early=False):
     size = len(rotation)
     last = np.full(size,start,np.int64)
     known = last.copy()
@@ -37,8 +37,13 @@ def finish_block(jobs,offsets,sources,rotation,local,required,messages,targets,u
     sequence = np.argsort(log[:,0])
     for node in sequence:
         sender,receiver,controls = jobs[node]
+        if log[node,0]==log[node,1]:
+            assert log[node,0]==start
+            incoming[receiver] += 1
+            continue
         assert log[node,0]>=max(last[sender],last[receiver])
-        last[sender] = last[receiver] = log[node,1]
+        last[sender] = log[node,1]
+        last[receiver] = log[node,0]+1 if early else log[node,1]
         known[receiver] = max(known[receiver],log[node,2])
         incoming[receiver] += 1
     horizon = np.maximum(last,known)
@@ -73,7 +78,10 @@ def finish_block(jobs,offsets,sources,rotation,local,required,messages,targets,u
             for tick in range(start,horizon[host]):
                 while cursor<len(sequence):
                     job = sequence[cursor]
-                    if log[job,1]>tick and (jobs[job,0]==host or jobs[job,1]==host):
+                    end = log[job,1]
+                    if early and jobs[job,1]==host:
+                        end = min(end,log[job,0]+1)
+                    if end>tick and (jobs[job,0]==host or jobs[job,1]==host):
                         break
                     cursor += 1
                 if cursor<len(sequence) and log[sequence[cursor],0]<=tick:
@@ -98,12 +106,12 @@ def finish_block(jobs,offsets,sources,rotation,local,required,messages,targets,u
     completed += incoming
     returned = np.zeros(len(jobs),np.int64)
     for point in range(len(sequence)-1,-1,-1):
-        node = sequence[point]
+        node = point
         receiver = jobs[node,1]
         returned[node] = max(returned[node],completed[receiver])+1
         for edge in range(offsets[node],offsets[node+1]):
             parent = sources[edge]
-            assert log[parent,1]<=log[node,0]
+            assert parent<node and (log[parent,1]<=log[node,0] or (early and log[parent,0]<log[node,0]))
             returned[parent] = max(returned[parent],returned[node])
     return max(completed.max(),returned.max() if len(jobs) else start),saved
 

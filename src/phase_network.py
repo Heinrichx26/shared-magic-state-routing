@@ -145,6 +145,7 @@ def compile_block(parent,local,columns,record_hops=False,lengths=None):
                             up=[len(messages[node,parent[node]]) for node in range(1,len(local))],
                             hosts=[value.bit_count() for value in hosts]))
         if record_hops:
+            results[-1]['keys'] = [(origin,destination,vector) for origin,destination,vector,recipe in events]
             predecessors = [[] for mask in local]
             dependencies = []
             for event,(origin,destination,vector,recipe) in enumerate(events):
