@@ -79,7 +79,7 @@ def partition(width,size,draw):
     return [sum(1<<int(index) for index in group) for group in np.array_split(order,size)]
 
 
-def rebalance(local,columns,original,messages):
+def rebalance(local,columns,original,messages,lengths=None):
     options = [[] for column in columns]
     for host,mask in enumerate(local):
         workspace = [1<<wire for wire in bits(mask)]
@@ -90,7 +90,9 @@ def rebalance(local,columns,original,messages):
         for index,column in enumerate(columns):
             remainder,labels = reduce_column(column,rows)
             if not remainder:
-                options[index].append((2*labels.bit_count()-1,host))
+                length = 1 if lengths is None else lengths[index]
+                cost = 2*(labels.bit_count()-1)+length if length else 0
+                options[index].append((cost,host))
     initial = [0]*len(local)
     work = [0]*len(local)
     hosts = [0]*len(local)
@@ -104,7 +106,7 @@ def rebalance(local,columns,original,messages):
     return hosts if max(work)<max(initial) else original
 
 
-def compile_block(parent,local,columns,record_hops=False):
+def compile_block(parent,local,columns,record_hops=False,lengths=None):
     assignment,certificate = placement(parent,local,columns)
     distinct,comparison = placement(parent,local,columns,True)
     labels = (1<<len(columns))-1
@@ -122,6 +124,8 @@ def compile_block(parent,local,columns,record_hops=False):
     for policy,(hosts,messages) in zip(POLICIES,strategies):
         if policy!='original':
             hosts = rebalance(local,columns,hosts,messages)
+            if lengths is not None:
+                hosts = rebalance(local,columns,hosts,messages,lengths)
         events,phases = execute(parent,local,columns,hosts,messages)
         loads = [len(messages[node,parent[node]])+len(messages[parent[node],node]) for node in range(1,len(local))]
         if policy in ('basis','distinct'):
@@ -149,6 +153,12 @@ def compile_block(parent,local,columns,record_hops=False):
                 predecessors[destination].append(event)
             results[-1]['hops'] = [(origin,destination,recipe.bit_count()) for origin,destination,vector,recipe in events]
             results[-1]['parents'] = dependencies
+            results[-1]['terms'] = [(host,index,recipe.bit_count(),[predecessors[host][wire-local[host].bit_count()]
+                                    for wire in bits(recipe) if wire>=local[host].bit_count()])
+                                   for host,index,recipe in phases]
+            results[-1]['targets'] = [[tuple(number for number,(origin,destination,vector,controls) in enumerate(events)
+                                              if origin==host and (controls>>wire)&1) for wire in bits(recipe)]
+                                        for host,index,recipe in phases]
     assert all(all(left<=right for left,right in zip(results[5]['edges'],record['edges'])) for record in results)
     return results
 

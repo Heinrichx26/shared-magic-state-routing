@@ -20,7 +20,7 @@ def prepare(row):
 
 
 @njit(cache=True)
-def schedule(calendar,jobs,offsets,sources,order,rotation,begin,strategy):
+def schedule(calendar,jobs,offsets,sources,order,rotation,begin,strategy,log=None):
     size = len(rotation)
     free = np.full(size,begin,np.int64)
     ended = np.full(len(jobs),-1,np.int64)
@@ -63,6 +63,10 @@ def schedule(calendar,jobs,offsets,sources,order,rotation,begin,strategy):
                     result = max(result,correction[sources[point]])
                 correction[node] = result+1
                 known[destination] = max(known[destination],result+1)
+                if log is not None:
+                    log[node,0] = tick
+                    log[node,1] = ended[node]
+                    log[node,2] = correction[node]
             if parallel_cleanup:
                 incoming[destination] += 1
             free[origin] = free[destination] = ended[node]

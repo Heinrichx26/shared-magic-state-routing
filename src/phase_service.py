@@ -42,7 +42,7 @@ def encoded(size,rank,draw):
 
 
 @njit(cache=True)
-def residual(arrivals,generation,retention,states,reserve):
+def residual(arrivals,generation,retention,states,reserve,keep_idle=False):
     length = len(generation)
     calendar = np.zeros(length,np.bool_)
     completions = np.empty(arrivals.sum(),np.int32)
@@ -60,7 +60,7 @@ def residual(arrivals,generation,retention,states,reserve):
         else:
             demand = pending>0 or (tick+1<length and arrivals[tick+1])
             calendar[tick] = old or (fresh and not (demand or reserve))
-            stored = fresh and (old or not calendar[tick])
+            stored = fresh and (keep_idle or old or not calendar[tick])
     assert pending==0
     following = np.full(length+1,length,np.int32)
     for tick in range(length-1,-1,-1):

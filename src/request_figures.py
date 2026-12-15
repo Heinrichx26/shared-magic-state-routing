@@ -204,6 +204,27 @@ def phase_comparisons(data):
         store(chart,name)
 
 
+def circuit_times(data):
+    chart,axis = plt.subplots(figsize=(3.27,2.02))
+    chart.subplots_adjust(left=.31,right=.97,bottom=.24,top=.85)
+    grid(axis)
+    stats = data['statistics']
+    series = [('0.35_logical_',5,'Logical'),('0.7_logical_',5,'Double load'),
+              ('0.35_synthesis_',5,'Synthesized'),('initial_',1,'Rebalanced')]
+    axis.axhline(1.5,lw=.6,color=GRID)
+    for family,offset,shade,marker,label in [('ising',-.16,BLUE,'o','Ising'),('qft',.16,AMBER,'s','Fourier')]:
+        centers = np.arange(len(series))+offset
+        means = np.array([stats[key+family]['mean'][index] for key,index,title in series])
+        bounds = np.array([np.array(stats[key+family]['limits'])[:,index] for key,index,title in series]).T
+        axis.errorbar(means,centers,xerr=np.abs(bounds-means),fmt=marker,markersize=3.8,color=shade,
+                      mew=.95,elinewidth=1.1,capsize=2.4,label=label,zorder=3)
+    axis.set(ylim=(3.5,-.5),xlim=(0,21),xticks=[0,5,10,15,20],xlabel='Circuit time saved (%)')
+    axis.set_yticks(range(len(series)),[title for key,index,title in series])
+    axis.legend(loc='lower center',bbox_to_anchor=(.44,1.02),frameon=False,ncol=2,fontsize=7.6,
+                columnspacing=1.5,handlelength=1,handletextpad=.4,borderaxespad=0)
+    store(chart,'phase-end')
+
+
 def build():
     TARGET.mkdir(parents=True,exist_ok=True)
     data = records('request_study')
@@ -215,6 +236,7 @@ def build():
     schedule(records('schedule_study'))
     horizon(records('horizon_study'))
     phase_comparisons(records('phase_service'))
+    circuit_times(records('phase_pipeline'))
 
 
 if __name__=='__main__':

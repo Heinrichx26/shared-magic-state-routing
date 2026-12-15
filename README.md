@@ -4,7 +4,9 @@ Yanhong Lu, Independent Researcher, Chengdu, China
 
 This archive contains the code and results for quantum processors sharing entanglement between phase gates and magic-state injections. [Project repository](https://github.com/Heinrichx26/shared-magic-state-routing).
 
-For the matched forward-correction comparison in Fig. 6, `phase_audit.py` compares timing columns 7 and 8 of plan 5 on each test calendar. Both allow independent starts and parallel cleanup. `results/phase_audit_full.json` also reports conditional intervals, slot overhead sensitivities and the fixed-angle matching certificates.
+For the matched forward-correction comparison, `phase_audit.py` compares timing columns 7 and 8 of plan 5 on each test calendar. Both allow independent starts and parallel cleanup. `results/phase_audit_full.json` also reports conditional intervals, slot overhead sensitivities and the fixed-angle matching certificates.
+
+`phase_pipeline.py` replays physical pair inventories for the six policies listed in `variants`. `phase_overlap.py` tracks which registers can be used between transmissions. The `block` clock reproduces the earlier tracked schedule under discarding. `logical` and `synthesis` include all interleaved local operations and final measurements; `weighted` changes hosts within the same message plan using the synthesis lengths. The public circuits have local elementary gates and independent background injection queues. A load of 0.35 or 0.70 multiplies the edge generation probability. The full study uses layouts 2–7 and a separate 8–13 series for the synthesis comparison. The 12 test calendars for each layout use trials 4–15. In `checks` each row holds load, clock, size, layout, test index, and the distinct departures before the shortest run and the longest overlapping run. Matched resampling retains the workload and topology groups on each calendar. The first three rows of Fig. 6 use `overlap_vs_reserved`; the fourth uses `vs_original_reserved` on the initial layouts. `holdout_all` compares the same policies on the additional layouts.
 
 | Resource | Contents |
 | --- | --- |
@@ -15,7 +17,8 @@ For the matched forward-correction comparison in Fig. 6, `phase_audit.py` compar
 | [Table I](results/service_summary_full.json) | Savings and paired intervals over conservative prediction, second contrast in each cell |
 | [Fig. 3](results/horizon_study_full.json) | Pair lifetimes, absolute completion times and matched release shifts |
 | [Fig. 4](results/fixed_arrivals_full.json) | Identical external releases and concentrated demand |
-| [Table II and Figs. 5–6](results/phase_service_full.json) | Per-edge traffic, paired block times and injection calendars |
+| [Table II and Fig. 5](results/phase_service_full.json) | Per-edge traffic, paired block times and injection calendars |
+| [Fig. 6](results/phase_pipeline_full.json) | Physical inventory replay, complete public circuits and synthesis costs |
 | [Verification](results/phase_checks_full.json) | Exhaustive cut and quantum measurement checks |
 | [Memory limits](results/phase_memory_full.json) | Capacity-constrained batching and sensitivity to the operation clock |
 | [Tree placements](results/phase_study_full.json) | Communication plans, working registers and rotation loads |
@@ -107,6 +110,8 @@ python -B src/phase_service.py smoke
 python -B src/phase_service.py full
 python -B src/phase_audit.py smoke
 python -B src/phase_audit.py full
+python -B src/phase_pipeline.py smoke
+python -B src/phase_pipeline.py full
 python -B src/request_figures.py
 python -B src/placement_table.py
 python -B src/figures.py
